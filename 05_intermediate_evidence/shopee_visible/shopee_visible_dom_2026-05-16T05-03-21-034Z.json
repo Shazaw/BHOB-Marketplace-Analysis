@@ -1,0 +1,55 @@
+{
+  "collected_at": "2026-05-16T05:03:21.035Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": false,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productLinks": 59,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/utamaspiceofficial",
+        "title": "loaded from PRODUCTS_FILE"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Begone-Bug-100-Natural-Incense-Large-12-sticks-i.53018304.1325524165",
+      "productName": "Utama Spice Begone Bug 100% Natural Incense Large 12 sticks",
+      "ratingText": "21\nRatings",
+      "soldText": "172 Sold",
+      "noRatings": false,
+      "reviewsVisible": 7,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Begone-Bug-100-Natural-Incense-Large-12-sticks-i.53018304.1325524165",
+        "title": "Utama Spice Begone Bug 100% Natural Incense Large 12 sticks | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Moon-Flower-100-Natural-Incense-Large-12-sticks-i.53018304.1325531187",
+      "productName": "Utama Spice Moon Flower 100% Natural Incense Large 12 sticks",
+      "ratingText": "19\nRatings",
+      "soldText": "119 Sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Moon-Flower-100-Natural-Incense-Large-12-sticks-i.53018304.1325531187",
+        "title": "Utama Spice Moon Flower 100% Natural Incense Large 12 sticks | Shopee Indonesia"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 4,
+  "appended_by_brand": {
+    "Utama Spice": 4
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "collected_at": "2026-05-16T04:26:22.621Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": false,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productLinks": 70,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/utamaspiceofficial",
+        "title": "loaded from PRODUCTS_FILE"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Castor-Oil-60-ml-i.53018304.1265374226",
+      "productName": "Utama Spice Castor Oil 60 ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "937 sold",
+      "noRatings": false,
+      "reviewsVisible": 12,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Castor-Oil-60-ml-i.53018304.1265374226",
+        "title": "Utama Spice Castor Oil 60 ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Virgin-Coconut-Oil-(VCO)-100ml-i.53018304.1236909651",
+      "productName": "Utama Spice Virgin Coconut Oil (VCO) 100ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "937 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Virgin-Coconut-Oil-(VCO)-100ml-i.53018304.1236909651",
+        "title": "Utama Spice Virgin Coconut Oil (VCO) 100ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Zinc-Sunscreen-SPF50-75gr-i.53018304.8522374070",
+      "productName": "Utama Spice Zinc Sunscreen SPF50 75gr",
+      "ratingText": "69\nRatings",
+      "soldText": "222 Sold",
+      "noRatings": false,
+      "reviewsVisible": 8,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Zinc-Sunscreen-SPF50-75gr-i.53018304.8522374070",
+        "title": "Utama Spice Zinc Sunscreen SPF50 75gr | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Rosemary-Essential-Oil-10ml-i.53018304.1258549339",
+      "productName": "Utama Spice Rosemary Essential Oil 10ml",
+      "ratingText": "352\nRatings",
+      "soldText": "937 Sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Rosemary-Essential-Oil-10ml-i.53018304.1258549339",
+        "title": "Utama Spice Rosemary Essential Oil 10ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Begone-Bug-Spray-230ml-Aluminium-i.53018304.19028076497",
+      "productName": "Utama Spice Begone Bug Spray 230ml Aluminium",
+      "ratingText": "57\nRatings",
+      "soldText": "182 Sold",
+      "noRatings": false,
+      "reviewsVisible": 13,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Begone-Bug-Spray-230ml-Aluminium-i.53018304.19028076497",
+        "title": "Utama Spice Begone Bug Spray 230ml Aluminium | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Pillow-Spray-Lavender-100ml-i.53018304.2728665205",
+      "productName": "Utama Spice Pillow Spray Lavender 100ml",
+      "ratingText": "375\nRatings",
+      "soldText": "951 Sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Pillow-Spray-Lavender-100ml-i.53018304.2728665205",
+        "title": "Utama Spice Pillow Spray Lavender 100ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Begone-Bug-Spray-100ml-i.53018304.1265673432",
+      "productName": "Utama Spice Begone Bug Spray 100ml",
+      "ratingText": "532\nRatings",
+      "soldText": "523 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Begone-Bug-Spray-100ml-i.53018304.1265673432",
+        "title": "Utama Spice Begone Bug Spray 100ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Rose-Allure-Body-Oil-100ml-i.53018304.1228615305",
+      "productName": "Utama Spice Rose Allure Body Oil 100ml",
+      "ratingText": "395\nRatings",
+      "soldText": "493 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Rose-Allure-Body-Oil-100ml-i.53018304.1228615305",
+        "title": "Utama Spice Rose Allure Body Oil 100ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Begone-Bug-Spray-60ml-i.53018304.1237278471",
+      "productName": "Utama Spice Begone Bug Spray 60ml",
+      "ratingText": "133\nRatings",
+      "soldText": "715 Sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Begone-Bug-Spray-60ml-i.53018304.1237278471",
+        "title": "Utama Spice Begone Bug Spray 60ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Piper-Betle-Essential-Oil-10ml-i.53018304.1239397686",
+      "productName": "Utama Spice Piper Betle Essential Oil 10ml",
+      "ratingText": "3\nRatings",
+      "soldText": "40 Sold",
+      "noRatings": false,
+      "reviewsVisible": 2,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Piper-Betle-Essential-Oil-10ml-i.53018304.1239397686",
+        "title": "Utama Spice Piper Betle Essential Oil 10ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Ocean-Breeze-Incense-25-Sticks-in-Box-i.53018304.13910837851",
+      "productName": "Utama Spice Ocean Breeze Incense 25 Sticks in Box",
+      "ratingText": "28\nRatings",
+      "soldText": "119 Sold",
+      "noRatings": false,
+      "reviewsVisible": 11,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Ocean-Breeze-Incense-25-Sticks-in-Box-i.53018304.13910837851",
+        "title": "Utama Spice Ocean Breeze Incense 25 Sticks in Box | Shopee Indonesia"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 83,
+  "appended_by_brand": {
+    "Utama Spice": 83
+  }
+}

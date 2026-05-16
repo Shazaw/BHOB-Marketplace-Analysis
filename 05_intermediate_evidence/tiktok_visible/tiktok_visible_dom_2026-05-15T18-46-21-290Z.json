@@ -1,0 +1,1946 @@
+{
+  "collected_at": "2026-05-15T18:46:21.291Z",
+  "source": "normal browser-rendered TikTok UI via manually opened Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private content, hidden endpoints or anti-bot bypass used.",
+  "profileSummaries": [
+    {
+      "account": "bumiherbsoditibali",
+      "requested": 40,
+      "collected": 40,
+      "profileBlockedText": "",
+      "searchFallbackCollected": 0,
+      "searchBlockedText": ""
+    },
+    {
+      "account": "sensatiabotanicals",
+      "requested": 60,
+      "collected": 60,
+      "profileBlockedText": "",
+      "searchFallbackCollected": 0,
+      "searchBlockedText": ""
+    },
+    {
+      "account": "utamaspice",
+      "requested": 60,
+      "collected": 60,
+      "profileBlockedText": "",
+      "searchFallbackCollected": 0,
+      "searchBlockedText": ""
+    },
+    {
+      "account": "thebodyshopindo",
+      "requested": 60,
+      "collected": 60,
+      "profileBlockedText": "",
+      "searchFallbackCollected": 0,
+      "searchBlockedText": ""
+    }
+  ],
+  "unique_profile_links": 220,
+  "detail_pages_opened": 2,
+  "appended_social_post_rows": 0,
+  "appended_social_comment_rows": 24,
+  "dry_run": true,
+  "links": [
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7552795111185255692",
+      "cardText": "26",
+      "altText": "Sebum plays an essential role in keeping your skin healthy but balance is everything. ✨ That’s why proper cleansing and nourishing matter most. With natural ingredients, Oditi Bali Scrub Bar Soap is designed to support your skin’s natural balance while keeping it fresh. B.H.O.B #OditiBali #skincare  #naturalsoap #skincare created by B.H.O.B with B.H.O.B’s original sound - B.H.O.B",
+      "views": "26"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7547591097762073912",
+      "cardText": "134",
+      "altText": "Bumi Herbs believes that every part of nature holds meaning, and embracing each one’s role leads us to a state of balance. What has brought you balance today? ⠀ B.H.O.B #BumiHerbs #BumiHerbsOditiBali #HerbalInfusion #wellness #balancewithnature  created by B.H.O.B with rest of the soul & soul frequency’s Nature and its beauties",
+      "views": "134"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7547590575051033861",
+      "cardText": "103",
+      "altText": "Nature’s touch, carried from the sea to you 🌿💧 Oditi Bali Scrub Bar Soap with seaweed collagen, a soft embrace for healthy, radiant skin. B.H.O.B #OditiBali #BumiHerbsOditiBali #naturalsoap #skinrejuvenation  created by B.H.O.B with B.H.O.B’s original sound - B.H.O.B",
+      "views": "103"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7540178018266860856",
+      "cardText": "93",
+      "altText": "Dari Bali untuk Indonesia, UMKM Fest BCA 2025 Terima kasih kepada jajaran Direksi BCA atas dukungan luar biasa bagi BHOB @bumiherbsoditibali untuk terus bertumbuh dan menjangkau pasar yang lebih luas. Ucapan terima kasih juga kami sampaikan kepada Kementerian Koperasi & UKM RI atas perhatian dan dorongan yang menguatkan langkah UMKM agar semakin berdaya saing. Bersama, kita wujudkan UMKM Indonesia yang semakin kuat, inovatif, dan mendunia 🌿🇮🇩 #UMKMFestBCA #BCAuntukUMKM #BHOB created by B.H.O.B with Kyrylo Zaplotynskyi’s Energetic Motivation",
+      "views": "93"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7520826979332001029",
+      "cardText": "16",
+      "altText": "It' essential to give your skin the best nutrition and nature always has the answer. One of the key ingredients in Oditi Bali Scrub Bar Soap is seaweed, which is packed with skin loving nutrients like vitamin C. The nutrient that can protect your skin from free radicals, aging symptoms and help to impove overall texture and tone. Experience the skin-loving power of seaweed with Oditi Bali Scrub Bar Soap 🫧🫧 B.H.O.B #oditibali #bumiherbsoditibali #skinrejuvenate #naturalsoap #bali  created by B.H.O.B with MC Mablo Dos Paredões’s Relaxed (Sped Up)",
+      "views": "16"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7517939867314162949",
+      "cardText": "71",
+      "altText": "Amethyst Tea is a perfect blend for lowering blood pressure and boosting vitality 💜  B.H.O.B #bumiherbs #bumiherbsoditibali #herbalinfusion #hypertension  created by B.H.O.B with MaSssuguMusic’s Ghibli-style nostalgic waltz",
+      "views": "71"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7504476475677003015",
+      "cardText": "12",
+      "altText": "Cintai jantungmu dengan menjaga tekanan darah, kadar gula darah, hingga kolesterol! ❣️ Beberapa herbal alam yang dikenal baik untuk menjaga kesehatan jantung adalah jahe, lada hitam, kayumanis dan cengkeh. Rempah-rempah ini dapat membantu mengontrol tekanan darah, kolesterol dan kadar gula darah. Dapatkan manfaatnya dalam Bumi Herbs Herbal Infusion - Chai Series 🍵☕ #BumiHerbs #BumiHerbsOditiBali #HerbalInfusion #chai  created by B.H.O.B with Andreas Roehrig’s SUN GOES DOWN",
+      "views": "12"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7480013644340776199",
+      "cardText": "8",
+      "altText": "Made with the goodness of seaweed and coconut oil, Oditi Bali Scrub Bar Soap is here to elevate your skincare routine! 🌿🥥 Seaweed is rich in vitamins and minerals that help nourish and support skin elasticity, while coconut oil deeply hydrates, keeping your skin soft and supple. Together, they cleanse, refresh, and bring out your natural glow—without any harsh chemicals! ✨ Treat your skin to nature’s best every day. 💚 #OditiBali #BumiHerbsOditiBali #scrubbarsoap #naturalsoap #skinrejuvenate created by B.H.O.B with SPEARS69 & Satria Petir & Eko Ardian’s Kyoto City Night",
+      "views": "8"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7471160354865679623",
+      "cardText": "130",
+      "altText": "Celebrate love with the pure goodness of nature and share the warmth moments with your love ones ❤️🌿 #BumiHerbsOditiBali #BumiHerbs #valentine  #naturegoodness #motherearth #purelove #valentine created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "130"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7470350674262314248",
+      "cardText": "57",
+      "altText": "Discover Your Perfect Herbal Infusion 🍵✨ The weekend is here.. time to slow down, breathe, and nourish your body with nature’s finest blends. Whether you need deep relaxation, a gentle detox, an energy boost, or a moment of balance, there’s a perfect herbal infusion waiting for you. Which one will you choose for your weekend ritual? Sip, unwind, and let the herbs do their magic 🌿💆‍♀️ #BumiHerbs #BumiHerbsOditiBali #HerbalInfusion #sipandrelax #wellness #herbs #naturalproduct created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "57"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7468891592124878087",
+      "cardText": "32",
+      "altText": "Apakah kamu tahu bahwa lautan menyimpan rahasia bagi kesehatan kulit? Simak videonya agar kamu tahu yang terbaik untuk kulitmu 🪸✨ #OditiBali #BumiHerbsOditiBali #seaweedsoap #naturalskincare #sabunrumputlaut #sabunalami #fyp #skincarealami #bebassls #kulitsehat created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "32"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7467474471583026450",
+      "cardText": "707",
+      "altText": "Kamu tahu gak? Ternyata radikal bebas adalah salah satu pemicu tekanan darah tinggi atau hipertensi lho.. Simak video ini biar kamu paham dan bisa menerapkan gaya hidup yang lebih sehat. #infokesehatan #tensitinggi #hipertensi #gayahidup #herbalinfusion #radikalbebas #sehatalami #fyp created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "707"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7455221873324887303",
+      "cardText": "130",
+      "altText": "Start the year with a healthier you! 🌟 It’s time to give your body the care it deserves. Dive into our essential tips for boosting your immunity naturally this festive season. From the nurturing benefits of herbal infusions to the impact of restful sleep and mindful movement, learn how to stay vibrant and energized as you celebrate. Let’s welcome the new year feeling our absolute best! 🌿💪✨ #endyear #bye2024 #healthierbody created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "130"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7452935866269437191",
+      "cardText": "177",
+      "altText": "Warmest wishes this Christmas and New Year from Bumi Herbs Oditi Bali. 🎄✨ May your holidays be filled with love, joy, and the nurturing care of nature. Here's to a season of wellness and a year ahead that's as vibrant and refreshing as a cup of herbal tea. 🌿💚  #SeasonOfWellness #BumiHerbsOditiBali  created by B.H.O.B with ’s original sound - B.H.O.B",
+      "views": "177"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7445508364638981394",
+      "cardText": "26",
+      "altText": "Stay ahead of the season with the immune-boosting power of Rosella and Blue Pea Tea! 🌿✨ Packed with antioxidants and natural vitamin C, this vibrant herbal infusion helps strengthen your body’s defenses while promoting overall wellness.  A soothing sip a day is all you need to feel revitalized and ready to take on the day. Your immunity, elevate naturally. 🌸💪 #BumiHerbs #BumiHerbsOditiBali #herbalinfusion #herbalwellness  created by B.H.O.B with ’s original sound - B.H.O.B",
+      "views": "26"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7442582012780727570",
+      "cardText": "269",
+      "altText": "🍃 Black Friday, Naturally Better 🍃      This Black Friday, let nature take care of you! START FROM TODAY, enjoy exclusive deals on our Herbal Infusions and Scrub Bar Soaps—crafted from the finest natural ingredients to nourish your body and soul.      Don't miss out! 29 Nov - 1 Dec 2024, Shop and save while it lasts!  Get 40% off price and FREE 1 Canvas Pouch, now only in Tokopedia and WhatsApp Business 🌿       ✨ Whether you’re refreshing your skin or boosting your wellness, this is your moment to embrace the power of nature.    #BumiHerbsOditiBali #BlackFriday #herbalwonders #wellness #herbalinfusion #skinrejuvenate #specialdiscount  created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "269"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7439918958494403856",
+      "cardText": "187",
+      "altText": "🎄✨ Wrap Up the Year with Wellness! ✨🎄 This holiday season, give the gift of pure, natural wellness with BHOB’s exclusive hampers! Each hamper is crafted to bring warmth, joy, and the best of nature to those you love. 🌿💫 🎁 Gift ideas that: 🌱 Nourish the body 💫 Lift the spirit 🎄 Celebrate the season, naturally! Embrace the season with thoughtful, wellness-inspired gifts that make a lasting impression. Tap to discover our Christmas hampers and share the gift of health and happiness! 💚✨ #HolidayWellness #GiftNaturally #BHOBChristmas #SeasonOfGiving #WellnessHampers #ChristmasGiftIdeas #BumiHerbs #OditiBali created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "187"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7437691122488577296",
+      "cardText": "256",
+      "altText": "Sip away joint discomfort with the natural power of chai! 🌿 With anti-inflammatory ginger, comforting cinnamon, pain-relieving cloves, and more, each cup brings together nature’s best for joint support. Enjoy a cozy moment while keeping your body moving with ease. Sip, relax, and let the power of chai work for you! 🌿 #BumiHerbs #BumiHerbsOditiBali #chaibenefits #jointhealth #naturalwellness. #jointpainrelief #herbalhealing created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "256"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7435941918971890961",
+      "cardText": "195",
+      "altText": "Feeling extra tired lately? Sudden weather changes might be the reason! When temperatures shift quickly, our bodies work overtime to adapt, which drains energy. Humidity impacts oxygen levels. High humidity can slow us down, while dry air can dehydrate us, both causing fatigue. 😩 When unpredictable weather takes a toll, natural remedies can help support your energy levels. \"Follow us and start your journey to discover spices for a body that stays fit in any weather. 🌤️😄 #BumiHerbs #BumiHerbsOditiBali #herbalinfusion #fitbody #naturalremedies #fyp #lifestyle created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "195"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7434049341322530064",
+      "cardText": "268",
+      "altText": "In a world of instant solutions, it’s easy to forget that the best things in life take time. When it comes to your health, quick fixes don’t last. At Bumi Herbs, we believe in long-term wellness. Our natural herbs are not just a remedy—they’re a lifestyle. Whether you’re boosting your immune system or supporting your digestive health, these herbs work with your body, not against it. Choose natural. Choose lasting health. 🙌✨ It’s time to make the shift to sustainable, natural wellness. Start with Bumi Herbs 🌿 #bumiherbs #bumiherbsoditibali #herbalinfusion #wellness #bali #herbs created by B.H.O.B with Tommaso Vivaldi’s 3° Tempo - Medium",
+      "views": "268"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7433349113887853842",
+      "cardText": "47",
+      "altText": "Looking for a natural way to keep your skin clean and protected? Discover the antiseptic power of marsh fleabane! 💜🙌🏻 Marsh fleabane is more than just a beautiful plant—it’s packed with natural antiseptic properties that help protect your skin from harmful bacteria and infections. Our marsh fleabane soap gently cleanses while delivering natural antiseptic benefits, leaving your skin feeling revitalized and protected without any harsh chemicals. Embrace the soothing and protective benefits of marsh fleabane and elevate your skincare routine 💜☺️ #oditibali #bumiherbsoditibali #skinrejuvenate #naturalsoap #scrubbarsoap #ecofriendlyskincare #marshfleabane #sensitiveskin #ConSantanderConecto  created by B.H.O.B with Tollan Kim’s Aesthetic",
+      "views": "47"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7432133610288794896",
+      "cardText": "110",
+      "altText": "Meet Dr. Anne @anne_marannu a Physical Medicine and Rehabilitation doctor, mother, and wife who knows the power of finding wellness in the little moments. ✨ Between helping patients heal, caring for her family, and managing life’s daily demands, Dr. Anne finds calm with small acts of self-care, like a warm shower with Oditi Bali’s Seaweed Scrub Bar Soap. 🌿 Her story reminds us that wellness isn’t about perfection; it’s about making space to reset, reconnect and to find our own flow into wellness. What’s your favorite way to find balance in busy day? #ALifeinBalance #OditiBali #NaturalWellness #BHOBcommunity #fyp #trending #wellness #infokesehatan created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "110"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7431404852288294160",
+      "cardText": "595",
+      "altText": "The tradition of herbal drinks is deeply rooted in communities that have grown and used herbs for health and healing across generations. 🌿🤍 Drinking herbal infusions is a lifestyle of wellness passed down as a cultural heritage, grounded in the wisdom of nature. Once associated with rural life, this tradition now flourishes in urban communities worldwide. At Bumi Herbs Oditi Bali, we are committed to bringing you the best of nature’s herbs, carefully selected to ensure you experience the true essence and benefits of herbal traditions. Embrace the richness of herbal culture and make it a part of your wellness journey ✨ #BumiHerbs #BumiHerbsOditiBali #herbalinfusion #herbalculture #naturewisdom #wellness created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "595"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7428882345719106832",
+      "cardText": "74",
+      "altText": "Wellness, the Indonesian Way 🌱❤️ In Indonesia, wellness isn’t a trend—it’s part of our culture. For centuries, we’ve turned to herbal remedies to heal, restore, and rejuvenate both body and mind. At BHOB, we honor these traditions through our products, making wellness accessible for modern life. Our herbal teas, supplements, and skincare products are rooted in Indonesian wisdom, harnessing the power of nature to bring balance, energy, and tranquility. Start your journey with us, and discover how ancient remedies can meet modern needs. #BumiHerbsOditiBali #indonesianwisdom #indonesianherbs #finestherbs #herbalremedy #wellness created by B.H.O.B with B.H.O.B’s suara asli - Bumi Herbs Oditi Bali",
+      "views": "74"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7428500350392356103",
+      "cardText": "274",
+      "altText": "Here's why drinking chai is so beneficial for your gut 🍵☺️ Chai helps alleviate common digestive issues like bloating, gas, and indigestion by soothing the digestive tract and making you feel more comfortable. The natural spices in chai stimulate the production of digestive enzymes, which enhances food breakdown and improves nutrient absorption. Embrace the digestive benefits of chai. Sip your way to a happier, healthier gut! 🌿✨ #ChaiForDigestion #NaturalWellness #HealthyGut\" created by B.H.O.B with B.H.O.B’s suara asli - Bumi Herbs Oditi Bali",
+      "views": "274"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7427007716998106388",
+      "cardText": "15",
+      "altText": "🎉 Special Promo Alert! 🎉 Ada potongan sebesar Rp50.000 untuk seluruh produk Bumi Herbs Oditi Bali di Blibli Store. Gunakan kode voucher BCALOKAL untuk dapatkan potongannya. Jangan sampai kelewatan, cek promonya dan rasakan pengalaman terbaik bersama produk herbal BHOB!! 🌿 Syarat dan ketentuan yang berlaku untuk Voucher Rp50.000: - Minimum transaksi Rp200 ribu dengan kartu Kredit BCA - Berlaku untuk 40 transaksi pertama/ Hari - Potongan harga tidak berlaku untuk kelipatan Transaksi - Potongan harga berlaku untuk pembelian produk dari seluruh brand pada microsite BCA Bangga Lokal di Platfrom Blibli.com - Customer bisa berbelanja menggunakan kode voucher *BCALOKAL* - Maksimum penggunaan kode promo untuk potongan harga sebanyak 3kali transaksi per 1 user ID selama Periode Pgoram - Periode 7 Oktober 2024 - 6 Januari 2025 Grab yours now and elevate your wellness journey. 💙❤️ created by B.H.O.B with Muspace Lofi’s Nice Day",
+      "views": "15"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7426294543982562581",
+      "cardText": "212",
+      "altText": "Stress is everywhere in today’s world. It’s hard to find peace when life never stops. At Bumi Herbs, we believe that nature holds the remedy. Our herbal supplements, like the calming Rosella Blend, are designed to help your body adapt to the pressures of modern life. Because true wellness comes from within. 🌿 Reconnect with nature. Reconnect with yourself. 🌿 #BumiHerbs #BumiHerbsOditiBali #HerbalInfusion #calming #stressrelieve #bali created by B.H.O.B with B.H.O.B’s suara asli - Bumi Herbs Oditi Bali",
+      "views": "212"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7425835101969288454",
+      "cardText": "147",
+      "altText": "Meet the star of our skincare line – Rosella. Used for centuries in Bali as a natural remedy. Rosella (Hibiscus sabdariffa) enhances skin's glow by using natural acids to gently exfoliate dead skin cells, revealing a brighter and smoother complexion. Its rich antioxidants, including vitamin C and anthocyanins, boost collagen production, which helps firm the skin and improve elasticity, giving a more radiant and youthful appearance. Additionally, rosella's hydrating properties lock in moisture, further promoting a healthy, dewy glow. #OditiBali #BumiHerbsOditiBali #skinrejuvenate #seaweedsoap #naturalsoap #rosellasoap  created by B.H.O.B with B.H.O.B’s suara asli - Bumi Herbs Oditi Bali",
+      "views": "147"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7425237825693519111",
+      "cardText": "133",
+      "altText": "In today’s world, life can feel like a constant race. But amidst the rush, there’s a simple way to restore balance. Our Herbal Infusions are crafted to help you reconnect, slow down, and heal from within. Ancient herbal wisdom meets modern needs. Whether it’s calming stress or boosting your energy, nature has the answer. Start your wellness journey with Bumi Herbs today 🌿🙌🏻 #BumiHerbs #BumiHerbsOditiBali #HerbalInfusion #wellness #healwithin #ancientwellness #bali #trending created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "133"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7424717813664763143",
+      "cardText": "114",
+      "altText": "Wellness isn’t about drastic changes – it’s about the small, consistent steps we take every day. In Bali, wellness starts with something as simple as washing your face with herbs or practicing breath awareness. Incorporate these mindful habits into your routine with Oditi Bali – each step brings you closer to balance. 🌸🧘‍♀️ #OditiBali #BumiHerbsOditiBali #skinrejuvenate #wellness #wellnessjournet #bali created by B.H.O.B with B.H.O.B’s original sound - Bumi Herbs Oditi Bali",
+      "views": "114"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7423692234480045317",
+      "cardText": "72",
+      "altText": "In a fast-paced world, sometimes the best solutions are the ones nature has already provided. At BHOB, we bring together centuries-old wisdom with modern wellness needs, cultivating herbs sustainably and naturally. 🌿✨ With Bumi Herbs, we focus on holistic health through powerful herbal infusions and supplements, designed to work in harmony with your body. And with Oditi Bali, we nourish your skin with 100% pure ingredients that rejuvenate from within, because true beauty begins with care from nature.  Join us on a journey back to nature—back to yourself 😊🍃 #NaturalWellness #BHOBLife #BackToNature #BumiHerbsOditiBali #Bali created by B.H.O.B with B.H.O.B’s suara asli - Bumi Herbs Oditi Bali",
+      "views": "72"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7423233210290539781",
+      "cardText": "111",
+      "altText": "Sodium Lauryl Sulfate (SLS) is a common ingredient found in many soaps and body washes. While it’s great for creating a rich lather, it might not be so great for your skin. 🌿 l Your skin deserves better! Choose soap made with natural, skin-friendly ingredients that cleanse without stripping your skin of its natural goodness. 🌸✨ #OditiBali #BumiHerbsOditiBali #scrubbarsoap #naturalsoap #slsfree #gentleskincare #responsiblebeauty #bali  created by B.H.O.B with Danilo Stankovic’s Pieces (Solo Piano Version)",
+      "views": "111"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7421490897579248901",
+      "cardText": "72",
+      "altText": "Rooted in Tradition, Nurturing Wellness 🌿🧘🏻‍♀️ Bumi Herbs represents a commitment to traditional healing practices and the timeless wisdom of nature.  #BumiHerbs #BumiHerbsOditiBali #Herbal Infusion #Naturalproduct #wellness  created by B.H.O.B with B.H.O.B’s suara asli - Bumi Herbs Oditi Bali",
+      "views": "72"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7420725883125697798",
+      "cardText": "158",
+      "altText": "The Ritual of Healing Through Herbs Imagine waking up each morning not in a rush, but with a mindful routine that brings balance to your mind and body. Our ancestors believed in the healing power of herbs, carefully hand-picking each plant to craft rituals that nourished their skin and soul.  At Oditi Bali, we continue this tradition – for you. 🌸 #OditiBali #skinrejuvenation #herbalwonders created by B.H.O.B with B.H.O.B’s suara asli - Bumi Herbs Oditi Bali",
+      "views": "158"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7404816889265868037",
+      "cardText": "293",
+      "altText": "Here’s how to detox your body! #BumiHerbsOditiBali #herbal #skincare #healthylifestyle created by B.H.O.B with TOKYO Lonesome Blue’s Jazz Bossa Nova",
+      "views": "293"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7402899143078841606",
+      "cardText": "349",
+      "altText": "Butuh minuman enak & energy-boosting untuk menemani kalian bekerja? Simak resep ini ya! #BumiHerbsOditiBali #herbal #herbalinfusion #chai created by B.H.O.B with Deza’s Sebuah Perjalanan",
+      "views": "349"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7402484785785982213",
+      "cardText": "310",
+      "altText": "Resep minuman wajib dicoba di tengah teriknya cuaca Bali! #BumiHerbsOditiBali #herbal #herbalinfusion #tea #refresher created by B.H.O.B with Jordan Susanto’s Senopati in the Rain",
+      "views": "310"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7393250373240098053",
+      "cardText": "86.9K",
+      "altText": "Jangan lupa luangkan waktu untuk merawat diri dari dalam dan luar dengan Bumi Herbs Oditi Bali! #BumiHerbsOditiBali #sensitiveskin #sabunviral  #barsoap #skincare created by B.H.O.B with daniella’s la petite fille de la mer",
+      "views": "86.9K"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7390701634071858437",
+      "cardText": "1235",
+      "altText": "Finally found the perfect herbal skincare for my skin 💚🌿 #BumiHerbsOditiBali #sensitiveskin #sabunviral #barsoap #skincare created by B.H.O.B with Xantesha’s SUNRISE (Super Slowed + Reverb)",
+      "views": "1235"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.tiktok.com/@bumiherbsoditibali/video/7389557918368058630",
+      "cardText": "382",
+      "altText": "Tim kulit sensitif harus cobain bar soap ini! #BumiHerbsOditiBali #sensitiveskin #sabunviral #sabunbatang #skincare created by B.H.O.B with Mi-on（みおん）’s BGM perfect for item description",
+      "views": "382"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7639643106450640146",
+      "cardText": "",
+      "altText": "A small essential, designed for everyday moments. Coming soon. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7638849289036352784",
+      "cardText": "",
+      "altText": "Before the store opens, a quiet routine begins the day. Our team takes a moment to prepare, reset, and approach each interaction with care, creating a thoughtful in-store experience from the very start. Visit us and discover care guided by what your skin truly needs. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7635967307218488593",
+      "cardText": "",
+      "altText": "Starting lip care can feel simple with the right guidance. Our team is here to walk you through easy steps that fit into your daily routine. Discover more in store. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7635966834025434385",
+      "cardText": "",
+      "altText": "Everyone has a few essentials they return to. We asked our customers to share two of their Sensatia favorites and what keeps them part of their daily routine. Visit our store and discover your own everyday essentials. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7632612618028469522",
+      "cardText": "",
+      "altText": "A closer look at what you can find in store this month. Our team is here to guide you through current offers and help you choose what fits your routine. Stop by and explore the essensials your skin needs. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7632123955775638801",
+      "cardText": "",
+      "altText": "\"A little self care goes a long way. Simple rituals, real glow with Sensatia\" -@pelangee__ created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7631475431178243344",
+      "cardText": "",
+      "altText": "A more sustainable way of living grows from small, consistent actions. Each step may feel simple, but together they move us forward. Share your habits to support sustainability in the comments to inspire others. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7628162627054750993",
+      "cardText": "",
+      "altText": "Through our collaboration with @bumijourney, we support mangrove and coral planting at Kepulauan Seribu as part of a long-term commitment to protecting and restoring ocean, one step at a time. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7628162463766236417",
+      "cardText": "",
+      "altText": "Do you know your packaging can have a second life? With Post Consumer Recycled Plastic materials and refill options, small choices can reduce plastic more than you think. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7623717056810110224",
+      "cardText": "",
+      "altText": "With Earth Day approaching on 22 April, we are reminded that small actions can create meaningful change. This month, enjoy double points for every empty bottle returned to any Sensatia store. Each return is part of a continued effort to support responsible recycling and care for the environment. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7623338034083237136",
+      "cardText": "",
+      "altText": "@anarghia stopped by Sensatia Margocity for a quick visit. Come by our store in Depok and take your time exploring different essentials to find what suits you best, just like she did. #CleanBotanicalSkincare created by Sensatia with Sensatia’s suara asli - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7621476764677623056",
+      "cardText": "",
+      "altText": "Cleansing Water or Cleansing Oil? Both cleanse the skin, but in very different ways. Discover which one suits your routine best. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7620735866029329681",
+      "cardText": "",
+      "altText": "\"I like to treat myself with one of my favorite brands, Sensatia, especially their Kakadu Plum Eye Serum. It makes my me time feel even nicer and more relaxing.\" -@cntyashaa #CleanBotanicalSkincare #mysensatiastory created by Sensatia with Sensatia’s suara asli - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7618023453555248401",
+      "cardText": "",
+      "altText": "Celebrate Raya with thoughtful savings through our Raya Special Deals. From curated sets to seasonal favorites, each offer is prepared with intention. Visit our stores and discover the one that fits your needs. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7617763497899740432",
+      "cardText": "",
+      "altText": "These are some of the questions we hear most often in our stores. From ingredients to our story, here are a few answers our customers are most curious about. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7614056007660096784",
+      "cardText": "",
+      "altText": "To give is to cultivate growth. This International Women’s Day, we honor women who lead with care, patience, and quiet resilience. #CleanBotanicalSkincare #InternationalWomensDay created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "not visible"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7613615692713037072",
+      "cardText": "1036",
+      "altText": "Sometimes, it’s the smallest details that make a gift truly meaningful. Thoughtfully chosen and carefully wrapped, the Ramadan Gift of Care includes complimentary gift wrapping to help you share something personal and heartfelt. Available at all Sensatia stores. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1036"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7611756865810140436",
+      "cardText": "1067",
+      "altText": "Our minds find comfort in repetition. Returning to the same moments of care, wherever the day takes you, helps build habits grounded in intention, patience, and consistency. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1067"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7611084840284245265",
+      "cardText": "1405",
+      "altText": "Wellness does not always need a perfect routine. Sometimes, it is about moving, breathing, and resetting after the day. This is how our team unwinds after work, through a game of badminton. Because resetting is not a luxury. It is a necessity. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1405"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7609906196505562385",
+      "cardText": "3212",
+      "altText": "Across different cities, our store teams share their journeys at Sensatia, the connections they build, and their hopes as the brand continues to grow. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "3212"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7609273717834665237",
+      "cardText": "1835",
+      "altText": "Let’s revisit first experiences, familiar scents, and memories that stay with our customers. With our anniversary just around the corner, we’re collecting wishes from our beloved customers, and we’d love to hear yours too. Share your wishes in the comments, and join us in celebrating 26 years of clean beauty. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1835"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7608867055894334736",
+      "cardText": "2359",
+      "altText": "Different years of experience come together for one simple challenge. A lighthearted moment wrapping our iconic natural soaps, where speed meets experience.⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "2359"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7608770655546313985",
+      "cardText": "871",
+      "altText": "This Ramadan, every gift carries a story. From listing each loved one’s name to choosing the right care for them, our team helps turn thoughtful intentions into gifts that feel personal. Complete your gesture with our Ramadan Gift of Care, a complimentary gift-wrapping service available at all Sensatia stores. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "871"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7608460861056896273",
+      "cardText": "1567",
+      "altText": "Original Soapless Facial Cleanser was created with one focus in mind: cleansing the skin while preserving its natural comfort. A simple approach that has remained relevant over time and continues to be trusted as part of a daily routine. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1567"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7608460569569463553",
+      "cardText": "1391",
+      "altText": "Our new store is now open at Mall of Indonesia, Jakarta. Located in the heart of Kelapa Gading, the store is a welcoming space to explore Bali-inspired botanical skincare, carefully formulated for everyday care. Visit us on Ground Floor and let our team guide you in finding a routine that suits your skin. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1391"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7606249627137903889",
+      "cardText": "3482",
+      "altText": "Thoughtfully curated with body butter, body scrub, and lip care, the Golden Glow Set Collection is designed to nourish, smooth, and soften skin from head to toe, wrapped in an exclusive velvet pouch that makes a beautiful gift or a well deserved treat for yourself, now available in store and online. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "3482"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7599538601294122241",
+      "cardText": "4571",
+      "altText": "Shopping at Sensatia can be more rewarding than you think. From member perks to other little details, here are a few tips to help you get more from every visit. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "4571"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7598031620125281537",
+      "cardText": "1714",
+      "altText": "Simple routines, practiced regularly, can help keep skin feeling healthy, balanced, and well cared for. What’s your most important basic skincare that you cannot miss? #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1714"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7599458757373922577",
+      "cardText": "2778",
+      "altText": "We’re mindful of what we eat, but what about what touches our skin? Choosing natural skincare is a simple way to extend that care into our everyday rituals. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "2778"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7598026461810937089",
+      "cardText": "2344",
+      "altText": "Simple rituals shaped the way our founder lived in Bali. They reminded him to move with intention, stay connected, and care with purpose. These values remain at the heart of everything we do at Sensatia today. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "2344"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7598014873577999632",
+      "cardText": "991",
+      "altText": "\"The art of making Lulur. Here in Indonesia, before soap, our ancestors used Lulur. Inspired by this ritual, Sensatia created their Balinese Herbal Lulur Natural Soap.\" -@immariamutiara #CleanBotanicalSkincare #mysensatiastory created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "991"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7597714018270317825",
+      "cardText": "1385",
+      "altText": "Well-being often grows beyond the workspace. After working hours at Sensatia, Cory finds balance and clarity through free diving, a personal practice that helps her stay connected to her body, mind, and the world around her. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1385"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7597700006354734337",
+      "cardText": "1190",
+      "altText": "\"A little slow mellow flow and a little shopping at Sensatia after that\" -@jannatall created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1190"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7597378437107502352",
+      "cardText": "1169",
+      "altText": "When you sleep, your skin takes time to recover. A sleeping mask is a simple step that supports overnight care. Here are four reasons why. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1169"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7597378239513758977",
+      "cardText": "1067",
+      "altText": "Chitchat with @mandycj_ on how she slows down and resets her overproductive days. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1067"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7595014728074726673",
+      "cardText": "1588",
+      "altText": "Skincare begins with mindful, everyday choices. It’s the small habits practiced consistently that gently support skin health over time. Hear from our team as they share everyday routines that can support your skin health and overall well-being. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1588"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7590263522450214151",
+      "cardText": "1108",
+      "altText": "Every ending creates an opportunity for a fresh start, with today’s routines quietly shaping what comes next. As we enter a new chapter, what intention are you choosing to carry this year? #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1108"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7589935632315583762",
+      "cardText": "506",
+      "altText": "From new collections and store openings to meaningful moments with our community, 2025 was a year of growth and gratitude. This year also brought meaningful recognition from notable beauty awards for our dedication to clean beauty. Here’s to creating more mindful moments together in 2026. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "506"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7587718689441533192",
+      "cardText": "864",
+      "altText": "Sweet moments shared in the warmth of the season. May this Christmas fill your days with gratitude, togetherness, and the joy of giving to those who mean the most. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "864"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7587718278693408008",
+      "cardText": "1126",
+      "altText": "A small gesture can brighten an entire day. Today, we shared a little gift with our customers as a reminder of the connection that inspires us. What quiet moment of kindness has brought you joy lately? #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1126"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7587717293656886549",
+      "cardText": "377",
+      "altText": "Try these simple ways to turn everyday moments into rituals of relaxation. Whether diffused through the air or warmed by your hands, essential oils bring a quiet sense of balance to each moment. Which one is your favourite way to unwind? Ubah momen sederhana menjadi ritual relaksasi. Baik melalui aroma menenangkan yang menyebar di udara atau sentuhan hangat di kulit, essential oil menghadirkan ketenangan dan keseimbangan di setiap momen. Yang mana cara favoritmu untuk relaksasi dengan essential oil? #CleanBotanicalSkincare created by Sensatia with Mpax’s LIMITS THE SKY",
+      "views": "377"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7587716113266396424",
+      "cardText": "394",
+      "altText": "\"A longer journey that brings new perspectives. Simple rituals that bring calm now find a new home. Sensatia arrives from Bali to Paris Van Java Lifestyle Resort Ground Floor. Discover your space. Discover your ritual.\" -@wendazidah #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "394"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7587715451258506514",
+      "cardText": "467",
+      "altText": "As our team prepares for their holidays, they tell us which Sensatia essentials they need and the reason behind it. From tropical humidity to cooler air, we love seeing how everyone listens to their skin before the journey begins. Which product would you choose? #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "467"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7587714818165968148",
+      "cardText": "343",
+      "altText": "Discover how each scent in our Elements Fragrance Collection brings calm, warmth, and character to your day. Crafted with natural essential oils, every fragrance carries gentle aromatherapy benefits that uplift your mood and enrich the moments that matter most. Rasakan bagaimana setiap aroma dari Elements Fragrance Collection menghadirkan ketenangan, kehangatan, dan karakter di keseharian kamu. Diformulasi dengan essential oil, setiap aromanya membawa manfaat aromaterapi yang menenangkan suasana hati dan memperkaya momen spesialmu. #CleanBotanicalSkincare created by Sensatia with Jianteng’s Bach unaccompanied cello suite \"Prelude\"",
+      "views": "343"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7587712921837341970",
+      "cardText": "299",
+      "altText": "\"Travel moves fast and sometimes i just need one quiet moment. One spray of @sensatiabotanicals perfume softens the noise and bring me back to myself. A small moment of calm I can carry anywhere.\" -@dimaskaisar #CleanBotanicalSkincare #mysensatiastory created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "299"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7582900303234616577",
+      "cardText": "935",
+      "altText": "Perfect holiday moments begin with simple acts of care from Sensatia. Let's take a moment to pause, unwind, and reconnect with yourself and your loved ones. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "935"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7582066659326774544",
+      "cardText": "963",
+      "altText": "At Sensatia, wellness is a shared journey. Through yoga and meditation, Dhayana connects with the community, finding calm, empathy, and quiet strength in every shared moment. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "963"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7579921776549924112",
+      "cardText": "1079",
+      "altText": "More than just a tree, the coconut is part of Bali’s heritage. Every part of it, from the leaves to the oil, is used wisely and reflects a harmonious connection between the Balinese people and nature. #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1079"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7578418998631468308",
+      "cardText": "531",
+      "altText": "Your skin speaks in subtle ways through dryness, tightness, or excess oil. When you take a moment to listen, you begin to understand what it truly needs to stay balanced and radiant.⁠ ⁠ Kulit berbicara lewat tanda-tanda kecil seperti gejala kering, kencang, atau berminyak. Saat kamu berhenti sejenak untuk mendengarkan, kamu akan mulai memahami apa yang benar-benar dibutuhkan kulitmu agar tetap seimbang dan bercahaya.⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "531"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7578416746525101332",
+      "cardText": "385",
+      "altText": "A gentle start to the day with @ci.pop and the Sensatia Daily Essential Kit. Simple, mindful steps that keep her skin hydrated and balanced throughout the day.⁠ ⁠ #mysensatiastory #CleanBotanicalSkincare created by Sensatia with Cozy-Cozy-Moodscape’s Library Vibes",
+      "views": "385"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7578416199961201940",
+      "cardText": "965",
+      "altText": "\"Visited the Sensatia store and loved the calming aromas and thoughtful clean beauty range. If you’re in Pakuwon Mall Bekasi, it’s definitely worth a stop.\" -@putrighafar⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "965"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7578415724696259861",
+      "cardText": "331",
+      "altText": "Shop your favorites in-store and bring back your empties to earn points. A simple gesture that cares for the planet while rewarding you in return.⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "331"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7578415367828049173",
+      "cardText": "1164",
+      "altText": "\"Stocking up on my essentials at Living World Denpasar\" -@laylaagibbs⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "1164"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7578414983311068437",
+      "cardText": "288",
+      "altText": "A new space to experience Bali-inspired skincare is now open at K Mall at Menara Jakarta. Discover our collection of clean botanical skincare thoughtfully crafted to nurture your skin. Visit us on Ground Floor, and let our team help you find the best routine your skin needs.⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "288"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7578414576660729109",
+      "cardText": "293",
+      "altText": "This gifting season, every thoughtful gesture deserves a beautiful touch. Experience The Art of Gifting by wrapping your gifts with extra care through our complimentary gift box service, now available at all Sensatia stores.⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "293"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7571387221182385428",
+      "cardText": "327",
+      "altText": "This festive season, share warmth through simple, thoughtful gestures. Discover the art of gifting, coming soon at Sensatia stores.⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "327"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7571385362845568277",
+      "cardText": "597",
+      "altText": "Born from the rich soil of Bali, Sensatia grows through gratitude for nature, its people, and the harmony they share.⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Tsaqib’s Mau Tak Mau - Remix Dance Porto",
+      "views": "597"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7571384657942531348",
+      "cardText": "561",
+      "altText": "Every touch, every scent, every texture tells a story. Discover skincare as a sensory experience. Crafted to soothe, refresh, and connect you with nature’s essence.⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "561"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7567275553909247253",
+      "cardText": "3192",
+      "altText": "By becoming a Sensatia member, you’re doing more than just shopping, you’re joining a shared commitment to sustainability. Every purchase and every empty bottle you return contributes to a cycle of care for the planet while earning you membership points. Visit our store and let our team guide you through the simple steps to join.⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "3192"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.tiktok.com/@sensatiabotanicals/video/7567272185778244885",
+      "cardText": "362",
+      "altText": "\"From the coastline of Bali to the heart of Bandung, Sensatia is nestled within @summareconmall.bandung. A calm escape where nature meets self-care. Step inside and discover what nature made for you\". -@dimaskaisar⁠ ⁠ #CleanBotanicalSkincare created by Sensatia with Sensatia’s original sound - Sensatia",
+      "views": "362"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7639952589961956629",
+      "cardText": "232",
+      "altText": "Rennie reveals a truth. If sustainability is inconvenient most people won’t stick to it. Meet Alner, where convenience meets sustainability  #podcast #recycle #sustainability #eco #greenrevolution  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "232"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7639259996647116053",
+      "cardText": "503",
+      "altText": "Some pain comes from silence, from years of not having a voice.  Join the conversation at the For People. For Earth. For Us podcast. Launching May 18th on YouTube. Follow Utama Spice #podcast #crying #voiceless #emtional #empowerment  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "503"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7638915289152818452",
+      "cardText": "4259",
+      "altText": "What if the answer to protecting the forest was already there?  Find out more on For People. For Earth. For Us. The podcast. Launching May 18th on YouTube. Follow Utama Spice  #podcast #sustainability #forest #dayak #agroforestry  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "4259"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7638512167251234069",
+      "cardText": "3410",
+      "altText": "What if cutting down the forests was the only way to feed your family?  Join the conversation with Dirk from Forest Wise.  For People. For Earth. For Us. Launching May 18th on YouTube  #podcast #sustainability #forest #dayak #controversial  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "3410"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7637339164563803412",
+      "cardText": "352",
+      "altText": "Period products are bot just waste. They are a body issue too.  For People. For Earth. For Us.  Launching May 18th on YouTube. Follow Utama Spice  #podcast #period #hormones #sustainability #taboo  created by Utama Spice with 茶葉のぎか’s cherry bear",
+      "views": "352"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7637016028999912724",
+      "cardText": "34.4K",
+      "altText": "What do taboos, fear, and a Tyrannosaurus Rex have in common?  Apparently this podcast.  For People. For Earth. For Us.  Launching May 18th on YouTube. Follow Utama Spice  #podcast #sustainability #recycle #taboo #controversial  created by Utama Spice with sakuracloud’s miffy cafe",
+      "views": "34.4K"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7636588630546337045",
+      "cardText": "713",
+      "altText": "AI changed her life, but not the kind you think 🤔  For People. For Earth. For Us. Launching May 18th on YouTube. Follow Utama Spice.  #podcast #learning #sustainability #textile #recycle  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "713"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7636221347240234260",
+      "cardText": "17.5K",
+      "altText": "What happens when a woman who was never allowed to question things starts asking harder questions?  For People. For Earth. For Us. Launching May 18th on YouTube  #podcast #loveyourself #learning #sustainability #textile  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "17.5K"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7635849427751669012",
+      "cardText": "126K",
+      "altText": "This is not a podcast, it is a conversation we need to have.  For People. For Earth. For Us.  Launching May 18th on YouTube. Follow Utama Spice  #podcast #taboo #controversial #periods #blackmarket  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "126K"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7633714550394621205",
+      "cardText": "742",
+      "altText": "We can’t lie, sometimes working is tiring.. The pressure, the amount, the commute, and the deadline. But, we still went above and beyond because there is something that we wanted! That we have to fight to earn it! This is some of our motivation to keep on fighting. What is yours? #utamaspice #sustainableliving created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "742"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7627870404844981524",
+      "cardText": "590",
+      "altText": "Getting our cardio of the day while shooting for some video with Szhee Rose #utamaspice  created by Utama Spice with FASSounds’s Upbeat Funk",
+      "views": "590"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7626569315793292564",
+      "cardText": "810",
+      "altText": "Yanto says the floods are not a mystery. Forest has been cleared. Riverbanks have lost the trees that hold water back 🌲🌱 #sustainability #naturalproducts #rainforest #ecofriendly #sustainableskincare  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "810"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7625452727023258901",
+      "cardText": "251",
+      "altText": "If you want one gentle reliable staple for self care, this is a good one ☝️  #sustainability #naturalskincare #naturalproducts #skincare #skintok  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "251"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7624077802085600532",
+      "cardText": "80.9K",
+      "altText": "They are running from Bali to Jakarta. Not because it is inspiring, but because it’s necessary. One mission. Protect our rivers. Plastic pollution is our responsibility ❗️🗣️ #sustainability #pollution #plasticpollution #cleanup #sungaibersih @Sungai Watch  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "80.9K"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7623698985777106197",
+      "cardText": "378",
+      "altText": "This is grassroots leadership. It is not theory. It is a practical goal.  Increase community income beyond day to day labor by building stronger more reliable local production. While using it to preserve the rainforest 🌲🌴 #sustainability #rainforest #ecofriendly #sustainableskincare #greenrevolution  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "378"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7621748887555951892",
+      "cardText": "298",
+      "altText": "Living in Bali means you see plastic in the rice fields, rivers, and oceans. It bexomes impossible to ignore.  This is why we are join Run For Rivers by Sungai Watch as they run 1200km from Bali to Jakarta to push for cleaner rivers. If you want to join come to the first leg from Pererenan to Kedongan on March the 28th. Alternatively buy out soap on the 28th & 29th, and 100% of proceeds will go to Sungai Watch.  @Sungai Watch @Ria Templer  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "298"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7620716444917222676",
+      "cardText": "8923",
+      "altText": "Our plastic does not disappear. It ends up in rivers and oceans.  On March 28th and 29th we are giving away 100% of our soap sales proceeds to @Sungai Watch for Run For Rivers.  #sustainability #beachcleanup #rivercleanup #ecofriendly #bali  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "8923"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7618132701576498452",
+      "cardText": "827",
+      "altText": "udah bener kan ya?🤭 created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "827"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7618129269797014804",
+      "cardText": "329",
+      "altText": "Soalnya mumpung lagi pada diskon😩 #promo #diskon #checkout #pov  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "329"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7618058017627557140",
+      "cardText": "433",
+      "altText": "Tips buat gen z yang gampang ke distract🙂‍↔️ #genz #salfok #tips #promodiskon  created by Utama Spice with OfficialRydellCDJR’s original sound",
+      "views": "433"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7618052757341195540",
+      "cardText": "788",
+      "altText": "Ada banyak banget diskonnya. Jangan sampai ketinggalan guys #promo #diskon #thrsale #promodiskon #promogajian  created by Utama Spice with Colorbox Indonesia’s original sound - Colorbox Indonesia",
+      "views": "788"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7618048440593075477",
+      "cardText": "390",
+      "altText": "Langsung jadi orang penting deh #promo #lebaran #dramakantor  created by Utama Spice with Ebasco Elektronik’s suara asli - Ebasco Elektronik",
+      "views": "390"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7616583487130307860",
+      "cardText": "371",
+      "altText": "Getting ready for today’s Factory Tour✨ #tour #factorytour  created by Utama Spice with Loi’s original sound",
+      "views": "371"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7616190002111761684",
+      "cardText": "736",
+      "altText": "Apa tuhh yang menarik👀  Apalagi kalo bukan promo besar-besaran dari utama spice! Ada diskon up to 40%. Tunggu apalagi langsung check out sekarang🤩 #promo #promogajian #paydaysale #diskon  created by Utama Spice with ella sikmacuy😹’s suara asli - Ellα, Mingyu's gf",
+      "views": "736"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7615886039164701972",
+      "cardText": "731",
+      "altText": "You do not need a perfect routine. You need a simple one you can repeat.  What is one thing you do in the morning that makes you feel better? 💐  #podcast #morningroutine #wellness #truth #ritual  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "731"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7615072337842507028",
+      "cardText": "746",
+      "altText": "Panglima DISKON! Yuk join live sekarang buat dapetin diskon up to 40%🤩 #promotiktok #promomakangajian #payday #diskon #gajiansale  created by Utama Spice with XmegaLxl’s JET SET 19.12 DROP",
+      "views": "746"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7613951454763584788",
+      "cardText": "388",
+      "altText": "Your skincare routine might be the reason your skin is freaking out 😤😥 #skincare #naturalskincare #skintok #wellness #skincareroutine  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "388"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7612910136599940373",
+      "cardText": "202",
+      "altText": "For people. For earth. For US. it sounds simple, but it changes everything.  Watch and learn what it really means.  #podcast #sustainability #ecoproducts #wellness #naturalskincare  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "202"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7611727830967274772",
+      "cardText": "295",
+      "altText": "Persiapan dulu sebelum live hari ini🏋🏼 Jangan sampai ketinggalan diskon besar-besaran spesial ramadan!✨#live #promolive #ramadansale #hostlive  created by Utama Spice with Sports🏈🥇🏀🥈’s original sound",
+      "views": "295"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7611405008805825812",
+      "cardText": "184",
+      "altText": "Jangan sampai ketinggalan! #utamaspice  #promo #diskon  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "184"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7611212786806328588",
+      "cardText": "18.5K",
+      "altText": "BURUAN CHECKOUT SEBELUM KEHABISAN! created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "18.5K"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7611096040120339733",
+      "cardText": "8400",
+      "altText": "Jangan sampai ketinggalan Live  spesial Ramadhan Big Sale 27-28 Februari 2026❗️Pantengin terus karna ada diskon besar-besaran cuma di Live🤩❗️Yuk Join! #promo #diskon #paydaysale #ramadansale #promolive created by Utama Spice with Chill Music Enthusiast’s The Lamp is Low by Laurindo Almeida",
+      "views": "8400"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7610770203684719892",
+      "cardText": "1048",
+      "altText": "Behind the scene packing pesanan kamu!📦✨ #packingorders #promo #packing #behindthescenes #banjirorderan  created by Utama Spice with Mine’s suara asli - (◍•ᴗ•◍)",
+      "views": "1048"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7610272889559911701",
+      "cardText": "160",
+      "altText": "A good beginner kit covers the basics. Calm, clarity, comfort, and practical skin support. Find out more from Ria 🧘‍♀️🗣️ #essentialoils #ecofriendly #aromatherapy #naturalskincare #wellbeing  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "160"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7609883632689319189",
+      "cardText": "744",
+      "altText": "This is a reminder, failure is a real part of business and a real part of success. Self doubt can quietly kill big dreams 🗣️ #podcast #business #failure #success #sustainability  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "744"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7608386994451827988",
+      "cardText": "191",
+      "altText": "Creating change is a lot. Because you are fighting the system. This is why we are telling these stories.  Not the hero version, but the real version  #changemakers #sustainability #greenrevolution #ecofriendly #podcast  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "191"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7607268497470557460",
+      "cardText": "813",
+      "altText": "A dry lighting strom, a single strike. Then everything changed ⚡️ #wellbeing #lightning #fire #psychology #podcast  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "813"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7604695321729305876",
+      "cardText": "254",
+      "altText": "A simple ritual fo slow days. Small care counts. DIY coffee scrub to help buff away tired skin 😴 #diyskincare #naturalskincare #wellness #ritual #skintok  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "254"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7603665576602537236",
+      "cardText": "692",
+      "altText": "Anxiety is the mind trying to control the future. Self-doubt is the price it charges 🗣️ #wellness #psychology #wellbeing #podcast #healing  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "692"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7603191893240909076",
+      "cardText": "164",
+      "altText": "Not everything needs a mystery ingredient. Skip the harmful phthalates, and chose simple, quality ingredients 🌱 #wellness #aromatherapy #essentialoils #perfume #fragrancetiktok  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "164"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7602819477885095189",
+      "cardText": "765",
+      "altText": "Rest requires safety. When someone is afraid to close their eyes, the body is telling the truth. It doesn’t feel safe yet  #psychology #podcast #wellbeing #wellness #healing  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "765"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7602450527770889493",
+      "cardText": "212",
+      "altText": "Ritual is repetition with intention, Nutmeg Essential Oil is a warm grounding note that helps the mind settle 🧘‍♀️ #aromatherapy #nutmeg #essentialoils #wellness #relaxing  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "212"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7602112192380538132",
+      "cardText": "553.3K",
+      "altText": "For People. For Earth. For Us. It sounds simple, but it changes everything.  Learn what it really means, and why we built Utama Spice around it 🌱 #sustainability #naturalproducts #aromatherapy #podcast #ecofriendly  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "553.3K"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7600652147428019477",
+      "cardText": "823",
+      "altText": "What abuse does to you years later. Learn more about Kim’s story on our Podcast, available on our YouTube page ✏️ #psychology #boundaries #trauma #healing #childhood  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "823"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7600223378674322708",
+      "cardText": "227",
+      "altText": "Your empty bottle isn’t trash, it’s a discount 💰 #naturalskincare #aromatherapy #ecofriendly #greenrevolution #sustainability  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "227"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7599913589771635989",
+      "cardText": "399",
+      "altText": "Some people don’t attack you head on. They smile, they nod, and quietly poke holes in your ship. That’s wjy boundaries are so important 🙏🏽 #psychology #boundaries #childhood #healing #podcast  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "399"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7598400986385829140",
+      "cardText": "441",
+      "altText": "We made refilling easy, come by and refill your favorite bottles. Whatever your bottle refill it. ✨ #sustainability #refill #ecofriendly #greenrevolution #green  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "441"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7596901383056542997",
+      "cardText": "360",
+      "altText": "More step’s doesn’t mean more glow, sometimes it’s just more inflammation 🙊 #minimalistskincare #naturalskincare #naturalproducts #wellness  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "360"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7595410606962822421",
+      "cardText": "259",
+      "altText": "Make your own sleep blend, because counting sheep is outdated 🐑 #aromatherapy #diyskincare #makeyourownskincare #essentialoils  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "259"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7594319699907759381",
+      "cardText": "1778",
+      "altText": "“Just relax” is terrible advice. Lavender actually helps. Buy the bottle, thanks yourself later 🙏 #essentialoils #lavender #aromatherapy #naturalproducts #wellness  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "1778"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7592118405134552340",
+      "cardText": "822",
+      "altText": "This is your reminder that you don’t need a 12-step routine, a $90 detox, or a journaling montage to be OK 🙃 #wellness #fakeguru #satire #canggu #perfomative  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "822"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7591732885225360661",
+      "cardText": "346",
+      "altText": "POV: trying to find a normal guru in Canggu… and everyone is certified in something they made up on Canva 😂 #satire #naturalskincare #bali #aromatherapy #selfcareroutine  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "346"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7585453181585427733",
+      "cardText": "264",
+      "altText": "Give them a smell to remember this is Christmas #giftideas #naturalskincare #christmas #aromatherapy #essentialoils  created by Utama Spice with Utama Spice’s suara asli - Utama Spice",
+      "views": "264"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7585094214103387412",
+      "cardText": "202",
+      "altText": "Because a gift doesn’t always have to be for someone else  #naturalskincare #giftideas #christmas #ecofriendly #aromatherapy  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "202"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7584341131962469652",
+      "cardText": "195",
+      "altText": "The glow, the gift, the tree. A box full of care, that reminds them you thought of them 😌✨ #naturalskincare #giftideas #christmas #ecofriendly #aromatherapy  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "195"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7583900829250243860",
+      "cardText": "210",
+      "altText": "Some gifts feel like opening sunlight. Our Immortele Set is crafted for renewal. Where acient healing meets modern skincare  #naturalskincare #giftideas #christmas #unboxing #ecofriendly  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "210"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7582098202044747029",
+      "cardText": "319",
+      "altText": "🚨 12.12 ALERT Diskon 20% ALL ITEMS‼️ Berlaku di seluruh marketplace dan offline store Utama Spice. Saatnya stock up produk natural favoritmu ❤️ #promo1212 #1212megasale #skincare #1212sale #naturalskincare  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "319"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7581677490570054933",
+      "cardText": "209",
+      "altText": "The best gifts don’t shout, they quietly say “I thought of you”.  #aromatherapy #naturalskincare #giftideas #christmas #naturalproducts  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "209"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7581302837867531540",
+      "cardText": "191",
+      "altText": "Some gifts feel like opening sunlight. This season give them the gift of smile with our aroma sets ✨🌸 #aromatherapy #giftideas #naturalskincare #christmas #selfcareroutine  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "191"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.tiktok.com/@utamaspice/video/7580195644443348244",
+      "cardText": "198",
+      "altText": "Every yogi has their flow, every mat deserves its own scent 🌸✨ #yoga #ritual #selfcareroutine #aromatherapy #naturalproducts  created by Utama Spice with Utama Spice’s original sound - Utama Spice",
+      "views": "198"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7302296115930615045",
+      "cardText": "21.4K\nPinned",
+      "altText": "STAND UP FOR HUMANITY in Gaza, Palestine 🍉 Hari ini bersama @WeCare.id, @Nessie Judge, dan rekan-rekan media, kami menyuarakan dukungan kepada warga Palestina yang membutuhkan bantuan air, makanan, kesehatan, pendidikan, dan kebebasan. Sebab apa yang terjadi terhadap warga sipil yang tak berdosa di Palestina merupakan hal yang melanggar prinsip-prinsip dasar kemanusiaan dan hak asasi manusia. Untuk itu, The Body Shop memberikan bantuan senilai Rp 1 Milyar, dan secara proaktif mengajak seluruh elemen masyarakat untuk berpartisipasi. Yuk, ulurkan tanganmu dengan berdonasi di toko The Body Shop terdekat tanpa perlu melakukan transaksi! Kamu juga bisa memberikan donasi secara online melalui https://wecare.id/ created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "21.4K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7625215408529837320",
+      "cardText": "33.6K",
+      "altText": "Share yuk, barang apa yang iconic dan paling kamu inget dari tahun 90an?😛💜 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "33.6K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7622097552111963399",
+      "cardText": "13.5K",
+      "altText": "Calling all 90s babies… what do you miss the most from the 90s?💜 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "13.5K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7622096781219810567",
+      "cardText": "8666",
+      "altText": "If you know, you know 💜 The iconic Dewberry is officially back. Who’s excited? created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "8666"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7617043352227302663",
+      "cardText": "28.2K",
+      "altText": "Kasian banget Cahyani🥲 Btw mau ngingetin, besok Member’s Day lho!💚 Dapatkan benefit-benefit ini: 💚 Belanja produk apa pun di Website atau Mobile App The Body Shop dapat Double Points 💚 Bawa kemasan kosong The Body Shop ke Offline Store dapat 2x Points 💚 Belanja bawa Tote Bag The Body Shop ke Offline Store dapat Extra 10 Points 💚 Bawa Refill Bottle ke Offline Store mendapatkan Special Price Rp99.000 pembelian refill product (excl. shampoo & conditioner) 💚 Beli Refill Product di Offline Store (harga normal Rp139.000) mendapatkan Free Refill Bottle (excl. shampoo & conditioner) created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "28.2K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7616297577280982279",
+      "cardText": "53.1K",
+      "altText": "Gimana? Udah belanja apa aja di THR Sale kali ini?🥰🥰🥰 Yuk ke store The Body Shop terdekat untuk dapetin discount up to 50%❤️ created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "53.1K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7612927447587212552",
+      "cardText": "90.1K",
+      "altText": "Special 3.3: Starts from 33k!🔥 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "90.1K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7608860445910371592",
+      "cardText": "9238",
+      "altText": "Sweet Ramadan treats for your skin ✨ Limited-edition favorites that smell like comfort and celebration✨ created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "9238"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7608859000314121490",
+      "cardText": "8880",
+      "altText": "A fragrance that feels made for Ramadan. Sweet like ajwa, warm like honey🧡 Ada yang udah coba aromanya?✨ created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "8880"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7606908648639483154",
+      "cardText": "12.9K",
+      "altText": "Pstttt mau ngingetin kalau hari ini tanggal 15🥰 Saatnya BBOB dan dapetin 2x points untuk setiap kemasan kosong yang dikembalikan😉 Nggak hanya itu, ada benefit lainnya yang bisa kamu dapetin hari ini: ✨ Bawa tote bag The Body Shop ke Offline Store dapat Extra 10 Points ✨ Member belanja produk apa pun di Website atau Mobile App The Body Shop dapat Double Points dengan minimal belanja Rp500.000 dan maksimal Rp2.000.000 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "12.9K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7602938546751720711",
+      "cardText": "15.2K",
+      "altText": "Kalo product The Body Shop favorit kamu apa?🥰 created by The Body Shop Indonesia Store with Saymon Cleiton’s Relaxation in the Multiverse (Remix)",
+      "views": "15.2K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7601887741835480327",
+      "cardText": "11.6K",
+      "altText": "DISCOUNT UP TO 50% ONLY ON 2.2🔥🔥🔥 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "11.6K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7601475228232879367",
+      "cardText": "10.4K",
+      "altText": "Kalo dapet 100k kamu mau beli apa di The Body Shop?🤣 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "10.4K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7598834594409909512",
+      "cardText": "18.6K",
+      "altText": "Get ready for PAYDAY PROMO🔥 Dapetin discount up to 30%! Jangan kelewatan yaaa🔥 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "18.6K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7595898212922264840",
+      "cardText": "18K",
+      "altText": "Your bathroom's refreshingly iconic scent🤍 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "18K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7594455307905010952",
+      "cardText": "18.8K",
+      "altText": "Turn your me-time into a spa escape ✨ From soothing body creams to indulgent scrubs and oils, each range is designed to match your mood and your ritual 🤍 So… which one are you today? created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "18.8K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7591069307686423826",
+      "cardText": "35.2K",
+      "altText": "Post-holiday glow doesn’t have to end 🌺✨ Wrap your skin in the comforting hydration of Hawaiian Kukui Cream and turn everyday moments into self-care rituals 🤍 created by The Body Shop Indonesia Store with user38578899503’s original sound",
+      "views": "35.2K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7589209600604294407",
+      "cardText": "559.4K",
+      "altText": "The year end sale isn’t over yet❤️ Enjoy up to 50% off and grab your favorite products at the nearest store🫰🏼🥰 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "559.4K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7585507920125775111",
+      "cardText": "146.8K",
+      "altText": "🚨 BUY 1 GET 1 ON ALL BODY MIST 🚨 Kapan lagi ada promo se-wow ini?!? Grab your favorite scent, and get one more for FREE! 😘#MeuEstiloHRV  created by The Body Shop Indonesia Store with Queens Road, Fabian Graetz’s FEEL THE GROOVE",
+      "views": "146.8K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7585393889918323976",
+      "cardText": "16.6K",
+      "altText": "Share yuk isi blind box kamu! Btw blind box masih available di stores berikut lho: 📍 TBS Kota Casablanca Jakarta 📍 TBS Pakuwon Supermal Surabaya 📍 TBS Summarecon Mall Serpong 📍 TBS Pondok Indah Mal Jakarta 📍 TBS Kelapa Gading Mal Jakarta 📍 TBS Plaza Senayan Jakarta 📍 TBS Sun Plaza Medan 📍 TBS Grand Indonesia Jakarta 📍 TBS Aeon Mall BSD 📍 TBS Pakuwon Mall Yogyakarta 📍 TBS Central Park Jakarta 📍 TBS 23 Paskal Shopping Center 📍 TBS Bintaro Exchange Jakarta 📍 TBS Summarecon Mall Bekasi 📍 TBS Tunjungan Plaza 4 Surabaya 📍 TBS DP Mall Semarang 📍 TBS Deli Park Medan 📍 TBS Plaza Ambarrukmo 📍 TBS Living World Denpasar 📍 TBS Senayan City Jakarta 📆20-21 December ⏰14.00 - 15.00 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "16.6K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7582949817828068626",
+      "cardText": "16K",
+      "altText": "Our BLIND BOX is now available in stores: 📍 TBS Kota Casablanca Jakarta 📍 TBS Pakuwon Supermal Surabaya 📍 TBS Summarecon Mall Serpong 📍 TBS Pondok Indah Mal Jakarta 📍 TBS Kelapa Gading Mal Jakarta 📍 TBS Plaza Senayan Jakarta 📍 TBS Sun Plaza Medan 📍 TBS Grand Indonesia Jakarta 📍 TBS Aeon Mall BSD 📍 TBS Pakuwon Mall Yogyakarta 📍 TBS Central Park Jakarta 📍 TBS 23 Paskal Shopping Center 📍 TBS Bintaro Exchange Jakarta 📍 TBS Summarecon Mall Bekasi 📍 TBS Tunjungan Plaza 4 Surabaya 📍 TBS DP Mall Semarang 📍 TBS Deli Park Medan 📍 TBS Plaza Ambarrukmo 📍 TBS Living World Denpasar 📍 TBS Senayan City Jakarta 13-14 December & 20-21 December* *Khusus untuk daerah Medan 20-21 December & 25-26 December created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "16K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7582188225205161223",
+      "cardText": "107.1K",
+      "altText": "SAVE UP TO 70% OFF ONLY ON 12.12🔥🔥🔥 Stay tune!😬 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "107.1K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7582175840809602312",
+      "cardText": "12.5K",
+      "altText": "Holiday season is here and so are our newest treats🎄❤️ Step into the holiday spirit at SCBD Park and experience our newest launches💫 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "12.5K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7580292823401106695",
+      "cardText": "5830",
+      "altText": "Visit out booth at @officialfdxbeauty 🙌🏼 Come and enjoy our best deals: 💗 Flash Sale up to 70% off 💗 Sale up to 50% off 💗 Special Price from 49k 💗 Limited Edition special discount 20% 💗 Buy 1 get 1 minis 💗 Fragrance Mist start from 99k 💗 Free gift wrapping 💗 Freebies 📍 Jakarta International Convention Center 📆 4-7 Desember 2025 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "5830"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7577384296210599176",
+      "cardText": "5949",
+      "altText": "BLIND BOX IS FINALLY BACK! 🎁🎁🎁 Yuk merapat dan belanja with no minimum purchase untuk dapetin blind box worth up to 1,9jt🔥🔥🔥 📍 Mall Kelapa Gading 3  📆 27 - 30 November 2025 ⏰ Random created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "5949"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7577383983906852103",
+      "cardText": "4061",
+      "altText": "Wrapped in Love Mall Event sekarang di Mall Kelapa Gading 3 lho!🎁 Yuk nikmati semua experience dan activity-nya! Plusssss akan ada surprise blind box lagi lho! Ditunggu ya info selanjutnya🤗 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "4061"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7575841730344340754",
+      "cardText": "20.8K",
+      "altText": "Good news, Moringa lovers🫶🏼 It’s back! 💚 Our Moringa Body Butter has finally been restocked. Your skin’s favourite is waiting, don’t miss it! created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "20.8K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7572809001927331090",
+      "cardText": "8470",
+      "altText": "Kapan lagi belanja berapa pun bisa dapetin blind box senilai up to 1,9jt😮 Jangan sampai kehabisan! Yuk ke Lippo Mall Kemang 15 November & 16 November 2025🫶🏼 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "8470"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7572407589913349384",
+      "cardText": "12K",
+      "altText": "🎁SUPER WORTH IT🎁 Kapan lagi dapet blind box isi produk worth up to 1,9jt hanya dengan transaksi tanpa minimum purchase🫨 Yuk jemput blind box kamu di Lippo Mall Kemang Jakarta tanggal 14-16 November 2025! ⏰Catat jam-nya ya: Jumat & Sabtu 19.00 - 20.00 WIB Minggu 13.00 - 14.00 WIB created by The Body Shop Indonesia Store with ArchiveAmhara’s original sound",
+      "views": "12K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7571788273371090183",
+      "cardText": "10.1K",
+      "altText": "Holiday magic is in the air at Lippo Mall Kemang ✨ From special holiday experiences to exclusive surprises! Only on 12-16 November 2025🙌🏼 Psst… something special is coming very soon! Stay tuned!🤫 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "10.1K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7571399912772865298",
+      "cardText": "21.6K",
+      "altText": "A little behind-the-scenes of us turning the store into a holiday wonderland ✨🎁 Udah main belum ke store The Body Shop terdekat?🥰 created by The Body Shop Indonesia Store with CHET ATKIN’s Jingle Bell Rock (From 'Christmas With')",
+      "views": "21.6K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7570629082858245394",
+      "cardText": "42.8K",
+      "altText": "Yuk ikutin keseruan @erika & @jerhemynemo 🍃 menyambut Holiday Season bersama The Body Shop🎄 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "42.8K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7570002313071332615",
+      "cardText": "64.9K",
+      "altText": "Fit check for holiday season🎄 Rate outfit baru kita dong!🥰 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "64.9K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7570001436298317063",
+      "cardText": "105.1K",
+      "altText": "Replying to @siapa yaa? Nih kita share hasil foto-foto bucin @erika & @jerhemynemo 🍃 buat yang pada kepo😬 Ketik 👍🏼💚 kalau mau kita share hasil foto mereka lainnya🫶🏼 created by The Body Shop Indonesia Store with Upbeat Music’s Chrismas",
+      "views": "105.1K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7569950634452045063",
+      "cardText": "40.7K",
+      "altText": "SAVE UP TO 70% OFF🔥 Hanya di periode 11.11! Jangan sampe ketinggalan ya!🙌🏼 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "40.7K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7569061495594552583",
+      "cardText": "394K",
+      "altText": "This holiday season, wrap your love in the sweetest way possible with @erika & @jerhemynemo 🍃 🎁 Discover The Body Shop’s Christmas collection, filled with sweet limited-edition treats that perfectly capture the warmth of the holiday season. From cozy scents to thoughtful surprises, find gifts that are perfect for everyone you love!🎄 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "394K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7567003827396758791",
+      "cardText": "36.2K",
+      "altText": "Booooo! Ada huntu di store The Body Shop 👻 Halloween Sale! Save up to 50% off🎃 Cuma 2 hari! Yuk jangan ketinggalan promonya🙌🏼 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "36.2K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7566670934023736594",
+      "cardText": "15.6K",
+      "altText": "Halo qhaqha qhaqha kalo kamu tiba-tiba disamperin untuk interview, skincare apa aja yang akan kamu sebut?😂 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "15.6K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7566571031763193096",
+      "cardText": "32.9K",
+      "altText": "Like Freestyle on my lip and cheeks💄 created by The Body Shop Indonesia Store with DJ RU’s original sound",
+      "views": "32.9K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7565447762611932434",
+      "cardText": "28.8K",
+      "altText": "Stronger roots ritual & deals!👩🏻‍🦱👩‍🦳🧕👱🏽‍♀️🤵🏽‍♀️ Yuk dapetin promo spesial untuk semua jenis rambut dan permasalahan kamu! created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "28.8K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7565447467613900039",
+      "cardText": "6932",
+      "altText": "The calmest way to cleanse! Our Camomile Jelly Cleanser feels like a soft sigh after a long day 🌿 Repost from @✨ MIMI✨  created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "6932"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7563951214623477000",
+      "cardText": "12.3K",
+      "altText": "Have you tried adding our new Vitamin E Barrier Boost Cream to your routine?🌸 created by The Body Shop Indonesia Store with ostaprod’s feel it",
+      "views": "12.3K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7563950065342041351",
+      "cardText": "25.4K",
+      "altText": "Promo PAYDAY up to 50% off!🔥 Jangan sampe ketinggalan ya!🙌🏼 created by The Body Shop Indonesia Store with sma$her & MXZI’s ACELERADA",
+      "views": "25.4K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7562866997067877639",
+      "cardText": "9131",
+      "altText": "“Sometimes, care is quiet” - @Mandy 🌺  Introducing a new member to the Vit E series! The Vit E Barrier Boost Cream that wraps the skin in soft, lasting hydration - up to 100 hours of calm, comfort, and balance. Made with 95% natural ingredients - Hyaluronic Acid, Polyglutamic Acid, and Ceramide - it draws in moisture, locks it close, and strengthens the skin barrier from within. Dermatologically tested and gentle for every skin type. created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "9131"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7562866046990830855",
+      "cardText": "8663",
+      "altText": "It’s not self-care, it’s system maintenance🫶🏼 Repost from @palmsuiker  created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "8663"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7561395374699711752",
+      "cardText": "15.1K",
+      "altText": "Pssttttt ada yang baru nih untuk pengguna Vitamin E!🩷 Ada yang bisa tebak nggak 1 produk baru di antara 3 produk Vitamin E👀 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "15.1K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7560982927681588487",
+      "cardText": "6121",
+      "altText": "🚨 Member’s Day ALERT 🚨 Besok, 15 Oktober 2025, cuma 1 hari! Dapatkan 5 exclusive benefits yang nggak boleh kelewat: 💸 Diskon sampai 30% 🫧 Free botol + pump tiap refill 📲 Double points belanja online & app 🌱 Double points BBOB 👜 +10 points kalau bawa tote bag Mark your calendar!🙌🏼 created by The Body Shop Indonesia Store with 松本一策’s Mozart Minuet with violin(815356)",
+      "views": "6121"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7558779166955556104",
+      "cardText": "18.8K",
+      "altText": "Experience the luxurious textures and sensorial delights of our Spa of The World range in our store🤎 created by The Body Shop Indonesia Store with Akira Okuyama’s A refreshing, fashionable and funky guitar song(1135075)",
+      "views": "18.8K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7558407599079607570",
+      "cardText": "90.1K",
+      "altText": "Jangan sampe ketinggalan 10.10 exclusive live streaming!🔥 Selain ada discount up to 70%, akan ada tambahan produk yang ikutan discount lho!🫶🏼 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "90.1K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7558366387165482247",
+      "cardText": "991.2K",
+      "altText": "Jangan ketinggalan join TikTok Live special 10.10! Akan ada discount up to 70% lho🔥 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "991.2K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7557622700546493704",
+      "cardText": "58.3K",
+      "altText": "Jangan lupa belanja di 10.10👀 Yes, ada discount up to 70% yang menanti kamu!🔥 created by The Body Shop Indonesia Store with The Vibe With Ky’s The Vibe With Ky Sad Add To Cart",
+      "views": "58.3K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7557622114845592850",
+      "cardText": "5439",
+      "altText": "Repost from @MiaAli 🙌🏼 Share Musk varian favorit kamu dong!👀 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "5439"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7556516583149964552",
+      "cardText": "44.8K",
+      "altText": "Repost from @idere 🙌🏼 Kamu udah coba our NEW Tender Tonka belum?🤎 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "44.8K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7556515551925865746",
+      "cardText": "5662",
+      "altText": "Getting closer to 35 doesn’t have to be scary! It’s all about how we care for our health, our skin, and ourselves🧡 We love how @✨ MIMI✨ embraces vegan & cruelty-free skincare and sees the positive impact every day with our Vitamin C Glow Serum✨ created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "5662"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7556185106528963848",
+      "cardText": "8561",
+      "altText": "My September dump be like… created by The Body Shop Indonesia Store with Marvel.POV_ edits’s original sound",
+      "views": "8561"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7554707612139359496",
+      "cardText": "25.3K",
+      "altText": "Have you tried our NEW Tender Tonka yet?🤎👀 created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "25.3K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7553935179975232775",
+      "cardText": "7196",
+      "altText": "Cocoon yourself in calm with Spa of The World🧖‍♀️ created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "7196"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7553198241693633800",
+      "cardText": "17.6K",
+      "altText": "Have you tried our Spa of the World range yet?🧖‍♀️ created by The Body Shop Indonesia Store with kardashianshulu’s original sound",
+      "views": "17.6K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7553197364119440658",
+      "cardText": "14.9K",
+      "altText": "Enjoy discount up to 60% selama payday!🔥 created by The Body Shop Indonesia Store with gilmore🍂☕️’s orijinal ses",
+      "views": "14.9K"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.tiktok.com/@thebodyshopindo/video/7551757892987178247",
+      "cardText": "23.8K",
+      "altText": "Did you know? Belanja online bisa hasilkan 4,8x lebih banyak limbah dibanding belanja offline lho!🙌🏼 Nah, kami berkomitmen untuk mengurangi limbah plastik melalui packaging belanja online yang lebih eco-friendly! Ada yang notice nggak selama ini?👀 Repost from @Sustainable Suzy  created by The Body Shop Indonesia Store with The Body Shop Indonesia Store’s original sound - The Body Shop Indonesia Store",
+      "views": "23.8K"
+    }
+  ],
+  "details": {
+    "https://www.tiktok.com/@thebodyshopindo/video/7302296115930615045": {
+      "url": "https://www.tiktok.com/@thebodyshopindo/video/7302296115930615045",
+      "accessState": {
+        "href": "https://www.tiktok.com/@thebodyshopindo/video/7302296115930615045",
+        "bodyPreview": "TikTok\n\nthebodyshopindo\n\n· 2023-11-17\nSTAND UP FOR HUMANITY in Gaza, Palestine 🍉Hari ini bersama \n\n@WeCare.id\n\n, \n\n@Nessie Judge\n\n, dan rekan-rekan media, kami menyuarakan dukungan kepada warga Palestina yang membutuhkan bantuan air, makanan, kesehatan, pendidikan, dan kebebasan. Sebab apa yang terjadi terhadap warga sipil yang tak berdosa di Palestina merupakan hal yang melanggar prinsip-prinsip dasar kemanusiaan dan hak asasi manusia.Untuk itu, The Body Shop memberikan bantuan senilai Rp 1 Mi",
+        "blocked": false,
+        "waiting": false,
+        "recoverableError": false
+      },
+      "title": "Supporting Humanity in Gaza, Palestine | TikTok",
+      "bodyPreview": "TikTok\n\nthebodyshopindo\n\n· 2023-11-17\nSTAND UP FOR HUMANITY in Gaza, Palestine 🍉Hari ini bersama \n\n@WeCare.id\n\n, \n\n@Nessie Judge\n\n, dan rekan-rekan media, kami menyuarakan dukungan kepada warga Palestina yang membutuhkan bantuan air, makanan, kesehatan, pendidikan, dan kebebasan. Sebab apa yang terjadi terhadap warga sipil yang tak berdosa di Palestina merupakan hal yang melanggar prinsip-prinsip dasar kemanusiaan dan hak asasi manusia.Untuk itu, The Body Shop memberikan bantuan senilai Rp 1 Milyar, dan secara proaktif mengajak seluruh elemen masyarakat untuk berpartisipasi.Yuk, ulurkan tanganmu dengan berdonasi di toko The Body Shop terdekat tanpa perlu melakukan transaksi! Kamu juga bisa memberikan donasi secara online melalui https://wecare.id/\nmore\n\nSee translation\n\n00:07 / 01:13\n\n428\n17\n18\n32\n\nthebodyshopindo\n\n· 4-5\nShare yuk, barang apa yang iconic dan paling kamu inget dari tahun 90an?😛💜\nmore\n\nSee translation\n\n00:00 / 00:00\n\n198\n15\n10\n2\nComments\nYou may like\n17 comments\n\nAiman\n\nSelain care terhadap lingkungan juga care terhadap kemanusiaan, gak nyesel pake body shop🫶🫶🥹\n2023-11-23\n\nReply\n\n20\n\nlean.\n\ngod bless you guys🖤\n2023-12-13\n\nReply\n\n3\n\nPuti-wishlist\n\nnice movement",
+      "caption": "STAND UP FOR HUMANITY in Gaza, Palestine 🍉Hari ini bersama \n\n@WeCare.id\n\n, \n\n@Nessie Judge\n\n, dan rekan-rekan media, kami menyuarakan dukungan kepada warga Palestina yang membutuhkan bantuan air, makanan, kesehatan, pendidikan, dan kebebasan. Sebab apa yang terjadi terhadap warga sipil yang tak berdosa di Palestina merupakan hal yang melanggar prinsip-prinsip dasar kemanusiaan dan hak asasi manusia.Untuk itu, The Body Shop memberikan bantuan senilai Rp 1 Milyar, dan secara proaktif mengajak seluruh elemen masyarakat untuk berpartisipasi.Yuk, ulurkan tanganmu dengan berdonasi di toko The Body Shop terdekat tanpa perlu melakukan transaksi! Kamu juga bisa memberikan donasi secara online melalui https://wecare.id/",
+      "date": "2023-11-17",
+      "likes": "428",
+      "comments": "17",
+      "saves": "18",
+      "shares": "32",
+      "views": "21.4K",
+      "commentRows": [
+        {
+          "text": "Selain care terhadap lingkungan juga care terhadap kemanusiaan, gak nyesel pake body shop🫶🫶🥹",
+          "date": "2023-11-23"
+        },
+        {
+          "text": "god bless you guys🖤",
+          "date": "2023-12-13"
+        },
+        {
+          "text": "nice movement",
+          "date": "2023-11-18"
+        },
+        {
+          "text": "Love it",
+          "date": "2024-12-30"
+        },
+        {
+          "text": "👍",
+          "date": "2025-12-20"
+        },
+        {
+          "text": "😳",
+          "date": "2025-11-8"
+        },
+        {
+          "text": "😂",
+          "date": "2025-11-7"
+        },
+        {
+          "text": "🥰",
+          "date": "2025-4-14"
+        },
+        {
+          "text": "😂😂😂",
+          "date": "2024-11-23"
+        },
+        {
+          "text": "kerennn tbs",
+          "date": "2023-11-18"
+        },
+        {
+          "text": "keren tbs🥰",
+          "date": "2023-11-17"
+        },
+        {
+          "text": "waw produk yg biasa ku pake. 👍",
+          "date": "2023-11-18"
+        }
+      ]
+    },
+    "https://www.tiktok.com/@thebodyshopindo/video/7625215408529837320": {
+      "url": "https://www.tiktok.com/@thebodyshopindo/video/7625215408529837320",
+      "accessState": {
+        "href": "https://www.tiktok.com/@thebodyshopindo/video/7625215408529837320",
+        "bodyPreview": "TikTok\n\nthebodyshopindo\n\n· 4-5\nShare yuk, barang apa yang iconic dan paling kamu inget dari tahun 90an?😛💜\nmore\n\nSee translation\n\n00:05 / 01:44\n\n198\n15\n10\n2\n\nthebodyshopindo\n\n· 3-28\nIf you know, you know 💜The iconic Dewberry is officially back. Who’s excited?\nmore\n\n00:00 / 00:00\n\n60\n7\n3\n2\nComments\nYou may like\nIf you know, you know 💜 The iconic Dewberry is officially back. Who’s excited?\nthebodyshopindo\n60\n·\n3-28\nKasian banget Cahyani🥲 Btw mau ngingetin, besok Member’s Day lho!💚 Dapatkan be",
+        "blocked": false,
+        "waiting": false,
+        "recoverableError": false
+      },
+      "title": "Ikon Barang Nostalgia 90an yang Paling Unik | TikTok",
+      "bodyPreview": "TikTok\n\nthebodyshopindo\n\n· 4-5\nShare yuk, barang apa yang iconic dan paling kamu inget dari tahun 90an?😛💜\nmore\n\nSee translation\n\n00:10 / 01:44\n\n198\n15\n10\n2\n\nthebodyshopindo\n\n· 3-28\nIf you know, you know 💜The iconic Dewberry is officially back. Who’s excited?\nmore\n\n00:00 / 00:00\n\n60\n7\n3\n2\nComments\nYou may like\n15 comments\n\nAa Acheng\n\ngak nyangka jawabanya \"black Mamba\"\n4-5\n\nReply\n\n5\nView 2 replies\n\nBara.Shops\n\nInfo Dong Warehouse yg Di Bintaro masih buka ga ya min ?\n4-16\n\nReply\n\n0\nView 1 reply\n\neishanaaa\n\nface powdernyaaa pliss restokkkk\n5-1\n\nReply\n\n0\n\ncaca\n\nbath gloves kapan ressstocknya kak?\n4-27\n\nReply\n\n0\n\nPermaGlow\n\nyeeyy😅\n5-4\n\nReply\n\n0\n\nPasirlaut\n\nFurab mana nih\n4-6\n\nReply\n\n0\n\nnasigoreng\n\ncabang mall boemi kedaton masih beroperasional ga ya kak\n4-21\n\nReply\n\n0\n\ndruid ang ang\n\nitu bukan wartelllll, bener telepon umum 😅\n4-7\n\nReply\n\n0\n\nsg\n\nA ucuppp\n5-2\n\nReply\n\n0\n\nellent\n\nsingkat padat black mamba😭\n4-27\n\nReply\n\n0\n\nxcottoncandxy\n\nYuk guys support The Body Shop. Karena ini adalah brand yang clearly cruelty-free. Ada logo leaping bunny juga. Fix tidak menyiksa hewan. 🥰🥰🥰\n4-27\n\nReply\n\n0\n\nMahakarya Wedding Organizer\n\n🤩🤩🤩\n4-5\n\nReply\n\n1\nLog in\n to comment\nLog in",
+      "caption": "Share yuk, barang apa yang iconic dan paling kamu inget dari tahun 90an?😛💜",
+      "date": "",
+      "likes": "198",
+      "comments": "15",
+      "saves": "10",
+      "shares": "2",
+      "views": "4",
+      "commentRows": [
+        {
+          "text": "gak nyangka jawabanya \"black Mamba\"",
+          "date": "4-5"
+        },
+        {
+          "text": "Info Dong Warehouse yg Di Bintaro masih buka ga ya min ?",
+          "date": "4-16"
+        },
+        {
+          "text": "face powdernyaaa pliss restokkkk",
+          "date": "5-1"
+        },
+        {
+          "text": "bath gloves kapan ressstocknya kak?",
+          "date": "4-27"
+        },
+        {
+          "text": "yeeyy😅",
+          "date": "5-4"
+        },
+        {
+          "text": "Furab mana nih",
+          "date": "4-6"
+        },
+        {
+          "text": "cabang mall boemi kedaton masih beroperasional ga ya kak",
+          "date": "4-21"
+        },
+        {
+          "text": "itu bukan wartelllll, bener telepon umum 😅",
+          "date": "4-7"
+        },
+        {
+          "text": "A ucuppp",
+          "date": "5-2"
+        },
+        {
+          "text": "singkat padat black mamba😭",
+          "date": "4-27"
+        },
+        {
+          "text": "Yuk guys support The Body Shop. Karena ini adalah brand yang clearly cruelty-free. Ada logo leaping bunny juga. Fix tidak menyiksa hewan. 🥰🥰🥰",
+          "date": "4-27"
+        },
+        {
+          "text": "🤩🤩🤩",
+          "date": "4-5"
+        }
+      ]
+    }
+  }
+}

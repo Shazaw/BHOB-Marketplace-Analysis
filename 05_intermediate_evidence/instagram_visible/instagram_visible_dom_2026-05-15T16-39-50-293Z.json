@@ -1,0 +1,2899 @@
+{
+  "collected_at": "2026-05-15T16:39:50.295Z",
+  "source": "normal browser-rendered Instagram UI via manually authenticated Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private content, hidden endpoints or anti-bot bypass used.",
+  "profileSummaries": [
+    {
+      "account": "bumiherbsoditibali",
+      "requested": 55,
+      "collected": 55
+    },
+    {
+      "account": "bumiherbs.official",
+      "requested": 35,
+      "collected": 35
+    },
+    {
+      "account": "oditibali.official",
+      "requested": 35,
+      "collected": 35
+    },
+    {
+      "account": "sensatiabotanicals",
+      "requested": 90,
+      "collected": 90
+    },
+    {
+      "account": "utamaspice",
+      "requested": 90,
+      "collected": 90
+    },
+    {
+      "account": "thebodyshopindo",
+      "requested": 90,
+      "collected": 90
+    }
+  ],
+  "unique_profile_links": 357,
+  "detail_pages_opened": 23,
+  "appended_social_post_rows": 0,
+  "appended_social_comment_rows": 90,
+  "links": [
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/reel/DLqjw42T_mF/",
+      "grid_label": "",
+      "img_alt": "From Bali to Osaka we joined Expo 2025 to represent Indonesia in a global mission to shape the future.\n\nIn this post, we share what Expo stands for, what BHOB brought to the table, and how our partnership with @very50__ Japan helped us go beyond showcasing products to building real purpose-driven connections.\n\nThis is what it looks like when wellness, tradition, and innovation move together.\n\n#BHOBatWorldExpo #Expo2025  #WellnessWithPurpose #BaliToOsaka #HerbalInnovation #SustainableFuture #BumiHerbsOditiBali",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DYTWkSAAZpv/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia with @bumiherbsoditibali. May be an image of spice, herb and text that says \"Healing is a matter of time, but it is sometimes also a matter of opportunity. WWW.BUMIHERBSODITIBALI.COM WWW.\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DYTrEYJExBF/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia with @bumiherbsoditibali. May be an image of text that says \"Exfoliation doesn't have to be hard to work. A gentle and natural exfoliator makes it feel ike like a renewal rather than a struggle. WWW. WW.BUMHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DYL7Bh9gbWK/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BUMI HERBS on May 12, 2026 tagging @bumiherbsoditibali. May be an image of ‎sleeping, plant, office and ‎text that says \"‎ب Afternoon slump hitting your productivity? WWW.BUMIHERBSODITIBALI.COM‎\"‎‎.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DYGlXCmASEM/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BUMI HERBS on May 11, 2026 tagging @bumiherbsoditibali. May be an image of water bottle, poster and text that says \"PILLARS OF SUSTAINABLE PROGRESS WwW.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DYQ4reGBisQ/",
+      "grid_label": "",
+      "img_alt": "It’s often the things we overlook that speed up the aging process. Proper care is more than a routine it’s a necessity.\n\nEvery skin concern requires a solution that balances strength with a gentle touch 🫧\n\nB.H.O.B\n#oditibali #scrubbarsoap #skinrejuvenate #naturalsoap #aging",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DYLvDjxkX-s/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB in Bali, Indonesia with @bumiherbs.official. May be an image of ‎scales and ‎text that says \"‎WEIGHT MANAGEMENT ISN'T ABOUT DEPRIVATION, IT'S T BALANCE. nn Pn יגיוי 40 ላመ\" S WWW. WW.BUMIHERBSODITIBAL.COM DITIBALI.COM‎\"‎‎.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DYJUe27k9k3/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on May 09, 2026 tagging @bumiherbsoditibali. May be an image of ocean, beach and text that says \"Is the Ocean the Secret to Your Smoothest Skin? Www. WWW.BUMIHERBSODITIBALL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DYEApbPkeO0/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BHOB on May 07, 2026 tagging @bumiherbs.official. May be an image of text that says \"What if it's not a bad mood, but a gut out of sync? WWW.BUMIHERBSODI\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DX-98Tlkdkg/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BHOB on May 05, 2026 tagging @oditibali.official, and @bumiherbs.official. May be an image of condiment, spice, spice rack and text that says \"Why natural ingredients are still relevant? WWW. BUM HERBSOD TIBAL I.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DX-yGBFh7Tn/",
+      "grid_label": "",
+      "img_alt": "Lemongrass is the secret behind the magic in Power Chai, Serenity, and Turquoise Herbal Infusion✨\n\nIt’s not just about that refreshing citrusy taste and aroma, it’s about the incredible health benefits in every sip. Taste the purity, feel the difference!\n\nB.H.O.B\n#BumiHerbs #wellness #lemongrass #relaxing #herbal",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DX9WGNjRBuE/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB in Bali, Indonesia. May be an image of one or more people, magazine, poster, plant and text that says \"You are.. what you consume. Choose ingredients, routines, and moments that truly feed your well-being. well- WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/reel/DXwr4cVR93_/",
+      "grid_label": "",
+      "img_alt": "Staying fit is not about doing everything perfectly, but building habits that support your body every day 🏃\n\nB.H.O.B\n#BumiHerbsOditiBali #stayfit #healthytips #habits",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DXwTYSKkY4W/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB on April 30, 2026. May be an image of seedlings, herb, seedling and text that says \"Natural was never new. It has always been the truth. WWw. BUMI HERBSODI WWW.BUMIHERBSODITIBALI.COM .COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DXvhIbmk3v5/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on April 29, 2026 tagging @bumiherbsoditibali. May be an image of text that says \"Your skin isn't Yourskinisn't\"tanning\" \"tanning\" ...it's sunburned. > WWW. W.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DXs4i6xERDl/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BHOB on April 28, 2026 tagging @oditibali.official, and @bumiherbs.official. May be an image of text that says \"STRESS IS NOT JUST N YOUR HEAD. Your body is carrying it more than you you realize. WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DXqjE_kET26/",
+      "grid_label": "",
+      "img_alt": "Your gut does more than digest. It absorbs, balances, and protects.\nSupport it with what it understands best, nature's kindness, the narural herbs 🌿\n\nB.H.O.B\n#BumiHerbs #herbalinfusion #wellness #gutsupport",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DXqivOWDvdN/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB in Bali, Indonesia with @bumiherbs.official. May be an image of text that says \"REASONS WHY YOU'RE BLOATED EATING BEHAVIORS FOOD INTOLERANCES IMBALANCE/ LOW DIGESTIVE LIFESTYLE & EMOTIONS WWW.BUMIHERBSODITIBALICOM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/reel/DXn7rwOkeM9/",
+      "grid_label": "",
+      "img_alt": "We’re with you on your journey to wellness.. in the way you move, the way you nourish, the way you connect, and the way you allow yourself to rest and reset.\n\nBecause wellness isn’t a destination,\nit’s something you practice, softly, every day ✨\n\nB.H.O.B\n#BumiHerbsOditiBali #natural #wellness",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DXnhNASk4Xi/",
+      "grid_label": "",
+      "img_alt": "Perfect for daily use, gently refines texture without harsh friction 🫧\n\nB.H.O.B\n#OditiBali #scrubbarsoap #natural #sustainablebeauty",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DXmKRJREwAU/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia with @bumiherbsoditibali. May be an image of tea and text that says \"A Bath for Your Body ៤ Mind Relieves muscle tension Improves circulation Deep relaxation Soak: for the Bath hug spirit Tea massive and A soul Supports better sleep WWW. WWW.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DXixTMvE0-9/",
+      "grid_label": "",
+      "img_alt": "Your body care won’t work if it only stays on the surface.\nBecause real results don’t just come from what you apply, but from how you support it daily ✨\n\nB.H.O.B\n#OditiBali #scrubbarsoap #naturalsoap #sustainablebeauty",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DXil88jgUCm/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BUMI HERBS on April 24, 2026 tagging @bumiherbsoditibali. May be an image of bamboo and text that says \"PANDAN An An Aromatic Plant from Home WWW.BUMIHERBSODITIBALL .BUMIHERBSODITIBALI.CO BUMIH WWW. TIBAL I.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DXf3zZSk7p0/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on April 23, 2026 tagging @bumiherbsoditibali. May be an image of text that says \"Did you know? Your skin health starts in your gut. WWW.BUMIHERBSODITIBAL.COM TIBAL .COM WWW. BUM IHERBSODIT\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DXd1n09jvSY/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB in Bali, Indonesia. May be an image of vegetable, herb and text that says \"Natural is X Natural is nourishment Natural is pure and gentle Natural is where you return Natural is the way of living WWW. WWW.BUMIHERBSODITIBAL.COM BUMIHERBSODITIB\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DXdyi0xkV1O/",
+      "grid_label": "",
+      "img_alt": "These herbal infusion are delightful ways to take care of your health. Amethyst and Serenity Herbal Infusion are crafted with herbs that help support healthy blood circulation, contributing to more stable blood pressure 🩸\n\nB.H.O.B\n#BumiHerbs #wellness #bloodpressure #hypertension",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DXY_0d7kaQ1/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BHOB on April 21, 2026 tagging @oditibali.official, and @bumiherbs.official. May be an image of one or more people, magazine, signboard, poster, plant and text that says \"THIS IS YOUR SIGN ΤΟ BE MORE PRESENT WWW.BUMIHERBSODITIBALLCOM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DXVizFGE6l2/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia with @bumiherbsoditibali. May be an image of soap, bar of soap and text that says \"For skin that feels overoohelmed, this is where calm begins. 95 WWW.BUMIHERBSODITIBALL.COM TIBALI.COM WWW. BUMIHERBSODI\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DXQbXfvE9AS/",
+      "grid_label": "",
+      "img_alt": "Heat. Dust. Pollution? ⚠️⚠️\nYour skin faces more than you can imagine, all to protect you.\nAnd it does, every single day.\n\nMaybe it’s time to return the favor. Give it the care it truly deserves.\nGentle, mindful, and rooted in nature with Oditi Bali 🌿\n\nB.H.O.B\n#OditiBali #scrubbarsoap #naturalsoap #skincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DXQVgrFAT_K/",
+      "grid_label": "",
+      "img_alt": "What you choose matters, even in small daily habits 🫖\nSelecting herbal infusions with natural, functional ingredients can be a gentle way to support your recov4ery.\n\nB.H.O.B\n#BumiHerbs #herbalinfusion #wellness #antiinflammation",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DXOCwuEEWDq/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BHOB on April 16, 2026 tagging @bumiherbs.official. May be an image of text that says \"WHAT'S BEHIND INFLAMMATION? WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DXLqDJ0kVIX/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB in Bali, Indonesia with @oditibali.official, and @bumiherbs.official. May be an image of medicine, poster, spice, magazine, herb and text that says \"Select natural ingredient that support your wellbeing. VERIFY WWW.BUMIHERBSODITIBALICOM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DXJE2enE1pL/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia with @bumiherbsoditibali. May be an image of coffee cup, plant and text that says \"The kind of touch that leaves nothing behind but healthier skin. WWW WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DXEBlxjESxI/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BHOB on April 13, 2026 tagging @bumiherbs.official. May be an image of text that says \"INFLAMMATION: THE SILENT REASON YOUR BODY FEELS OFF WWW. .BUMIHERBSODITIBALI.COM BUMIHE\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DXEAKzHE5hP/",
+      "grid_label": "",
+      "img_alt": "Not all cleansing is created equal. Bamboo charcoal is valued for its natural purifying and detoxifying properties. It supports a deeper cleanse, while maintaining the balance your skin needs ✨\n\nB.H.O.B\n#OditiBali #scrubbarsoap #naturalsoap #bamboocharcoal",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DXBD5QXlGz3/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia with @bumiherbsoditibali. May be an image of coffee cup, medicine, canister, teacup, cup, mug, tea, herb and text that says \"HEART 桃式科屋 CLARITY CLARITY OF MIND HERBAL SUPPORT IN A CUP BALANCED PoлaBo DIGESTION BETTER IMMUNE IMMUNE + + WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DW-eR28k1m4/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on April 10, 2026 tagging @bumiherbsoditibali. May be an image of magazine, neckwear and text that says \"Spending a lot of time outdoors? Sun exposure, sweat, and pollution build up on your skin. WWW. Www.BUMIHERBSODITIC.L.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DW-dAnkkccO/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BHOB on April 10, 2026 tagging @oditibali.official, and @bumiherbs.official. May be an image of magazine, book, poster, plant and text that says \"LESS COMPLEXITY, MORE INTENTION. Fast-paced life is leading us back to simplicity. WWW.BUMHERBSODITIBAL WWW.BUMIHERBSDTIBAL.COM BUMIHE WWw M OM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DW8ZgyBkROE/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia with @bumiherbsoditibali. May be an image of tea, teacup, herb and text that says \"THOUGHTFULLY CHOSEN, CAREFULLY CRAFTED. WWW. WW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DW8L_12k2Tf/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia with @bumiherbsoditibali. May be an image of hand cream and text that says \"NOURISHED BY NATURE barrier care with coconut oil Rich in fatty acids that mimic the skin's natural structure. Creates a protective layer, reducing water loss and keeping hydration Essential lipids helps soften, smooth, and restore skin texture. WWW.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DW6TsiKlIec/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BUMI HERBS on April 09, 2026 tagging @bumiherbsoditibali. May be an image of sleeping, headboard, mattress, bed, bedroom and text that says \"YOU SLEEP... BUT BUTDON'TFEEL FEEL DON'T RESTED? WWW. V.BUMIHERBSODITIBALI.COM WWW.BUMIHERBSODITIBALI.COM UMIHERBSODITIE BUMI .COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DW2nv9ogUwx/",
+      "grid_label": "",
+      "img_alt": "Don't let fatigue or joint discomfort dictate your day. Power Chai blends heritage with modern wellness to soothe inflammation from within.\n\nPour. Sip. Thrive 🏃🏽‍♂️‍➡️\n\nB.H.O.B\n#BumiHerbs #naturalproduct #wellness #morningchai",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DWyYS8okxoD/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on April 06, 2026 tagging @bumiherbsoditibali. May be an image of shower and text that says \"Why does your skin feel dry even after showering? WWW. WWW.BUMIHERBSODITIBALI.COM TIBAL .COM BUM HERBSOD\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DWp8gqPEfNS/",
+      "grid_label": "",
+      "img_alt": "Photo shared by BHOB on April 02, 2026 tagging @bumiherbs.official. May be an image of text that says \"JOINT PAIN SLOWING YOU DOWN? WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DWjTkzTEZYO/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB in Bali, Indonesia. May be an image of spice, vegetable, herb and text that says \"金 B.H.O. Nature's remedies are often the most timeless and effective. WMPABUMIHERBSODITIBALI.COM RBSODI BUMIH\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DWjS4WBkZ8_/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB in Bali, Indonesia. May be an image of text that says \"Collagen is not just about what yor put on your skin. Your skin reflects what happens inside your body. Supporting collagen starts from within. Ho Dietary Support Proper Hydration Propel 死 Balanced Lifestyles WWW.BUMIHERBSODITIBALICOM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DWipBYZk3Ar/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia with @bumiherbsoditibali. May be an image of oregano, herb and text that says \"Nature's Answer to Unwanted Body Odor Thanks to Marsh Fleabane natural antibacterial and soothing properties. Essential Oils Flavonoid & Tanin Saponin Saponin&Polifenol & Polifenol WWW.BUM WWW.BUMMEABSODITIBALI.COM WWW HE BSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DWihX6hkSxM/",
+      "grid_label": "",
+      "img_alt": "Menstrual cramps can be uncomfortable, but warm herbs like ginger, cinnamon, and clove will help you ease discomfort 🌿❤️\n\nSerenity and Power Chai Herbal Infusions are enriched with:\nGinger - helps relax muscles and reduce discomfort\nCinnamon - supports circulation and warmth\nClove - known for its soothing and anti-inflammatory properties\n\nChoose natural relief when you need it most. \n\nB.H.O.B\n#BumiHerbs #OditiBali #wellness #menstualcramps #period",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DWiNogJk5Ig/",
+      "grid_label": "",
+      "img_alt": "Raise the bar ✨\nNot just in skincare, but in how you care for your skin. It's time to choose gentler ingredients and thoughtful formulation.\n\nA return to what truly matters with Oditi Bali Scrub Bar Soap.\n\nB.H.O.B\n#OditiBali #scrubbarsoap #naturalskincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DWgtrdiAdbP/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB on March 30, 2026. May be an image of text that says \"Imbalanced meals Lack of Lackofsleep sleep WHAT CAUSES SUGAR CRAVINGS? Dehydration Dehy Stress Unhealthy habit WWwW.BUMIHERBSODITIBACI.COM DITIBALI.COM ฟฟฟ. BUMIH\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DWgDxA7Dqj6/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB on March 30, 2026. May be an image of scales, vegetable and text that says \"WEIGHT MANAGEMENT It is not just about what you eat. OL 봐 可ま LOS 110 GEL ODL 4 ) RaG+ Kbl) 100 100 Z OEE 11L H se 44 D o or WWW. BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DWfi436k6EG/",
+      "grid_label": "",
+      "img_alt": "Understanding the root of your skin concerns helps you care for it the right way.\n\nOditi Bali is here to support your skin. Our Oat Scrub Bar Soap helps soothe and moisturize psoriasis-prone skin with natural ingredients ✨\n\nB.H.O.B\n#OditiBali #scrubbarsoap #naturalskincare #sensitiveskin #psoriasis",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DWaOrrbgZzz/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia with @bumiherbsoditibali. May be an image of tea strainer, tea, spice, teacup, herb and text that says \"#FUNFACT Clove was once extremely valuable, even more than gold by weight, leading nations to fight over it. シじa SIBG WWW.BUMIHERBSODITIBAL.COM BUMIH WWW. I.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbsoditibali",
+      "href": "https://www.instagram.com/bumiherbsoditibali/p/DWYazJLDv-0/",
+      "grid_label": "",
+      "img_alt": "Photo by BHOB in Bali, Indonesia with @oditibali.official, and @bumiherbs.official. May be an image of outdoors and text that says \"MAKE ΟΝΕ HEALTHY CHO EVERY DAY WWW. BUMIHERBSODI WWW.BUMIHERBSODITIBALI.COM ΤΙΒΑΙ I.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DWYHSdZEy94/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on March 26, 2026 tagging @bumiherbsoditibali. May be an image of tap, shower, bath and text that says \"Warm baths Theresetyouneed. The reset you need. WWW.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DFzPjJqp8OR/",
+      "grid_label": "",
+      "img_alt": "Discover Your Perfect Herbal Infusion 🍵✨\n\nThe weekend is here.. time to slow down, breathe, and nourish your body with nature’s finest blends. Whether you need deep relaxation, a gentle detox, an energy boost, or a moment of balance, there’s a perfect herbal infusion waiting for you. \n\nWhich one will you choose for your weekend ritual? Sip, unwind, and let the herbs do their magic 🌿💆‍♀️ \n\nB.H.O.B\n#BumiHerbs #BumiHerbsOditiBali #HerbalInfusion #sipandrelax #wellness #herbs #naturalproduct",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DAp1aFkh9gl/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS on October 03, 2024.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DYRbBFfJnIP/",
+      "grid_label": "",
+      "img_alt": "You’ve done so much today. Now, you deserve to end a long day with a moment of stillness 🍃\n\nBrew a cup of Turquoise Herbal Infusion and let the calm wash over you. Your rest isn't just a break, it’s a reward 🩵\n\nB.H.O.B\n#BumiHerbs #herbalinfusion #wellness #postwork #relaxing",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DYJX7PHAeSf/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS on May 09, 2026. May be an image of coffee cup, coffee, teacup, cappuccino, cup, tea and text that says \"Calm the storm within with theearth'sfinestherbs. the earth's finest herbs. WWW. WWW.BUMHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DYBiutqAaIP/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia with @bumiherbsoditibali. May be an image of tea strainer, blueberries, tea, juice and text that says \"Need a refreshment during the day? Light Lightand and relaxing Tangy and uplifting TUR TURQUOISETE UOISE TEA NRR/TAI ม RADRTION H MALTH AMETHYST LYST TEA 1a Εατταγίο PeA ea Peedan Leaf Lemseren solar aried 100% parest Rossella иeΦ, PиR INTLE HERBAL INFUSION ENTLE HERBAL INFUSION olar driedi Balt IN BAGS IN BAGS\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DXwpe-5gRNp/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia. May be an image of tea, herb and text that says \"Rehydrate after yoga with Rehydrateafteryogawitha a soothing cup of herbal infusion. BSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DXwUAYYlLWw/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS on April 30, 2026. May be an image of sleepwear, mattress, bed, poster, plant and text that says \"Your morning starts the night before. Create a soothing bedtime routine to encourage deep sleep. WWW.BUMIHERBSODITIBALL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DXtKG0xkbyO/",
+      "grid_label": "",
+      "img_alt": "Tapping into nature’s vibrant blue for the ultimate hair glow-up! 💙\n\nDid you know that Butterfly Pea Flower is packed with anthocyanins and more beneficial properties? Those are the secret ingredients for boosting scalp circulation and keeping those strands strong, shiny, and vibrant. \n\nB.H.O.B\n#BumiHerbs #HerbalInfusion #Turquoise #Amethyst #healthyhair",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DXszyscAZ9e/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia. May be an image of breadstick, wooden spoon, canister, condiment, napkin, spice rack, jar, place mat, preserves and text that says \"POWER R POW 000 feel feel:) :) Heavy meal but light WWW.BUMIHERD ODITIBALIO ODITIE\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DXmK0S2kRok/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia. May be an image of tea and text that says \"Daily choices shape your wellness. WWW. W.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DXVhtRfgYa8/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia. May be an image of tea strainer and text that says \"STEEPED STEEPEDINVIBRANT IN VIBRANT WWW.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DWjVi8ygVPm/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia. May be an image of plant and text that says \"\" THE BEAUTY OF NATURE IN EVERY BLOOM WWW.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DWiquy3kUAJ/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia. May be an image of plant and text that says \"रहिदे Wellness isn't something you find, it's something you build every day. WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DWguQ88AU9U/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS in Bali, Indonesia. May be an image of coffee cup, cup, poster, tea and text that says \"Unwind and and enjoy your rest with with a comforting cup of warmth. WWW. WWW.BUMIHERBSODITIBAL.COM BUMIHERBSODITI\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/p/DWeKZjIga3m/",
+      "grid_label": "",
+      "img_alt": "Photo by BUMI HERBS on March 29, 2026. May be an image of scorpion grass and text that says \"Butterfly Butterflypeaforhairandskin? pea for hair and skin? Yes! It's S rich in antioxidants thathelpkeepskinfresh that help keep skin fresh and hair looking healthier WWW.BUMIHERBSODITIBAL.COM BUM HERBSODI WWw\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.official",
+      "href": "https://www.instagram.com/bumiherbs.official/reel/DWeJHVIgRqg/",
+      "grid_label": "",
+      "img_alt": "Amethyst Herbal Infusion is crafted not only to refresh you, but to leave you feeling revitalized with healthier skin ✨\n\nB.H.O.B\n#bumiherbs #herbalinfusion #wellness",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DYB-Lv6k8vA/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia with @bumiherbsoditibali. May be an image of bar of soap, soap, hand cream and text that says \"Hello glow, goodbye dull skin. Gently exfoliates dead skin cells Helps improve uneven skin tone Support skin firmness and texture EAAU SCRUB SCRUBBARSOAP BARSOAP BAR SOAP COFFEE rEmeReY deadi cdlia.& brighten and emocth SEAWEEDCOLLAGEN SEAWEED COLLAGEN COCONUT COCONUTOIL OIL 2 WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DYB6s-zkyWG/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia. May be an image of soap, bar of soap and text that says \"YOUR DAILY DOSE OF RADIANCE. Exfoliation Seaweed collagen Vit VitA, A, C&E & Deep moisture\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DXtNiDGhBm_/",
+      "grid_label": "",
+      "img_alt": "Coconut is more than just an ingredient, it’s a complex form of care 🥥\nHydrating from within through coconut water, and nourishing your skin through coconut oil rich in essential fatty acids.\n\nB.H.O.B\n#OditiBali #skinrejuvenate #naturalsoap #coconutoil",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DXqjhOYE_EJ/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia. May be an image of one or more people, make-up, hand cream, magazine, poster and text that says \"Care that embraces every skin. WWW. W.BUMIHERBSODITIBAL.COM BUMIHE\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DXQb6jFk8zz/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on April 17, 2026 tagging @bumiherbsoditibali. May be an image of tick and text that says \"YOUR SKIN IS CRYING FOR HELP >>> WWW WWW.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DWi98kQhLiU/",
+      "grid_label": "",
+      "img_alt": "Wherever you go, keep your care simple ✨\n\nOat Scrub Bar Soap is your gentle, all-in-one companion to keep your skin feeling calm, clean, and comfortable wherever life takes you.\n\nB.H.O.B\n#OditiBali #scrubbarsoap #naturalskincare #beauty",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DWflVkGE7rk/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia. May be an image of coconut, ocean and text that says \"Soak in the sun, enjoy the moment. Let Oditi Bali care for your skin. WWW. BUMIHERBSODIT V.BUMIHERBSODITIBALI.COM WWW.BUMIHERBSODITIBALI.COM DITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DWaV63Ukzbq/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia. May be an image of soap, bar of soap, herb and text that says \"Enriched with seaweed collagen and andgentlecoconutoil. gentle coconut oil. A touch of berbs on your skin. WWW.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DWVpvVFE0rg/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia with @bumiherbsoditibali. May be an image of soap, bar of soap, herb and text that says \"Herbal soothing for balanced skin. Soothes sensitive skin Helps strengthen the skin barrier Fights bacteria and body odor :ะพสรทดนน IBALI SCRUB SCRUBBARSOAP BAR SOAP MARSHFLEABANE MARSH FLEABANE FLEAB Super inhihit growe growth cилR SEAWEEDCOLLAGEN SEAWEED COLLAGEN COL T WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DWIcbBMk11B/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on March 20, 2026 tagging @bumiherbsoditibali. May be an image of one or more people, people kissing, picnic and text that says \"More gatherings. More moments. More reasons to stay fresh! ฟ. WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DV-aiaXkykP/",
+      "grid_label": "",
+      "img_alt": "Stress isn’t just in your head, your skin feels it too.\nLong days, busy schedules, and constant pressure can leave your skin looking dull, tired, or prone to breakouts.\n\nUnwind your mind and find your true wellness with Oditi Bali ❤️\n\nB.H.O.B\n#OditiBali #scrubbarsoap #naturalsoap #gentleskincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DV2d6AqE8uN/",
+      "grid_label": "",
+      "img_alt": "That squeaky-clean feeling? It’s not always a good thing. Because good body care should cleanse without stripping away natural moisture 🫧\n\nB.H.O.B\n#OditiBali #scrubbarsoap #naturalsoap #gentleskincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DVztV67k_is/",
+      "grid_label": "",
+      "img_alt": "Photo by ODITI BALI in Bali, Indonesia with @bumiherbsoditibali. May be an image of hand cream and text that says \"Radiant skin, confident you. Gently exfoliates dull skin Helps improve uneven skin tone Support collagen production DOTTTANL SCRUB BAR SCRUBBARSOAP BARSOAP SOAP ROSSELA help parity skin skin SEAWEEDCOLLACEN COCONUTOIL COCONUT SEAWEED COLLAGEN WWW.BUMIHERBSODITIBAL.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DVxDp7Xk0q5/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on March 11, 2026 tagging @bumiherbsoditibali. May be an image of towel rack, shower, bath, tap and text that says \"Try the e way to โง dowon and soak in the moment. WWw.BUMIHERBSODITIBALI.COM\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/p/DVugzE4k7UJ/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ODITI BALI on March 10, 2026 tagging @bumiherbsoditibali. May be an image of bra and text that says \"DARK ELBOWS AND KNEES? > WWW. WWW.BUMIHERBSOD\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "BHOB",
+      "account": "oditibali.official",
+      "href": "https://www.instagram.com/oditibali.official/reel/DVfIUQTk42k/",
+      "grid_label": "",
+      "img_alt": "Discover your skin’s favorite Oditi Bali scrub bar soap!\nFrom deep-cleansing charcoal to refreshing rosella, every bar is crafted with natural ingredients to cleanse, exfoliate, and refresh your skin the way it deserves.\n\nSo… which scrub bar soap is calling you today?\n\nB.H.O.B\n#OditiBali #scrubbarsoap #naturalsoap #sensitivskin #slsfree",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DX57Hm8kRk9/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on May 03, 2026. May be an image of magazine, poster and text that says \"Wellness at Home Bring the spa experience into your daily routine with our bath and body essentials. In-Store In-StoreExclusive Exclusive Enjoy 20% OFF with any 2 selected items. Valid until May 2026 Termsandconditionsopply. I Terms and conditions pply\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DYWFknHlPmq/",
+      "grid_label": "",
+      "img_alt": "A small essential, designed for everyday moments. Coming soon.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DYUDHy4jOuf/",
+      "grid_label": "",
+      "img_alt": "We’re pleased to welcome you back to Sensatia Store at Beachwalk Shopping Center, located on the 1st floor at Unit L1-48. Now reopened with a refreshed concept, the store is designed to make your shopping experience feel more comfortable and effortless. From discovering your daily essentials to exploring new products, every detail is thoughtfully arranged to help you shop with ease. We look forward to welcoming you back in store.\n\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DYLyZUxH7W4/",
+      "grid_label": "",
+      "img_alt": "Before the store opens, a quiet routine begins the day. Our team takes a moment to prepare, reset, and approach each interaction with care, creating a thoughtful in-store experience from the very start. Visit us and discover care guided by what your skin truly needs.\n\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DYJloSlDNj6/",
+      "grid_label": "",
+      "img_alt": "Small changes can begin through everyday routines. Thank you @ceritanupi for returning your empty packaging and being part of this sustainable journey with us.⁠\n⁠\n#CleanBotanicalSkincare #mysensatiastory",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DYCStYjltNo/",
+      "grid_label": "",
+      "img_alt": "Everyone’s routine looks a little different, but there’s always that one product that becomes part of every day. We asked our team to share the products they keep coming back to and why they’ve become essentials in their routine.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DX6WpgcDNZ_/",
+      "grid_label": "",
+      "img_alt": "Starting lip care can feel simple with the right guidance. Our team is here to walk you through easy steps that fit into your daily routine. Discover more in store.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DX1FvC6zdpL/",
+      "grid_label": "",
+      "img_alt": "Everyone has a few essentials they return to. We asked our customers to share two of their Sensatia favorites and what keeps them part of their daily routine. Visit our store and discover your own everyday essentials.\n\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DXwIj_Uicx1/",
+      "grid_label": "",
+      "img_alt": "A routine that works for her. With Sensatia products, @indiraretha keeps her skin cared for in a way that feels simple and consistent.⁠\n⁠\n#CleanBotanicalSkincare #mysensatiastory",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DXqUFnODl1M/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on April 27, 2026. May be an image of bottle, sink, water filter and text that says \"A More Convenient Way to Shop Sensatia ShopSensatiaProducts Products\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DXjFJHQkYzI/",
+      "grid_label": "",
+      "img_alt": "A closer look at what you can find in store this month. Our team is here to guide you through current offers and help you choose what fits your routine. Stop by and explore the essensials your skin needs.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DXgjNZDlLP0/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on April 24, 2026. May be an image of hair product, pomegranate and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DXfzJdkjL3m/",
+      "grid_label": "",
+      "img_alt": "\"A little self care goes a long way. Simple rituals, real glow with Sensatia\" -@pelangiadzania\n\n#CleanBotanicalSkincare #mysensatiastory",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DXbuQHMCb0j/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on April 22, 2026. May be an image of corkscrew, bottle, pear, olive oil and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DXbFIX7j0mS/",
+      "grid_label": "",
+      "img_alt": "A more sustainable way of living grows from small, consistent actions. Each step may feel simple, but together they move us forward. Share your habits to support sustainability in the comments to inspire others.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DXOa6cmjdTQ/",
+      "grid_label": "",
+      "img_alt": "A shared moment with @clarissaciel and her mom at Sensatia Pakuwon Mall Surabaya, thoughtfully spent discovering their everyday essentials.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DXEOf3aAkAd/",
+      "grid_label": "",
+      "img_alt": "Through our collaboration with @bumijourney, we support mangrove and coral planting at Kepulauan Seribu as part of a long-term commitment to protecting and restoring ocean, one step at a time.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DW79yzuEe_Q/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on April 09, 2026. May be an image of bar of soap, almonds, hand cream, soap and text that says \"The Essential Ingredients Behind Skin Comfort and Moisture\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DW534FAlZmn/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on April 09, 2026. May be an image of castile soap, hair product, bar of soap, soap, hand cream and text that says \"Your Shower Ritual, Your Choice\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DW20J8bkZc_/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on April 07, 2026. May be an image of one or more people, make-up, cosmetics, hand cream and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DW0y138CSIZ/",
+      "grid_label": "",
+      "img_alt": "Do you know your packaging can have a second life? With Post Consumer Recycled Plastic materials and refill options, small choices can reduce plastic more than you think.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DWvoJSwldeo/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on April 05, 2026. May be an image of medicine, milk, bottle and text that says \"A ThoughtfulRefill Thoughtful Refill Solution\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DWlYXdxjqt3/",
+      "grid_label": "",
+      "img_alt": "With Earth Day approaching on 22 April, we are reminded that small actions can create meaningful change. This month, enjoy double points for every empty bottle returned to any Sensatia store. Each return is part of a continued effort to support responsible recycling and care for the environment.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DWiwJykEgY8/",
+      "grid_label": "",
+      "img_alt": "@anarghia stopped by Sensatia Margocity for a quick visit. Come by our store in Depok and take your time exploring different essentials to find what suits you best, just like she did.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DWiYUxWkUpI/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on March 30, 2026. May be an image of bottle, water bottle, perfume, cocktail shaker, shaker, pear, tequila and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DWfU-ZfkxTI/",
+      "grid_label": "",
+      "img_alt": "A daily routine that feels comfortable and easy to maintain, thoughtfully chosen by @ami.oktarina at Sensatia Living World Alam Sutera.\n\n#CleanBotanicalSkincare\n\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DWV4LaEifgh/",
+      "grid_label": "",
+      "img_alt": "Cleansing Water or Cleansing Oil? Both cleanse the skin, but in very different ways. Discover which one suits your routine best.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DWQulgDk6pI/",
+      "grid_label": "",
+      "img_alt": "\"I like to treat myself with one of my favorite brands, Sensatia, especially their Kakadu Plum Eye Serum. It makes my me time feel even nicer and more relaxing.\" -@cntyashaa⁠\n⁠\n#CleanBotanicalSkincare #mysensatiastory",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DWLCo53DrYs/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on March 21, 2026. May be an image of fragrance, hair product, bath, hand cream, bar of soap and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DWFrVI5kwRJ/",
+      "grid_label": "",
+      "img_alt": "Celebrate Raya with thoughtful savings through our Raya Special Deals. From curated sets to seasonal favorites, each offer is prepared with intention. Visit our stores and discover the one that fits your needs.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DWAvhuWDpO-/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on March 17, 2026. May be an image of wool, house plant, mistletoe cactus and text that says \"What Nyepi Teaches Us\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DV8IVJNDfmv/",
+      "grid_label": "",
+      "img_alt": "These are some of the questions we hear most often in our stores. From ingredients to our story, here are a few answers our customers are most curious about.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DV5je9dFW3G/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on March 15, 2026. May be an image of one or more people, make-up, magazine and text that says \"Why Skin Feels Drier During Ramadan And How to Care for It\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DV5BGwblwiS/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on March 14, 2026. May be an image of office and text that says \"Mindful Moments During Fasting Pause, rest, and move through the day with quiet intention.\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DVsrg0FEdJQ/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on March 10, 2026. May be an image of hand cream, lotion and text that says \"How to Stay Energized During Ramadan\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DVmxyT7j-Mx/",
+      "grid_label": "",
+      "img_alt": "To give is to cultivate growth. This International Women’s Day, we honor women who lead with care, patience, and quiet resilience.⁠\n⁠\n#CleanBotanicalSkincare #InternationalWomensDay",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DVfRI6RFfHi/",
+      "grid_label": "",
+      "img_alt": "Sometimes, it’s the smallest details that make a gift truly meaningful. Thoughtfully chosen and carefully wrapped, the Ramadan Gift of Care includes complimentary gift wrapping to help you share something personal and heartfelt. Available at all Sensatia stores.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DVaHkDxDmTr/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on March 02, 2026. May be an image of stitching and pear.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DVS7fsCFjze/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on February 28, 2026. May be an image of baby, shower, brush and bath.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DVSZKKcFDtR/",
+      "grid_label": "",
+      "img_alt": "Our minds find comfort in repetition. Returning to the same moments of care, wherever the day takes you, helps build habits grounded in intention, patience, and consistency.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DVPfymnDuZR/",
+      "grid_label": "",
+      "img_alt": "Wellness does not always need a perfect routine. Sometimes, it is about moving, breathing, and resetting after the day. This is how our team unwinds after work, through a game of badminton. Because resetting is not a luxury. It is a necessity.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DVIGBvbEtRw/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on February 23, 2026. May be an image of cake.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DVFhMGbFQnu/",
+      "grid_label": "",
+      "img_alt": "Across different cities, our store teams share their journeys at Sensatia, the connections they build, and their hopes as the brand continues to grow.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DVC8ZXbEnuz/",
+      "grid_label": "",
+      "img_alt": "Let’s revisit first experiences, familiar scents, and memories that stay with our customers. With our anniversary just around the corner, we’re collecting wishes from our beloved customers, and we’d love to hear yours too. Share your wishes in the comments, and join us in celebrating 26 years of clean beauty.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DVAXpv7gVr0/",
+      "grid_label": "",
+      "img_alt": "Different years of experience come together for one simple challenge. A lighthearted moment wrapping our iconic natural soaps, where speed meets experience.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DU9qOuqjZtb/",
+      "grid_label": "",
+      "img_alt": "This Ramadan, every gift carries a story. From listing each loved one’s name to choosing the right care for them, our team helps turn thoughtful intentions into gifts that feel personal. Complete your gesture with our Ramadan Gift of Care, a complimentary gift-wrapping service available at all Sensatia stores.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DU7f2sGCY3I/",
+      "grid_label": "",
+      "img_alt": "Original Soapless Facial Cleanser was created with one focus in mind: cleansing the skin while preserving its natural comfort. A simple approach that has remained relevant over time and continues to be trusted as part of a daily routine.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DU0B-bNguwR/",
+      "grid_label": "",
+      "img_alt": "Our new store is now open at Mall of Indonesia, Jakarta. Located in the heart of Kelapa Gading, the store is a welcoming space to explore Bali-inspired botanical skincare, carefully formulated for everyday care. Visit us on Ground Floor and let our team guide you in finding a routine that suits your skin.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DUsJVjNjQGh/",
+      "grid_label": "",
+      "img_alt": "Thoughtfully curated with body butter, body scrub, and lip care, the Golden Glow Set Collection is designed to nourish, smooth, and soften skin from head to toe, wrapped in an exclusive velvet pouch that makes a beautiful gift or a well deserved treat for yourself, now available in store and online.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DUnerioj1EG/",
+      "grid_label": "",
+      "img_alt": "Come with @yoovina as she visits Sensatia Sun Plaza Medan to restock her favorite skincare essentials.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DUheIlgEpO1/",
+      "grid_label": "",
+      "img_alt": "Our all-time favorites, trusted by customers and returned to for everyday care that feels right.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DUXK3-wj1im/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on February 04, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DUQTco4Cg56/",
+      "grid_label": "",
+      "img_alt": "Even on the busiest days, small moments of care can help you slow down. A simple routine can ground you, offering comfort before you move forward again.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DUP4DR6EXtp/",
+      "grid_label": "",
+      "img_alt": "Shopping at Sensatia can be more rewarding than you think. From member perks to other little details, here are a few tips to help you get more from every visit.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DT__tyODXWD/",
+      "grid_label": "",
+      "img_alt": "Simple routines, practiced regularly, can help keep skin feeling healthy, balanced, and well cared for. What’s your most important basic skincare that you cannot miss?⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DT9a7PMAOLS/",
+      "grid_label": "",
+      "img_alt": "We’re mindful of what we eat, but what about what touches our skin? Choosing natural skincare is a simple way to extend that care into our everyday rituals.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DT1sjNaDrju/",
+      "grid_label": "",
+      "img_alt": "Simple rituals shaped the way our founder lived in Bali. They reminded him to move with intention, stay connected, and care with purpose. These values remain at the heart of everything we do at Sensatia today.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DTz-sddl96b/",
+      "grid_label": "",
+      "img_alt": "When you sleep, your skin takes time to recover. A sleeping mask is a simple step that supports overnight care. Here are four reasons why.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DTzHwFblNSp/",
+      "grid_label": "",
+      "img_alt": "\"The art of making Lulur. Here in Indonesia, before soap, our ancestors used Lulur. Inspired by this ritual, Sensatia created their Balinese Herbal Lulur Natural Soap.\" -@immariamutiara⁠\n⁠\n#CleanBotanicalSkincare #mysensatiastory",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DTxFZb7CcwH/",
+      "grid_label": "",
+      "img_alt": "Well-being often grows beyond the workspace. After working hours at Sensatia, Cory finds balance and clarity through free diving, a personal practice that helps her stay connected to her body, mind, and the world around her.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DTw3kkTggid/",
+      "grid_label": "",
+      "img_alt": "\"A little slow mellow flow and a little shopping at Sensatia after that\" -@jannatall",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DTunYpqjiqv/",
+      "grid_label": "",
+      "img_alt": "Chitchat with @mandycj_ on how she slows down and resets her overproductive days.\n\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DTsQUZuAHEX/",
+      "grid_label": "",
+      "img_alt": "Exfoliation is not about doing more, but about helping your skin receive care more effectively. A simple body scrub can make a quiet difference in how your skin feels.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DTb8mJiDvPB/",
+      "grid_label": "",
+      "img_alt": "Skincare begins with mindful, everyday choices. It’s the small habits practiced consistently that gently support skin health over time. Hear from our team as they share everyday routines that can support your skin health and overall well-being.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DTSLxFICKwX/",
+      "grid_label": "",
+      "img_alt": "Morning and night call for different moments of care. In the morning, skincare supports freshness and daily protection. At night, it becomes a time to restore, replenish, and let your skin recover. Explore the morning and night rituals that care for your skin all day long.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DTPEnj5lBtO/",
+      "grid_label": "",
+      "img_alt": "Body care that supports your skin’s natural oils helps maintain lasting moisture and comfort. Shea butter plays a gentle yet nourishing role in this ritual.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DTMSHf6khbw/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on January 06, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DS9Q3EfE0my/",
+      "grid_label": "",
+      "img_alt": "Every ending creates an opportunity for a fresh start, with today’s routines quietly shaping what comes next. As we enter a new chapter, what intention are you choosing to carry this year?⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DS7EBdlgRAU/",
+      "grid_label": "",
+      "img_alt": "From new collections and store openings to meaningful moments with our community, 2025 was a year of growth and gratitude. This year also brought meaningful recognition from notable beauty awards for our dedication to clean beauty. Here’s to creating more mindful moments together in 2026.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DS4wbDuEs4z/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on December 30, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DS4RllXgKeS/",
+      "grid_label": "",
+      "img_alt": "Our shop assistant shared the favorites customers love to bring home, from thoughtful presents to everyday self-care essentials. Step into the season of giving with inspirations shaped by our most-loved products.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DSrgYlVAYv1/",
+      "grid_label": "",
+      "img_alt": "Sweet moments shared in the warmth of the season. May this Christmas fill your days with gratitude, togetherness, and the joy of giving to those who mean the most.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DSpoStkE9UJ/",
+      "grid_label": "",
+      "img_alt": "A small gesture can brighten an entire day. Today, we shared a little gift with our customers as a reminder of the connection that inspires us. What quiet moment of kindness has brought you joy lately?⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DSpe3BiFaCl/",
+      "grid_label": "",
+      "img_alt": "Try these simple ways to turn everyday moments into rituals of relaxation. Whether diffused through the air or warmed by your hands, essential oils bring a quiet sense of balance to each moment. Which one is your favourite way to unwind?⁠\n⁠\nUbah momen sederhana menjadi ritual relaksasi. Baik melalui aroma menenangkan yang menyebar di udara atau sentuhan hangat di kulit, essential oil menghadirkan ketenangan dan keseimbangan di setiap momen. Yang mana cara favoritmu untuk relaksasi dengan essential oil?⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DSpJVUoggf3/",
+      "grid_label": "",
+      "img_alt": "\"A longer journey that brings new perspectives.⁠\nSimple rituals that bring calm now find a new home.⁠\nSensatia arrives from Bali to Paris Van Java Lifestyle Resort Ground Floor. Discover your space. Discover your ritual.\" -@wendazidah⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DSoctHEARPc/",
+      "grid_label": "",
+      "img_alt": "As our team prepares for their holidays, they tell us which Sensatia essentials they need and the reason behind it. From tropical humidity to cooler air, we love seeing how everyone listens to their skin before the journey begins. Which product would you choose?⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DSmaSUqjB3M/",
+      "grid_label": "",
+      "img_alt": "\"Travel moves fast and sometimes i just need one quiet moment. One spray of @sensatiabotanicals perfume softens the noise and bring me back to myself. A small moment of calm I can carry anywhere.\" -@dimaskaisar⁠\n⁠\n#CleanBotanicalSkincare #mysensatiastory",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DSmIyXakyNL/",
+      "grid_label": "",
+      "img_alt": "Discover how each scent in our Elements Fragrance Collection brings calm, warmth, and character to your day. Crafted with natural essential oils, every fragrance carries gentle aromatherapy benefits that uplift your mood and enrich the moments that matter most.\n\nRasakan bagaimana setiap aroma dari Elements Fragrance Collection menghadirkan ketenangan, kehangatan, dan karakter di keseharian kamu. Diformulasi dengan essential oil, setiap aromanya membawa manfaat aromaterapi yang menenangkan suasana hati dan memperkaya momen spesialmu.\n\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DSjg2bKEg-I/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on December 21, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DSjJJ6VAZlt/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on December 21, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DSY_8Sxjhhw/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on December 17, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DSOsvWMkn2N/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on December 13, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DSKTQWYCre8/",
+      "grid_label": "",
+      "img_alt": "Perfect holiday moments begin with simple acts of care from Sensatia. Let's take a moment to pause, unwind, and reconnect with yourself and your loved ones.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DSEZk0flTMg/",
+      "grid_label": "",
+      "img_alt": "At Sensatia, wellness is a shared journey. Through yoga and meditation, Dhayana connects with the community, finding calm, empathy, and quiet strength in every shared moment.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/p/DR3hnoWEwAD/",
+      "grid_label": "",
+      "img_alt": "Photo by Sensatia on December 04, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DR1ij9Qj2L5/",
+      "grid_label": "",
+      "img_alt": "More than just a tree, the coconut is part of Bali’s heritage. Every part of it, from the leaves to the oil, is used wisely and reflects a harmonious connection between the Balinese people and nature.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DRo7xeuDRHM/",
+      "grid_label": "",
+      "img_alt": "Your skin speaks in subtle ways through dryness, tightness, or excess oil. When you take a moment to listen, you begin to understand what it truly needs to stay balanced and radiant.⁠\n⁠\nKulit berbicara lewat tanda-tanda kecil seperti gejala kering, kencang, atau berminyak. Saat kamu berhenti sejenak untuk mendengarkan, kamu akan mulai memahami apa yang benar-benar dibutuhkan kulitmu agar tetap seimbang dan bercahaya.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DRg_s5xEmpR/",
+      "grid_label": "",
+      "img_alt": "A gentle start to the day with @ci.pop and the Sensatia Daily Essential Kit. Simple, mindful steps that keep her skin hydrated and balanced throughout the day.⁠\n⁠\n#mysensatiastory #CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DRbUSJPjX8_/",
+      "grid_label": "",
+      "img_alt": "\"Visited the Sensatia store and loved the calming aromas and thoughtful clean beauty range. If you’re in Pakuwon Mall Bekasi, it’s definitely worth a stop.\" -@putrighafar⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "href": "https://www.instagram.com/sensatiabotanicals/reel/DRZKaDNikCD/",
+      "grid_label": "",
+      "img_alt": "Shop your favorites in-store and bring back your empties to earn points. A simple gesture that cares for the planet while rewarding you in return.⁠\n⁠\n#CleanBotanicalSkincare",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DWn0MpDkmAw/",
+      "grid_label": "",
+      "img_alt": "They are running Bali to Jakarta.\nNot because it is inspiring. Because it is necessary.\n\nOne mission. Protect our rivers.\nPlastic pollution is here, now, and it is on us.\n\nOur March 28 and 29 soap sales helped remove 625kg of plastic.\nThis is your reminder. Do not stay passive.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DO4xI6eEjoB/",
+      "grid_label": "",
+      "img_alt": "🌿✨ When values align, collaboration feels natural.\n\nRia shares why she chose to work with ChopValue because their mission to turn waste into worth reflects our own commitment to sustainable, mindful living.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DOCuOgcEsew/",
+      "grid_label": "",
+      "img_alt": "Dirk-Jan, CEO of Forestwise, hopes our work together inspires you not just to follow our example, but to make it even better.\n\nBecause when conscious brands, committed communities, and people like you take action, change becomes unstoppable.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DYWcCElSubZ/",
+      "grid_label": "",
+      "img_alt": "Rennie says it. This is what convenience should look like.\n Delivery to your door, then they take the packaging back.\nThat is the standard. Not a “nice extra.”\n Because if sustainability is inconvenient, most people will not stick to it.\nWhat would make you swap more often, take back packaging, refills, or rewards?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/ahtiinteriors/reel/DYTZ6asgV8B/",
+      "grid_label": "",
+      "img_alt": "How do you preserve the details in your space? \n\nLimescale is rarely noticed at first. It settles quietly, left behind as a trace of water, gradually softening the clarity of surfaces and dulling the intent of a space. At Ahti, maintenance is approached as an extension of design, protecting materials, preserving finishes, and ensuring every detail continues to perform as intended. Because when care is considered from the beginning, nothing is left to diminish over time.\n\nDesign doesn’t end at installation. It’s sustained in how it’s looked after. Launching 21st of May.\n\n#ahtiinteriors #utamaspice",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DYTWXhRSxiH/",
+      "grid_label": "",
+      "img_alt": "If you have ever felt small, unseen, or like your voice does not matter, keep watching.\nThis conversation is a reminder that people can grow into their power, even after years of silence.\n\nI sit down with Sandy Tiu to hear how she did it.\nFor People. For Earth. For Us launches May 18 on YouTube.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/anggiapiki/reel/DYR7NoWBfLT/",
+      "grid_label": "",
+      "img_alt": "Ternyata dulu aku orangnya KAKU!\n\nKalau udah A maunya A, padahal situasi lagi nggak mendukung buat A, akhirnya yang terjadi adalah aku gampang stress dan sampai kena depresi di akhir 2024.\n\nSemenjak menjalani cara hidup yang lebih minim sampah, aku ternyata juga belajar buat nggak terlalu keras sama diriku sendiri. Nggak semua hal harus sempurna. Nggak semua hal perlu buat dipaksain.\n\nTernyata, jadi fleksibel itu menyenangkan hehe.\n\nKalian, punya pengalaman nggak sempurna apa dalam menjalani hidup minim sampah?\n\n#zerowastehome #utamaspice #sustainablelifestyle #mulaidariakudanrumahku #minimsampah",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DYO2tzKSkM2/",
+      "grid_label": "",
+      "img_alt": "There is a kind of waste we have decided to call “normal.”\n\nIt is massive. It is hidden in plain sight. And the system depends on you not asking questions.\nI sat down with Sandy Tiu. The answer is wild.\n \nFor People. For Earth. For Us launches May 18 on YouTube.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/ahtiinteriors/p/DYOQW53kV2U/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ahti interiors™ on May 11, 2026 tagging @utamaspice. May be an image of hair product, fragrance, shelf, bottle, perfume, spice rack, rack and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/szheerose/reel/DYMVrqDSjxM/",
+      "grid_label": "",
+      "img_alt": "One of those days that feels productive but peaceful at the same time ✨\n\nLiving in the Island of Gods hits different fr 🥹🌅🌸🤍🐚🌴",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DYLhZoTySNv/",
+      "grid_label": "",
+      "img_alt": "Period products are not just a waste issue.\nThey are a body issue too.\n\nTungga talks about conventional pads, chemical exposure, hormone concerns, and why reusable options matter.\n\nFor People. For Earth. For Us.\nLaunching May 18 on YouTube.\nFollow Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DYG7Q-fyutt/",
+      "grid_label": "",
+      "img_alt": "Ghosts. Cancer. Cake that will not rise.\nThe myths around periods are wild.\n\nTungga joins For People. For Earth. For Us. to talk about period taboos, shame, sacred rituals, and why she started making reusable period products.\n\nLaunching May 18 on YouTube.\nFollow Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/educate.bali/reel/DYGuQ-8TxZE/",
+      "grid_label": "",
+      "img_alt": "A partnership built on shared values 🌿\n\nEducate Bali × Utama Spice coming together to support community, sustainability, and meaningful impact in Bali.\n\nWhen you subscribe to Educate Bali for just $10/year, you’ll receive 10% off all Utama Spice products — while helping support education programs for kids in Bali 🤍\n\nSmall choices really do make a difference.\n\nCare for people. Care for the earth.\nJoin us ✨\n\nFor more details, DM us @educate.bali\n\n#EducateBali #VolunteerinBali #Bali #SustainableLiving #SupportLocal MadeInBali",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/chikamailoa/reel/DYCkWHCzl6r/",
+      "grid_label": "",
+      "img_alt": "A good day starts with doing things that you love. Making everyday count 🫶🏼 btw my hair is growing so much! Aaa🥺 \n\n@utamaspice 🌱✨",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DYBRHPYyqlE/",
+      "grid_label": "",
+      "img_alt": "Some pain does not come out quietly.\nIt comes from the stomach.\n \nFrom silence.\nFrom years of not having a voice.\nFor People. For Earth. For Us.\n \nLaunching May 18 on YouTube.\nFollow Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DX-rWclSXhw/",
+      "grid_label": "",
+      "img_alt": "AI changed her life.\nNot artificial intelligence.\n\nAwareness fuels.\nIntention transforms.\n\nSandy Tiu shares the formula that helped her show up for herself first.\n\nFor People. For Earth. For Us.\nLaunching May 18 on YouTube.\nFollow Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/ahtiinteriors/p/DX8qOqbnJLy/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ahti interiors™ on May 05, 2026 tagging @utamaspice. May be an image of fragrance, bottle and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DX8GgP6SNmq/",
+      "grid_label": "",
+      "img_alt": "What happens when a woman who was never allowed to question things starts asking harder questions?\n\nSandy Tiu talks awakening, fear, confidence, and the hidden cost of textile waste.\n\nFor People. For Earth. For Us.\nLaunching May 18 on YouTube.\nFollow Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DX5uYxKDh1R/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on May 03, 2026. May be a graphic of poster, magazine, wetsuit and text that says \"YOUR PURCHASE =REAL IMPACT \" Seven Clean Seas UTAMA SPICE\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DX5kp-sysCO/",
+      "grid_label": "",
+      "img_alt": "What do taboos, fear, and a Tyrannosaurus Rex have in common?\n\nApparently, this podcast.\n\nFor People. For Earth. For Us.\nLaunching May 18 on YouTube.\nFollow Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DX3MYcCyl9e/",
+      "grid_label": "",
+      "img_alt": "What if the answer to protecting forests was already there?\n\nTembawang is a traditional Dayak agroforestry system where old rice fields become forests filled with fruit trees, bamboo, rubber, illipe, and other useful plants.\n\nDirk from Forest Wise explains why this matters.\nFor People. For Earth. For Us.\n \nLaunching May 18 on YouTube.\n Follow Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DX0Omb3ygMU/",
+      "grid_label": "",
+      "img_alt": "What if cutting down the rainforest was the only way to feed your family?\n\nThis conversation with Dirk from Forest Wise changes how we talk about deforestation.\nFor People. For Earth. For Us.\n \nLaunching May 18 on YouTube.\n Follow Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/junglepadelseseh/reel/DXyLLr_yUid/",
+      "grid_label": "",
+      "img_alt": "We use @utamaspice \nBecause they’re 100% natural 🌿\nIt’s all about quality, from what we serve to how we serve it. Experience it for yourself at Jungle Padel Seseh\n\n#padelcourt #seseh #junglepadelbali #junglepadel",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXxx0cDyjal/",
+      "grid_label": "",
+      "img_alt": "Sanitary taboos. Black markets. Floods that changed everything.\nThis is not just a podcast.\n \nIt is a conversation we need to have.\nFor People. For Earth. For Us.\n \nLaunching May 18 on YouTube.\n Follow Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DXvOhMmEtls/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on April 29, 2026. May be an image of screwdriver and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXqtRkYkoSl/",
+      "grid_label": "",
+      "img_alt": "We can’t lie, sometimes working is tiring.. The pressure, the amount, the commute, and the deadline.\n\nBut, we still went above and beyond because there is something that we wanted! That we have to fight to earn it! This is some of our motivation to keep on fighting. What is yours?\n#utamaspice #sustainableliving",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/ahtiinteriors/p/DXqNMg8lh-j/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ahti interiors™ on April 27, 2026 tagging @utamaspice. May be an image of sink, tap, washbasin and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/anggiapiki/reel/DXnqJp9gS7k/",
+      "grid_label": "",
+      "img_alt": "Cuci baju atau cuci piring? Eh maunya gak usah cuci-cuci udah bersih lagi aja sih piring sama baju di rumah 🤭😂\n\nDulu tuh aku mikir kalau hidup berkelanjutan itu harus sesuatu yang “wow” banget. Tapi makin ke sini makin sadar kalau hal-hal sederhana di keseharian itu adalah bagian dari kita hidup berkelanjutan.\n\nSalah satunya yaa, kegiatan mencuci.\n\nMencuci berarti merawat, menggunakan kembali, yang berarti kita udah mencegah sampah.\n\nJadii, kalian pilih cuci baju atau cuci piring? 🤭\n\n#sustainablelifestyle #zerowastehome #minimsampah #utamaspice #mulaidariakudanrumahku",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DXndrnEEph2/",
+      "grid_label": "",
+      "img_alt": "Photo shared by All Natural Products by UTAMA SPICE on April 26, 2026 tagging @forestwise.earth, and @forestwise.id. May be an image of longan, puffball mushroom and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXk4zXRkmjA/",
+      "grid_label": "",
+      "img_alt": "Arif frames the risk in the clearest way.\n If deforestation continues, forests become memory.\n\nNot a place you can enter, learn from, and depend on.\n \nA story the next generation is told.\nDo you think the world is moving fast enough to prevent that outcome?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/desie.a.sari/reel/DXeWJmiCbZQ/",
+      "grid_label": "",
+      "img_alt": "Aku seneng deh ama brand yg visioner ini. Yang sdh ada dari 1989. Ini @utamaspice . Mereka fokus ke sustainable living products. Ga hanya soal body care, tapi juga kasih impact ke lingkungan, hutan & komunitas lokal. \nNah ini Tea Tree shampoo mereka. Point plusnya : vegan, biodegradable, cruelty free. Definisi sayang diri & sayang bumi. \nIngredients nya : ada coconut oil, castor oil, cocoa seed butter, tea tree oil & peppermint oil. Walaupun formula non-sls, tapi busa tetap melimpah. Saat dipakai, ada sensasi semriwing & segar. Bikin rambut bersih, bebas gatal, bebas ketombe. \nIni worth it banget ❤\n\n#utamaspice\n#teatreeshampoo\n#nonsls\n#desieyogawellness\n#wellnesstips",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/riatempler/p/DXeJ0xTErQs/",
+      "grid_label": "",
+      "img_alt": "Photo shared by Ria Templer on April 23, 2026 tagging @utamaspice, @capbali, @the_fpeople, and @komangtri.jewelry. May be an image of jumpsuit, office and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/ahtiinteriors/p/DXdi8zXlhEF/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ahti interiors™ on April 22, 2026 tagging @utamaspice. May be an image of hair product, fragrance, sink, washbasin and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXdVdBtEpuX/",
+      "grid_label": "",
+      "img_alt": "Nyoman offers a clear principle. Regeneration is the default state of nature.\n\nIf the forest is left untouched, it grows. If humans step back, ecosystems recover.\nThe skill is not forcing growth. It is understanding natural patterns and working with them.\n \nThat is what he is applying in the farm.\nWhere do you think modern life fights nature the most, food, farming, or lifestyle?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXamnJAEueI/",
+      "grid_label": "",
+      "img_alt": "Arif, Operations Manager at Forest Wise, shares a simple message with a lot of weight.\n \nProfit matters in business, but so does moral responsibility.\n\nHe reminds us that protecting forests is something we have to keep choosing.\nBecause if not us, who.\n\nWhat does responsible business look like to you, fair pay, better sourcing, less waste, or all of it?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/chikamailoa/reel/DXYT4gHE1fi/",
+      "grid_label": "",
+      "img_alt": "It’s a Scorpio thing 🦋 \n\nPost yoga/gym looks like this with my favorite one @utamaspice \nIn the most aesthetic wellness center @no.1wellnessclub",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXYBYB7EnzQ/",
+      "grid_label": "",
+      "img_alt": "“Stop illegal logging” is easy to say.\n Harder to say is this. People still need income. They still have kids to feed.\nIf conservation does not come with alternatives, it is just a slogan.\n \nThis is why non timber forest products matter. They keep forests standing and money flowing.\nThis program helped farmers increase income by 15 to 16 percent in one year.\n Do you think protection works without livelihoods?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXVgy33EvBb/",
+      "grid_label": "",
+      "img_alt": "Yanto says the biggest challenge is still illegal logging.\n \nReports have been made. Authorities have been told. Police have gone to the field. It still continues.\nAnd the hardest part is what people tell him.\n \nThis is the only way we can earn to feed our families.\nSo what do we want. A slogan, or a real alternative.\n \nDo you think enforcement works without providing income options?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DXTF9gREgai/",
+      "grid_label": "",
+      "img_alt": "Photo shared by All Natural Products by UTAMA SPICE on April 18, 2026 tagging @forestwise.id. May be an image of fishing, fishing rod and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/chikamailoa/p/DXMbm3ek_SL/",
+      "grid_label": "",
+      "img_alt": "Photo shared by Chika Mailoa on April 16, 2026 tagging @utamaspice. May be an image of sarong, parasol, tent, outdoors and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DXLUfmeElu8/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on April 15, 2026. May be an image of puffball mushroom and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXIjYKzEiiX/",
+      "grid_label": "",
+      "img_alt": "Erni is thinking past the next harvest.\n \nShe is thinking about the next generation.\nShe says kukui is not high maintenance. No chemicals. No fuss. No expensive inputs.\n \nPlant it back. Keep it going. Let it last for the kids and grandkids.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DXGHAaNknQt/",
+      "grid_label": "",
+      "img_alt": "Photo shared by All Natural Products by UTAMA SPICE on April 13, 2026 tagging @forestwise.id. May be an image of outdoors and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXDild1krm5/",
+      "grid_label": "",
+      "img_alt": "Forests get cleared when they are worth more dead than alive.\n \nSo the real solution is not just telling people to “protect nature.”\nIt is making the rainforest valuable while it is still standing.\n \nKukui is one example. A forest based crop that can help families pay for life and kids’ education without cutting everything down.\nDo you think protection works without livelihood?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DXBf4KtElDc/",
+      "grid_label": "",
+      "img_alt": "Hair acting wild. Fix it with one oil, not ten products.\n \nKukui Oil smooths frizz, boosts shine, and keeps ends from feeling like straw.\n\nAnd the best part. When you back forest grown ingredients, you back the rainforest economy.\n \nThat means more reason to protect trees, not replace them.\nGet Kukui Oil now. Better hair, better choices.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DW7wlB_EiOX/",
+      "grid_label": "",
+      "img_alt": "A gentle safety reminder. Essential oils should be diluted.\n \nIt helps prevent irritation, and it makes them much easier to use confidently.\n\nThis video walks you through a simple method, plus a quick patch test tip for sensitive skin.\n \nIf you are new to essential oils, save this one.\nWhat are you using oils for most, sleep, stress, or skin care?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DW5HByEktCU/",
+      "grid_label": "",
+      "img_alt": "Yanto, head of Sekendal Village, says the floods are not a mystery.\n \nOne day of rain, and the village floods that same night.\n\nWhy. Forests have been cleared. Riverbanks have lost the trees that used to hold water back.\n \nThis is what happens when we treat nature like it is endless.\nDo you think people take flooding seriously only when it hits their own home?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DW0XlARkqEb/",
+      "grid_label": "",
+      "img_alt": "Photo shared by All Natural Products by UTAMA SPICE on April 06, 2026 tagging @scop3group. May be an image of sliding door, door and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DWxaKiGkupf/",
+      "grid_label": "",
+      "img_alt": "If you want one gentle reliable staple for self care, the look no further than virgin coconut oil 🌴🥥",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/chopvalue_bali/reel/DWqlfCKSwW1/",
+      "grid_label": "",
+      "img_alt": "When creating the new Utama Spice ( @utamaspice ) stores, Ria Templer wanted to make conscious material choices, using elements that would otherwise end up in landfill.\n\nFrom tables made of melted recycled plastic to panels crafted from recycled chopsticks by ChopValue, every detail reflects a commitment to thoughtful design. Even the diffuser carries the same intention.\n\nBecause sustainability is not just about ingredients, it is also about the space where the brand lives.\n\nDiscover how material choices can shape more responsible retail spaces. DM us to learn more.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DWsxxxqks7g/",
+      "grid_label": "",
+      "img_alt": "This is grassroots leadership.\nPak Janus, head of Dusun Samo, speaks about strengthening livelihoods through local commodity development, including kukui.\n\nIt is not theory. It is a practical goal.\nIncrease community income beyond day to day labor by building stronger, more reliable local production.\n\nWhat do you think matters most for long term community impact, price stability, processing, or access to buyers?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/chopvalue_bali/reel/DWlb2JpynQD/",
+      "grid_label": "",
+      "img_alt": "For Ria Templer of Utama Spice ( @utamaspice ), beauty alone is not enough. Every element in a space should carry meaning and reflect responsibility.\n\nHer approach highlights the importance of conscious material choices, reminding us that resources are finite and design decisions matter. By choosing materials with a clear story and measurable impact, she demonstrates that sustainability can be integrated into both product and space.\n\nBecause thoughtful design is not just about how it looks, but what it represents.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/anggiapiki/reel/DWp-EIKATWz/",
+      "grid_label": "",
+      "img_alt": "Percaya nggak kalau sekarang kita itu nggak bisa milih yang terbaik, tapi cuma bisa mengusahakan pilihan yang lebih baik?\n\nMau hidup bebas toxin, tapi harus keluar uang lebih banyak untuk produk baik.\n\nMau hidup bebas sampah, tapi kesehatan mental nggak mendukung.\n\nPada akhirnya, tiap orang di setiap situasi akan punya prioritas yang berbeda dan itu nggak apa-apa. Selama kita sadar dengan dampak dari pilihan kita, go for it.\n\nAda yang pernah ngalami juga nggak dilema kayak yang aku alami?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DWpwFO1Elas/",
+      "grid_label": "",
+      "img_alt": "Photo shared by All Natural Products by UTAMA SPICE on April 02, 2026 tagging @scop3group. May be an image of ‎outdoors, window and ‎text that says \"‎WE WEARE ARE IOVEMENT هل‎\"‎‎.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/chopvalue_bali/p/DWn_cddEaDl/",
+      "grid_label": "",
+      "img_alt": "Photo shared by ChopValue Bali on April 02, 2026 tagging @utamaspice, and @riatempler. May be an image of skewer and text that says \"-XIBALI BALI CHOPVALUE CHOPVALUEPEOPLE PEOPLE PROTS Ria Templer DIRECTOR AND CO-FOUNDER OF UTAMA SPICE\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DWkh6JVknxZ/",
+      "grid_label": "",
+      "img_alt": "The goal is not just profit.  It is proof.\nProof that you can build a sustainable business, give back, empower communities, and still make money.\n\nThen scale it. Make more impact. Inspire more people to do the same.\nBecause “it is not possible” is a lazy excuse.\n \nWhat would you change if you believed impact and profit can coexist?\nWatch the full podcast on our YouTube channel, Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DWh_rNXEtcG/",
+      "grid_label": "",
+      "img_alt": "If you have ever tried an oil and thought, why is my skin worse, this is for you.\n \nCarrier oils are not all the same.\nComedogenic rating means how likely an oil is to clog pores. It runs from 0 to 5.\nArgan 0\nRosehip and castor 1\nJojoba, kukui, tamanu 2\nVirgin coconut oil 4\n\nCoconut oil is not “bad”. It can be beautiful for very dry skin.\n \nBut if you are acne prone, it may not be your face oil.\nWhich one has your skin loved most so far?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DWfWZkOEi1s/",
+      "grid_label": "",
+      "img_alt": "The industry loves three things.\n \nBuzzwords, beautiful packaging, and silence.\nWe are choosing the opposite.\n \nReal sustainability talk. Greenwashing exposed. Real leadership, real failure, real success.\nWhat are you tired of seeing in the wellness and beauty space?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DWVMOVRkn0P/",
+      "grid_label": "",
+      "img_alt": "Living in Bali means you see it.\nPlastic in rice fields, rivers, and the ocean. It becomes impossible to ignore.\n\nThat is why we are joining Sungai Watch for Run For Rivers.\nThey are running 1,200 km from Bali to Jakarta to push for cleaner rivers across Indonesia.\n\nIf you want to join, come for the first leg on March 28. 15 km from Pantai Kedonganan to Pantai Pererenan.\nIf running is not your thing, support by buying soap in our shops on March 28 and 29.\n\nWhat is one small change you have actually managed to stick to.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DWSpNcrEgB8/",
+      "grid_label": "",
+      "img_alt": "Sustainability is not a label. It is a practice.\nAnd in Bali, the consequences are visible, because waste moves downstream.\n\nOn March 28 and 29, Utama Spice is supporting Sungai Watch for Run For Rivers.\nWe will donate 100% of soap sales from those two days, online and in store.\n\nWill you join us this weekend?\n\n@sungaiwatch",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/riatempler/reel/DWP6uaAkwI4/",
+      "grid_label": "",
+      "img_alt": "@sungaiwatch is running 1,200 km across Indonesia to fight plastic pollution.\n\nMarch 28–29 @utamaspice\nBuy any soap\n→ 100% donated\n\nCome by or join the run on the 28th.\n\nFor People. For Earth. For Us.\n\n#RunForRivers #JagaSungaiKita #sungaiwatch",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DWP5aigkudW/",
+      "grid_label": "",
+      "img_alt": "Photo shared by All Natural Products by UTAMA SPICE on March 23, 2026 tagging @sungaiwatch. May be an image of castile soap, plastic bag, soap, bar of soap, water filter, rubbish and text that says \"UTÁMA UTAMASPICE SPICE ከ KSUNGAL WATCH RINE POPPERMINT 生日か TфKp CASTILE 1200 FAHLE SOAP Tomda Buyanysoap Buy any soap We donate donate100%ofproceeds 100% of proceeds to Sungai Sungai_Watch Watch March 28-29 only Available in-store & conline\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/riatempler/p/DWODLceFIfp/",
+      "grid_label": "",
+      "img_alt": "Photo shared by Ria Templer on March 23, 2026 tagging @utamaspice. May be an image of nature and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DWNVt-mEmqu/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on March 22, 2026. May be an image of one or more people, make-up, hand cream and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DWICblWjf3k/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on March 20, 2026. May be an image of text that says \"Eid Mubarak May your heart be light, your home be warm, and your days be filled with peace. . Lpe\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DWFpQsFEgr3/",
+      "grid_label": "",
+      "img_alt": "She says the biggest mistake was not the choice.\nIt was the panic.\n\nSo much time bracing for disasters that never came.\n \nAnd the “bad decisions” she thought would ruin everything ended up building what exists now.\n\nIf anxiety has been driving lately, this is your reminder. Take the wheel back.\n \nWhat are you spiraling about right now that might not matter in a year?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DWC40W2iG4o/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on March 18, 2026. May be an image of laundry basket, barong and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DV-SpBDkgNz/",
+      "grid_label": "",
+      "img_alt": "Hot take. Your “wellness routine” might be the reason you feel more stressed.\n \nIf it comes with guilt, timers, pressure, and a pile of supplements, that is not peace.\nThis video gives a stress proof alternative that actually fits real life.\n \nWhich part of your routine feels like pressure right now?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DV8GMEeEljQ/",
+      "grid_label": "",
+      "img_alt": "This is one of the hardest moments a founder can face.\n \nWhen you care about your people, and you still have to make choices to keep the business alive.\nThere is grief in that. There is guilt in that. There is no easy version.\n\n If you have ever had to make a painful decision for survival, you are not alone.\nWatch the full podcast on our YouTube channel, Utama Spice",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/riatempler/p/DV5WXPqE_01/",
+      "grid_label": "",
+      "img_alt": "Photo shared by Ria Templer on March 15, 2026 tagging @utamaspice, and @scop3group. May be an image of one or more people, people standing, crowd and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DV4zUKFEtY2/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on March 14, 2026. May be an image of salve and text that says \"center PURE ESSENTIAL O Di abance ince UKE Netto 1 10 8 10 ml B ERGY RG BLENO reset\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/muntibatik/p/DV0oo7AEYzA/",
+      "grid_label": "",
+      "img_alt": "Photo shared by Munti Batik on March 13, 2026 tagging @utamaspice, and @utamaspicebaliofficial. May be an image of place mat, laundry basket, pencil case and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVxCF18kqXg/",
+      "grid_label": "",
+      "img_alt": "Your skincare routine might be the reason your skin is freaking out.\n\nNot hormones. Not “stress.” Not bad luck.\nThere is one industry “secret” in this video that should honestly be illegal.\n\nAnd yes, it affects your skin and the planet.\nWatch before you add another active.\n \nHave you been stuck in redness, breakouts, or stinging lately?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVu2dH8klsO/",
+      "grid_label": "",
+      "img_alt": "This is the part founders do not post.\n \nSitting in a closet in the dark. Crying every night. Feeling guilt you cannot explain.\n\nThen you put the director hat on and make the decision anyway.\n \nNot because you do not care. Because survival has a cost.\n\nIf you have ever had to choose the business over your own comfort, you will get this.\nWhat choice nearly broke you, but saved you?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DVr2QKOkotd/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on March 09, 2026. May be an image of fragrance, hand cream, juice, mandarin, grapefruit, body of water and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVpUfiDEgrN/",
+      "grid_label": "",
+      "img_alt": "Bali is beautiful, and it is also complex.\n \nThere are real problems here, and there are also people quietly doing the work to make things better.\n\nThis podcast is our way of giving them a voice.\n A platform to share what they are building, and how they are helping.\n\nIf you are someone doing the work, we see you.\n Watch the full podcast on our YouTube channel, Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DVm35ORErj9/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on March 07, 2026. May be an image of sundress, dress and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVhki2hEiql/",
+      "grid_label": "",
+      "img_alt": "If mornings feel hard, you do not need a perfect routine.\n \nYou need a simple one you can repeat.\nRia shares three small habits that can genuinely support your day.\n \nWater and gentle morning sunlight.\n Movement or stretching for about 30 minutes.\n\nProtein and fiber for breakfast.\n\nNo pressure. Just support.\n What is one thing you do in the morning that makes you feel better?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/kozystays/p/DVdSztVEbrv/",
+      "grid_label": "",
+      "img_alt": "Photo by Premium Short-term Rentals • Apartments • Villas in Bali with @utamaspice, and @kozystayvillas. May be an image of sink, lighting, worktop, indoors and kitchen.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/chikamailoa/reel/DVdHyIUE0EO/",
+      "grid_label": "",
+      "img_alt": "Kadang suka speechless dengan semua kebaikan Tuhan dalam hidup. Masih dikasih kaki tangan badan yang sehat, udara bersih, pohon2, keluarga sehat, orang2 yang percaya dengan pekerjaan aku 🥺 ada kalanya lupa bersyukur. Hal2 kecil dalam keseharian bikin aku lebih mindful dan sadar akan hal ini, termasuk juga dengan barang2 yang kupakai di badanku 🌸 \n\nEveryday ritual with #utamaspice",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVcb9ZakuSp/",
+      "grid_label": "",
+      "img_alt": "People pleasing is not “being nice.”\n \nSometimes it is a survival skill you learned young.\nKim shares how childhood wiring can turn into adult habits.\n \nAlways smoothing things over. Always keeping the peace. Always saying yes.\nWhat is your default. Over explaining, apologizing, or fixing?\nWatch the full podcast on our YouTube channel, Utama Spice.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DVZ2Z7xEoco/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on March 02, 2026. May be an image of shiitake mushrooms, skewer and chopsticks.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DVXTmqYkppk/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on March 01, 2026. May be a graphic of poster, magazine and wetsuit.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVXS84wkuev/",
+      "grid_label": "",
+      "img_alt": "If you are tired of perfect success stories, this is for you.\n \nWe are talking about the non hero story. The daily struggle. The messy middle.\n\nYou will also get useful tips and tricks around wellness and well being.\n \nThe kind you can actually apply.\nAnd if you are stuck right now, I hope this gives you a starting point.\n\nWhat is making you feel stuck lately?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/chikamailoa/reel/DVVPpl1k3BI/",
+      "grid_label": "",
+      "img_alt": "Happy Sunday! Warbiasak minggu ini rest nya hampir ngga ada 😝 minggu pun tadi pagi anter anak2 sekolah untuk Komuni Pertama, setiap minggu sampai bulan Juni. Sudah Maret lagi, dan jadwal ngajarku mungkin nambah lagi bulan ini. Puji Tuhan masi kuat menurut Tuhan, 👌🏼☺️ rest ku yah paling pas tidur dan curi2 waktu di rumah latihan. \n\nAku lagi pake Forest Soul Incense Holder & Supa Dupa Incense stick— making my home practice routine more special 🌺 @utamaspice",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/p/DVSX4vOEoYI/",
+      "grid_label": "",
+      "img_alt": "Photo by All Natural Products by UTAMA SPICE on February 27, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVPlNd6ktfg/",
+      "grid_label": "",
+      "img_alt": "The T rex analogy is funny, and it is also painfully real.\n \nWhen you have lived in stress for too long, your body stays braced even when you want to relax.\nIf this felt familiar, you are not alone.\n \nWhat helps you feel safe enough to soften?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVONzD5krhR/",
+      "grid_label": "",
+      "img_alt": "Yuk, jangan sampai ketinggalan Live spesial Ramadan Big Sale 27-28 Februari 2026! Pantengin terus karena ada diskon besar-besaran khusus Live! #promo #promolive #ramadansale",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVNRBtGEq9J/",
+      "grid_label": "",
+      "img_alt": "Behind the scene packing pesanan kamu!📦✨ #packing #bts #behindthescenes #packingorders #promo",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspice",
+      "href": "https://www.instagram.com/utamaspice/reel/DVNBveHkiGr/",
+      "grid_label": "",
+      "img_alt": "This podcast is not for polished “success stories.”\n It is for real people doing real work, making real change.\n\nYou will hear what drives them, what breaks them, and what keeps them going.\n \nAnd you will get the useful stuff too. Skin care, wellness, tips that actually help.\nFor People. For Earth. For Us.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DYWUo_nAfxE/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on May 14, 2026. May be an image of hair product, card, hand cream and text that says \"LOVE YOUR BODY™ CuuB SPECIAL DEALS FOR YOU This Member's Day Only! Shop min. 500K on website/app GET DOUBLE POINTS Ππε Bring Back Our Bottles DOUBLE DOUBLEPOINTS POINTS Bring Refill Bottle SHOP SHOPREFILL REFILL PRODUCT ONLY 99K Bring your TBS Tote Bag GET EXTRA 10POINTS Buy Refill Bottle FREE REFILL REFILLBOTTLE BOTTLE\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DYRBx94Bhqj/",
+      "grid_label": "",
+      "img_alt": "Meet our newest obsession: White Tea & Elderflower🤍\n\nA delicate blend that feels calming, refreshing, and effortlessly elegant.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DYOdboKBR0G/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on May 11, 2026. May be an image of coffee cup, tea, teacup, cup and text that says \"Mau tea scent plisss Spill wangi yang calming gitu donggg Plis adain produk yang aroma teh Kalo produk White Tea akan masuk Indo nggak? TBS kurang ngeluarin tea scent aja nih Nungguin banget TBS ada wangi teh Produk apa ya min yang bisa uplift mood? Banyakin wangi2 yang kalem Situ plsss Produk TBS BSyang yang aromanya apayamin? foral\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DYMSjEYBHa9/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on May 11, 2026. May be an image of hair product, salve and text that says \"Loading... Your new calming ritual\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DYHXf5ihf2Z/",
+      "grid_label": "",
+      "img_alt": "50 years of being empowered by nature 🌿\n\nFrom yoga flows to padel moments, this celebration was a reminder that wellness begins when we reconnect with ourselves, each other, and the nature around us.\n\nHere’s to moving, growing, and thriving together empowered by nature, then and now. 💚",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DYB9K8MmefU/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on May 07, 2026. May be an image of ‎one or more people, sarong, banner and ‎text that says \"‎THE BODY SHOP AлcTл Rutsa THE BODY SHOP Skin Skin&HairCoreProducls جع/ Hair Care Products‎\"‎‎.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DX87cKvmeNU/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on May 05, 2026. May be an image of hair product, fragrance, perfume and text that says \"THE BODY SHOP Adayang Ada yang bisa tebak 4 produk ini apa saja? Clue: produk legendaris\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DXwObzYS5Ea/",
+      "grid_label": "",
+      "img_alt": "FREE Special Gift is coming to you soon! 🎁\n\nIn celebration of 50 years of The Body Shop, this is our little thank you to you 🤗\n\nPsst… gift-nya senilai 1 juta, lho! With minimum purchase of 750k.\n\nSo, jangan sampai kehabisan, cuma ada 50 gifts di setiap toko*.\n\nMake sure you don't miss out!\n\n*Tersedia hanya di toko pilihan.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DXq5SKNkpO3/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on April 28, 2026. May be an image of magazine, poster, grass and text that says \"THE BODY BODYSHOP SHOP FROM A SMALL RIPPLE COMES THE BIG WAVE 그세 Here's how we're turning everyday actions into something better for people and the planet→\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DXlzp-ZlnQR/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on April 26, 2026. May be an image of fragrance, hair product, perfume, herb and text that says \"5য THEBODYSHOP HE BODY SHOP THE BODY SHOP EDELWEISS CALY SERUM UMCONCEN EISS CONCENTRATE CONCENTRAT TRATE .CCΝCEHTUE k O3EPEPAONS 一 SGOTN SMBOTNSPHO MOOTH&PHOTECT TUCT * We fight for a fairer and more beautiful world through our products.\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DXjO5HaErEW/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on April 25, 2026. May be an image of fragrance, perfume, poster, ointment and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DXeFWnfkv8s/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on April 23, 2026. May be an image of card, calendar, magazine, poster, baby's breath and text that says \"CONGRATULATIONS to our 50th Anniversary Giveaway Giveawaywinners! winners! THEBODYSHOP THE BODY SHOP\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DXa5u2Skvt2/",
+      "grid_label": "",
+      "img_alt": "For 50 years, nature has inspired everything we do🌱\n\nThis anniversary, we’re celebrating Empowered by Nature by bringing 9 of our most loved products into the spotlight, each one powered by ingredients thoughtfully sourced from nature and crafted to care for your skin, body, and hair.\n\nStep into our store and experience these icons up close, from textures and scents to the ingredients behind every formula💚",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DXWW5-pkgaR/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on April 20, 2026. May be an image of fragrance, hair product, salve, lotion and text that says \"5 THE BODY SHOP NMIII Apa momen paling berkesanmu bersama The Body Shop? THE BODY SHOP SHEA REPAIR INTENSE SHAMPOO SHAMPOOING HAIR DRY, NITHSHEA THSHEABUTTER EABUTTER DRY. DAMAGED NOURISHED HAIR AIRFEEL VEGAN 400ml(13.5USFLOZ) OZ) 400 ml (13.5 THE BODY SHOP CLOLRM GLOW EVEALING REVSALINGS SERUM VITAMINC SERUM REVELATEUR OCLAT 10%VITAMIWCA 0%VITAMINCA 6ИWCИO ILLUMINATE&EVE 30ml(.0USFLOZ) Yuk, bagikan jawabanmu di kolom komentar dan raih kesempatan memenangkan gift package senilai Rp1.059.000 untuk 50 pemenang!\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DXQ9l35En6e/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on April 18, 2026. May be an image of poster, plant, grass and text that says \"5 THE THEBODYSHOP BODY BODYSHOP SHOP TOGETHER, WE'VE BEEN A FORCE FOR GOOD\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DXL5dySElZa/",
+      "grid_label": "",
+      "img_alt": "Photo shared by The Body Shop Indonesia on April 16, 2026 tagging @yayasankehati, and @tunasnusafoundation. May be an image of one or more people, vegetable, herb, outdoors and text.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DXGi1sdAPg8/",
+      "grid_label": "",
+      "img_alt": "Besok waktunya Member’s Day💚\n\nJangan lupa bawa kemasan kosongmu untuk program Bring Back Our Bottles dan nikmati double points ✨\nBawa juga tote bag kamu saat belanja untuk dapetin double points!💚\n\nPsst… di edisi spesial anniversary kali ini, ada banyak benefit ekstra yang sayang banget kalau dilewatin 👀\n\nSee you in store, only on 15 April 2026💚",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DXBgC7ugK8h/",
+      "grid_label": "",
+      "img_alt": "50 years of purpose, beauty, and standing for something bigger 🌿\n\nFrom where we started to who we are today, every step has been powered by nature and people.\nHere’s to the journey that shaped us.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DW_LvRkkoq8/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on April 11, 2026. May be an image of ‎laundry basket, card, poster, calendar, magazine and ‎text that says \"‎MARK YOUR CALENDAR... - SOMETHING SPECIAL IS COMING! LOVE YOUR BODY BODY THE-BODY BODY ShOY 6 7 15 APRIL 2026 SPECIAL MEMBER'SDAY DAY 15 16 20 APRIL 2026 GIVEAWAY 25 24 BOOY THE HEBOOYSHOP קסאת SHOP 26 02 MAY 2026 SHOP AND GET YOUR SPECIAL GIFT THE THEBODYSHOP BODYSHOP BODY SHOP‎\"‎‎.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DW8h4Xwkt5o/",
+      "grid_label": "",
+      "img_alt": "Celebration energy is in the air… stay close for what’s coming next🎂🌱",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/natashabundemann/reel/DW6Wj2uk-tP/",
+      "grid_label": "",
+      "img_alt": "the hottest product in the 90s is making a comeback! \nDewberry by The Body Shop is here again, with the same fruity bold scents.\nready to make some memories? ⚡️🫐.\n\n@thebodyshopindo @thebodyshop #thebodyshop",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DW3hSKSEuQD/",
+      "grid_label": "",
+      "img_alt": "Share yuk, produk Dewberry apa yang udah kamu coba?💜",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DWp__QNgJCW/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on April 02, 2026. May be an image of phone, portable cassette player and text that says \"GNG 6 Dewberry WILDLY Mabg YAOURTCORPS YAOURT CORPS BODYYOGURT BODY YOGURT ICY FRUITY & DELI 200ml6.910 M ነ មរោប្ង ናግድት።\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DWlesb9Eu5L/",
+      "grid_label": "",
+      "img_alt": "Say hello again to Dewberry, now available in-store💜\n\nThis iconic scent is ready to fill your days with a familiar, comforting sweetness.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DWiz6SYErIZ/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on March 31, 2026. May be an image of ‎blueberries, hand cream, strawberry and ‎text that says \"‎4 WELCOMING DEWBERRY FAMILY! E H T G PERFUME OIL Our iconic hero product with rich, concentrated fragrance for lasting-boldness Dewberry MUILE PERFUM PERFUMEQU UILE PARFL REUM FUM ml 00.47US (047U6FLOZ) SFL LO Dewberry BODY BUTTER BEURRE CORPS WILDLY UICY PRUITY &D ELICIOUSLY 200ml6.750Z(1929) 200ml6 NEW N EW E W ح BODY BUTTER Rich, nourishing cream that melts into skin for 96 hours of moisture and andglow glow‎\"‎‎.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DWf8xh3gI7m/",
+      "grid_label": "",
+      "img_alt": "Your iconic Dewberry now with a luscious new addition: Dewberry Body Butter💜",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DWYjz9VT0Hi/",
+      "grid_label": "",
+      "img_alt": "Back when a scent could hold a thousand memories…\nDewberry Perfume Oil is here again💜\n\nStill iconic. Still unforgettable.",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DWVtR6QkgBG/",
+      "grid_label": "",
+      "img_alt": "If you know, you know 💜\n\nThe iconic Dewberry is officially back. Who’s excited?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DWTVX7zkvxp/",
+      "grid_label": "",
+      "img_alt": "Tahun 90an identik sama apa menurutmu? Komen jawabannya yuk💜",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DWQDjNkkuMX/",
+      "grid_label": "",
+      "img_alt": "Kalau dari tekstur dan warnanya, kira-kira ini produk apa?👀",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DWN8EZwgBo5/",
+      "grid_label": "",
+      "img_alt": "Pssstttttttt ada yang comeback nih! Ada yang bisa tebak?🙆🏻‍♀️💜🦄👾",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DVx3ENcEii7/",
+      "grid_label": "",
+      "img_alt": "Gimana? Udah belanja apa aja di THR Sale kali ini?🥰🥰🥰\n\nYuk ke store The Body Shop terdekat untuk dapetin discount up to 50%❤️",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DVs5PjyAe5G/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on March 10, 2026. May be a Twitter screenshot of one or more people, bread and text that says \"#RamadanBercerita Apa perbuatan baikdari baik dari orang lain yang sampai sekarang masih kamu ingat? Type something...\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DVm4qTIACWo/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on March 07, 2026. May be an illustration of poster, scorpion grass and text that says \"Perempuan diciptakan untuk saling menjatuhkan menguatkan.\".",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DViXAoagJsh/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on March 06, 2026. May be an image of fragrance, hair product, hand cream, perfume, laundry basket and poster.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DVfwnjaABBE/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on March 05, 2026. May be a meme of slow loris, wafer, bread, poster and pie.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DVar0L1EurM/",
+      "grid_label": "",
+      "img_alt": "Photo shared by The Body Shop Indonesia on March 03, 2026 tagging @yayasankehati. May be a graphic of magazine, poster and plant.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DVTKbypkrsu/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on February 28, 2026. May be an image of fragrance, hair product, lotion and hand cream.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/natashabundemann/reel/DVQ6vDok09_/",
+      "grid_label": "",
+      "img_alt": "so in love with the limited edition range by The Body Shop. Ajwa Date & Honey are my favorite! jarang banget nemu wangi kayak gini di bodycare products. uuuu suka bgt pokoknya😚🫶🏻\n\n@thebodyshopindo #thebodyshopindonesia",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DVF_LKgEmWt/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on February 23, 2026. May be an image of pie, kitchenware and bread.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DU-Pri4Erad/",
+      "grid_label": "",
+      "img_alt": "A fragrance that feels made for Ramadan. Sweet like ajwa, warm like honey🧡\n\nAda yang udah coba aromanya?✨",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DU7yOWeko5z/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on February 19, 2026. May be an image of pie, pot, bowl, vegetable and bread.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DU5LzZPEtON/",
+      "grid_label": "",
+      "img_alt": "Sweet Ramadan treats for your skin ✨ Limited-edition favorites that smell like comfort and celebration✨",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DUuIO8vkkGm/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on February 13, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DUpipMjEvce/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on February 11, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DUksQ2LEnp6/",
+      "grid_label": "",
+      "img_alt": "Kamu team Ajwa Date & Honey atau Velvet Fig & Pistachio?✨",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DUiINEWkrkR/",
+      "grid_label": "",
+      "img_alt": "Indulge in the sweetness of Ramadan delights 🌙🍯\n\nDiscover our limited edition Ajwa Date & Honey and Velvet Fig & Pistachio collections✨\n\nBecause this Ramadan, self-care can be a beautiful ritual too 🤍",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DUSqia4kutD/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on February 03, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DUP8Xk5kq0S/",
+      "grid_label": "",
+      "img_alt": "Photo shared by The Body Shop Indonesia on February 02, 2026 tagging @empowerbyamartha.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DUIM5uUEtdM/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 30, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DUAmJ3Okrd6/",
+      "grid_label": "",
+      "img_alt": "Varian Spa of The World mana yang jadi favoritmu?🧖‍♀️",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DT9_gpHEm9L/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 26, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DT7g-BGkmcg/",
+      "grid_label": "",
+      "img_alt": "Indulge in a quiet moment of luxury. Turn your daily routine into a spa-like escape with our French Grape Seed Scrub🍇",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DT2TIo3kk9Q/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 23, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DTz1O4Xku2f/",
+      "grid_label": "",
+      "img_alt": "Photo shared by The Body Shop Indonesia on January 22, 2026 tagging @konservasiid.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DTxFmqxEhRk/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 21, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DTuncUckuhW/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 20, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DTr_UGKkvoh/",
+      "grid_label": "",
+      "img_alt": "Let’s unwind with @natashabundemann after a long day with the soothing ritual of Spa of the World Japanese Camellia Body Cream.\n\nA moment of calm, wrapped in a deeply relaxing scent and heavenly texture. Thank you for sharing your self care moment 🤍",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DTeeJZLklun/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 13, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DTchMBgEn_w/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 13, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DTaTmUUEsGU/",
+      "grid_label": "",
+      "img_alt": "Turn your me-time into a spa escape ✨\n\nFrom soothing body creams to indulgent scrubs and oils, each range is designed to match your mood and your ritual 🤍\n\nSo… which one are you today?",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DTXWpeCkkgZ/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 11, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DTSSRdBEqvB/",
+      "grid_label": "",
+      "img_alt": "Experience the luxurious textures and sensorial delights of our Spa of The World range in our store🤎",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DTPtzS9Esr4/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 08, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DTIAcCDEtjl/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 05, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DTCz2Wkkv7Z/",
+      "grid_label": "",
+      "img_alt": "Post-holiday glow doesn’t have to end 🌺✨\n\nWrap your skin in the comforting hydration of Hawaiian Kukui Cream and turn everyday moments into self-care rituals 🤍",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DTAFCgHEoKc/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on January 02, 2026.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DS9UmFZkjYJ/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on December 31, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DS15_xIEgJ1/",
+      "grid_label": "",
+      "img_alt": "The year end sale isn’t over yet❤️\n\nEnjoy up to 50% off and grab your favorite products at the nearest store🫰🏼🥰",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DSwt9aFEvHF/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on December 27, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DSqzJcsEjrg/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on December 24, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DScNhuzEtKZ/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on December 19, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DSKaKtakim4/",
+      "grid_label": "",
+      "img_alt": "Our BLIND BOX is now available in stores:\n\n📍 TBS Kota Casablanca Jakarta\n📍 TBS Pakuwon Supermal Surabaya\n📍 TBS Summarecon Mall Serpong\n📍 TBS Pondok Indah Mal Jakarta\n📍 TBS Kelapa Gading Mal Jakarta\n📍 TBS Plaza Senayan Jakarta\n📍 TBS Sun Plaza Medan\n📍 TBS Grand Indonesia Jakarta\n📍 TBS Aeon Mall BSD\n📍 TBS Pakuwon Mall Yogyakarta\n📍 TBS Central Park Jakarta\n📍 TBS 23 Paskal Shopping Center\n📍 TBS Bintaro Exchange Jakarta\n📍 TBS Summarecon Mall Bekasi\n📍 TBS Tunjungan Plaza 4 Surabaya\n📍 TBS DP Mall Semarang\n📍 TBS Deli Park Medan\n📍 TBS Plaza Ambarrukmo\n📍 TBS Living World Denpasar\n📍 TBS Senayan City Jakarta\n\n📆13-14 December & 20-21 December",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DSKGWE1EquJ/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on December 12, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DSHpzNpEl-e/",
+      "grid_label": "",
+      "img_alt": "Repost from @natashabundemann 💛\n\nYou, me & bubble tea definitely an instant mood booster into the fun & joy scenes💛",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DSFCgffEhhB/",
+      "grid_label": "",
+      "img_alt": "Holiday season is here and so are our newest treats🎄❤️\n\nStep into the holiday spirit at SCBD Park and experience our newest launches💫",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DR4B9T6El0S/",
+      "grid_label": "",
+      "img_alt": "Visit out booth at @officialfdxbeauty 🙌🏼\n\nCome and enjoy our best deals:\n💗 Flash Sale up to 70% off\n💗 Sale up to 50% off\n💗 Special Price from 49k\n💗 Limited Edition special discount 20%\n💗 Buy 1 get 1 minis\n💗 Fragrance Mist start from 99k\n💗 Free gift wrapping\n💗 Freebies\n\n📍 Jakarta International Convention Center\n📆 4-7 Desember 2025",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DR1fHUcEua_/",
+      "grid_label": "",
+      "img_alt": "Photo shared by The Body Shop Indonesia on December 04, 2025 tagging @officialfdxbeauty.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DRwidJfEku6/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on December 02, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DRo5aMWks6z/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on November 29, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DReaGZskqYt/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on November 25, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/budiartiannisa/reel/DRUCa67CVrb/",
+      "grid_label": "",
+      "img_alt": "Waktunya TUKAR KADO back to GIFTING Season🩷\nMau kado buat orang tersayang kalian atau untuk diri kalian sendiri yang sudah melewati Tahun ini😍\n\nUntuk siapapun itu tinggal ke @thebodyshopindo \nFree Gift Wrapping dengan bungkus yang lucu lucu lagi plusss Gift Bundling juga ada🎁\nLet’s Shop a Gift with a Purpose🥰😍\n\n#thebodyshopindo #TBSBabes #Sustainablebeauty #ecobeauty",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DRRh_PfEsLW/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on November 20, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DRJtXVeEgFT/",
+      "grid_label": "",
+      "img_alt": "Photo by The Body Shop Indonesia on November 17, 2025.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DQ9AZRJkoed/",
+      "grid_label": "",
+      "img_alt": "Holiday magic is in the air at Lippo Mall Kemang ✨\n\nFrom special holiday experiences to exclusive surprises! Only on 12-16 November 2025🙌🏼\n\nPsst… something special is coming very soon! Stay tuned!🤫",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/mandyxso/reel/DQ8_oBCj2Zh/",
+      "grid_label": "",
+      "img_alt": "Meet You’re My Jam — the scent that’s as sweet as your favorite playlist 🎶🍒\n\nA burst of juicy cherries, soft plum, and a cozy hint of vanilla that wraps you in the warmth of sweet love-soaked moments 💖\n\nCrafted with EmotiBoost™️ technology, this mist doesn’t just smell good, it’s designed to lift your mood and spark joy all day long! 🌈\n\n#SweetOnYou #YoureMyJam #TheBodyShopID #TBSBabes #EmotiBoost #FeelGoodFragrance #GourmandScent",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DQ6SmSFEueJ/",
+      "grid_label": "",
+      "img_alt": "A little behind-the-scenes of us turning the store into a holiday wonderland ✨🎁\n\nUdah main belum ke store The Body Shop terdekat?🥰",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/p/DQ3BNHdEtYa/",
+      "grid_label": "",
+      "img_alt": "Photo shared by The Body Shop Indonesia on November 09, 2025 tagging @shopee_id.",
+      "grid_post_type_hint": "image_or_carousel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DQ0-YwzEntN/",
+      "grid_label": "",
+      "img_alt": "Yuk ikutin keseruan @erikarichardo & @jerhemynemo menyambut Holiday Season bersama The Body Shop🎄",
+      "grid_post_type_hint": "reel"
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopindo",
+      "href": "https://www.instagram.com/thebodyshopindo/reel/DQwEF4FEiuq/",
+      "grid_label": "",
+      "img_alt": "Fit check for holiday season🎄\n\nRate outfit baru kita dong!🥰",
+      "grid_post_type_hint": "reel"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "playwright": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@playwright/mcp@latest",
+        "--cdp-endpoint",
+        "http://172.25.176.1:9223",
+        "--output-mode",
+        "stdout"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    }
+  },
+  "experimental": {
+    "mcp_timeout": 60000
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "collected_at": "2026-05-16T04:59:50.279Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": false,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productLinks": 32,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/sensatiabotanicals",
+        "title": "loaded from PRODUCTS_FILE"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Balancing-Shampoo-Refill-500mL-i.39248912.20525671191",
+      "productName": "Sensatia Balancing Shampoo Refill - 500mL",
+      "ratingText": "4.9 out of 5",
+      "soldText": "485 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Balancing-Shampoo-Refill-500mL-i.39248912.20525671191",
+        "title": "Sensatia Balancing Shampoo Refill - 500mL | Shopee Indonesia"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 2,
+  "appended_by_brand": {
+    "Sensatia Botanicals": 2
+  }
+}

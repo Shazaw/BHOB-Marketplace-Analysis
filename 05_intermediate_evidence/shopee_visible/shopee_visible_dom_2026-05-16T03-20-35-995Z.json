@@ -1,0 +1,40 @@
+{
+  "collected_at": "2026-05-16T03:20:35.997Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": true,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productLinks": 1,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/utamaspiceofficial",
+        "title": "loaded from PRODUCTS_FILE"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Castor-Oil-60-ml-i.53018304.1265374226",
+      "productName": "Utama Spice Castor Oil 60 ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "937 sold",
+      "noRatings": false,
+      "reviewsVisible": 11,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Castor-Oil-60-ml-i.53018304.1265374226",
+        "title": "Utama Spice Castor Oil 60 ml | Shopee Indonesia"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 7,
+  "appended_by_brand": {
+    "Utama Spice": 7
+  }
+}

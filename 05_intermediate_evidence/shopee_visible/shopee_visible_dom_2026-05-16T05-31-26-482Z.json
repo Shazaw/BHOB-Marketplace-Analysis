@@ -1,0 +1,385 @@
+{
+  "collected_at": "2026-05-16T05:31:26.483Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": false,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productLinks": 50,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/thebodyshopofficial",
+        "title": "loaded from PRODUCTS_FILE"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Glowing-Cherry-Blossom-Body-Mist-Fragrance-100Ml-i.28053737.21613088067",
+      "productName": "The Body Shop Glowing Cherry Blossom Body Mist Fragrance 100Ml",
+      "ratingText": "5.0 out of 5",
+      "soldText": "357 sold",
+      "noRatings": false,
+      "reviewsVisible": 12,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Glowing-Cherry-Blossom-Body-Mist-Fragrance-100Ml-i.28053737.21613088067",
+        "title": "The Body Shop Glowing Cherry Blossom Body Mist Fragrance 100Ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Strawberry-Shower-Gel-250ml-i.28053737.390617429",
+      "productName": "The Body Shop Strawberry Shower Gel 250ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Strawberry-Shower-Gel-250ml-i.28053737.390617429",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-British-Rose-Shower-Gel-250ml-i.28053737.390617447",
+      "productName": "The Body Shop British Rose Shower Gel 250ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-British-Rose-Shower-Gel-250ml-i.28053737.390617447",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Blissful-Strawberry-Body-Mist-Fragrance-100Ml-i.28053737.19313088425",
+      "productName": "The Body Shop Blissful Strawberry Body Mist Fragrance 100Ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Blissful-Strawberry-Body-Mist-Fragrance-100Ml-i.28053737.19313088425",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Moringa-Shower-Gel-250ml-i.28053737.390617431",
+      "productName": "The Body Shop Moringa Shower Gel 250ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Moringa-Shower-Gel-250ml-i.28053737.390617431",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Musk%C2%AE-Body-Mist-Fragrance-100ml-i.28053737.8973755321",
+      "productName": "The Body Shop White Musk® Body Mist Fragrance 100ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Musk%C2%AE-Body-Mist-Fragrance-100ml-i.28053737.8973755321",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Almond-Milk-Hand-Balm-30Ml-i.28053737.390617394",
+      "productName": "The Body Shop Almond Milk Hand Balm 30Ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Almond-Milk-Hand-Balm-30Ml-i.28053737.390617394",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-British-Rose-Eau-De-Toilette-Parfum-EDT-100ml-i.28053737.390668859",
+      "productName": "The Body Shop British Rose Eau De Toilette Parfum EDT 100ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-British-Rose-Eau-De-Toilette-Parfum-EDT-100ml-i.28053737.390668859",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Rebel-Rosebud-Body-Mist-Fragrance-100Ml-i.28053737.18013084183",
+      "productName": "The Body Shop Rebel Rosebud Body Mist Fragrance 100Ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Rebel-Rosebud-Body-Mist-Fragrance-100Ml-i.28053737.18013084183",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Black-Musk-Body-Mist-Fragrance-100ml-i.28053737.8873751692",
+      "productName": "The Body Shop Black Musk Body Mist Fragrance 100ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Black-Musk-Body-Mist-Fragrance-100ml-i.28053737.8873751692",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Shea-Body-Mist-100ml-i.28053737.418104797",
+      "productName": "The Body Shop Shea Body Mist 100ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Shea-Body-Mist-100ml-i.28053737.418104797",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Mango-Hand-Balm-Hand-Cream-30ml-i.28053737.1400420417",
+      "productName": "The Body Shop Mango Hand Balm Hand Cream 30ml",
+      "ratingText": "375\nRatings",
+      "soldText": "862 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Mango-Hand-Balm-Hand-Cream-30ml-i.28053737.1400420417",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-British-Rose-Body-Lotion-200ml-i.28053737.17955821775",
+      "productName": "The Body Shop British Rose Body Lotion 200ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-British-Rose-Body-Lotion-200ml-i.28053737.17955821775",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Mattifying-Toner-60ml-i.28053737.622037282",
+      "productName": "The Body Shop Tea Tree Skin Clearing Mattifying Toner 60ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Mattifying-Toner-60ml-i.28053737.622037282",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Aloe-Caring-Roll-On-deodorant-50ml-i.28053737.444432848",
+      "productName": "The Body Shop Aloe Caring Roll-On deodorant 50ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Aloe-Caring-Roll-On-deodorant-50ml-i.28053737.444432848",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Glowing-Cherry-Blossom-Eau-De-Toilette-EDT-50ml-i.28053737.16842726303",
+      "productName": "The Body Shop Glowing Cherry Blossom Eau De Toilette EDT 50ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Glowing-Cherry-Blossom-Eau-De-Toilette-EDT-50ml-i.28053737.16842726303",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Blemish-Gel-15ml-i.28053737.383052851",
+      "productName": "The Body Shop Tea Tree Blemish Gel 15ml",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Blemish-Gel-15ml-i.28053737.383052851",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Body-Sponge-Large-i.28053737.1397476664",
+      "productName": "The Body Shop Body Sponge Large",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Body-Sponge-Large-i.28053737.1397476664",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Hydration-Duo-i.28053737.42830076019",
+      "productName": "The Body Shop White Tea & Elderflower Hydration Duo",
+      "ratingText": "1\nRating",
+      "soldText": "3 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Hydration-Duo-i.28053737.42830076019",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Skin-Refresh-Duo-i.28053737.57008853102",
+      "productName": "The Body Shop White Tea & Elderflower Skin Refresh Duo",
+      "ratingText": "2\nRatings",
+      "soldText": "14 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Skin-Refresh-Duo-i.28053737.57008853102",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Moisture-Care-Set-i.28053737.50958857723",
+      "productName": "The Body Shop White Tea & Elderflower Moisture Care Set",
+      "ratingText": "4\nRatings",
+      "soldText": "12 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Moisture-Care-Set-i.28053737.50958857723",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Musk%C2%AE-Eau-De-Toilette-EDT-60ml-i.28053737.4693485327",
+      "productName": "The Body Shop White Musk® Eau De Toilette EDT 60ml",
+      "ratingText": "527\nRatings",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Musk%C2%AE-Eau-De-Toilette-EDT-60ml-i.28053737.4693485327",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Black-Musk-Shower-Gel-250ml-i.28053737.9973752984",
+      "productName": "The Body Shop White Musk® Eau De Toilette EDT 60ml",
+      "ratingText": "527\nRatings",
+      "soldText": "124 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Musk%C2%AE-Eau-De-Toilette-EDT-60ml-i.28053737.4693485327",
+        "title": "The Body Shop White Musk® Eau De Toilette EDT 60ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Black-Musk-Eau-De-Parfum-EDP-30ml-i.28053737.9073732728",
+      "productName": "The Body Shop Black Musk Eau De Parfum EDP 30ml",
+      "ratingText": "966\nRatings",
+      "soldText": "597 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Black-Musk-Eau-De-Parfum-EDP-30ml-i.28053737.9073732728",
+        "title": "The Body Shop Black Musk Eau De Parfum EDP 30ml | Shopee Indonesia"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 32,
+  "appended_by_brand": {
+    "The Body Shop Indonesia": 32
+  }
+}

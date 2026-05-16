@@ -1,0 +1,40 @@
+{
+  "collected_at": "2026-05-16T04:55:01.497Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": false,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productLinks": 55,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/thebodyshopofficial",
+        "title": "loaded from PRODUCTS_FILE"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Moringa-Body-Mist-100ml-i.28053737.405778333",
+      "productName": "The Body Shop Moringa Body Mist 100ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "261 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Moringa-Body-Mist-100ml-i.28053737.405778333",
+        "title": "The Body Shop Moringa Body Mist 100ml | Shopee Indonesia"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 4,
+  "appended_by_brand": {
+    "The Body Shop Indonesia": 4
+  }
+}

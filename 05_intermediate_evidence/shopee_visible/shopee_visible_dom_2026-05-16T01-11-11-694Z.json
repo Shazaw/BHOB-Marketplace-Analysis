@@ -1,0 +1,295 @@
+{
+  "collected_at": "2026-05-16T01:11:11.695Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": false,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productLinks": 18,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/sensatiabotanicals#product_list",
+        "title": "Toko Online Sensatia Official Shop | Shopee Indonesia"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-3-Step-Skincare-Set-Oily-to-Acne-Prone-Skin-i.39248912.6455968564",
+      "productName": "Sensatia 3-Step Skincare Set - Oily to Acne-Prone Skin",
+      "ratingText": "776\nRatings",
+      "soldText": "644 sold",
+      "noRatings": false,
+      "reviewsVisible": 6,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-3-Step-Skincare-Set-Oily-to-Acne-Prone-Skin-i.39248912.6455968564",
+        "title": "Sensatia 3-Step Skincare Set - Oily to Acne-Prone Skin | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Green-Tea-Tamarind-Facial-Cleanser-220mL-i.39248912.600574820",
+      "productName": "Sensatia Green Tea & Tamarind Facial Cleanser - 220mL",
+      "ratingText": "4.9 out of 5",
+      "soldText": "354 sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Green-Tea-Tamarind-Facial-Cleanser-220mL-i.39248912.600574820",
+        "title": "Sensatia Green Tea & Tamarind Facial Cleanser - 220mL | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Nurturing-Body-Lotion-500mL-i.39248912.1322115710",
+      "productName": "Sensatia Nurturing Body Lotion - 500mL",
+      "ratingText": "987\nRatings",
+      "soldText": "343 sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Nurturing-Body-Lotion-500mL-i.39248912.1322115710",
+        "title": "Sensatia Nurturing Body Lotion - 500mL | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Invigorating-Body-Wash-500mL-i.39248912.23216727625",
+      "productName": "Sensatia Invigorating Body Wash - 500mL",
+      "ratingText": "432\nRatings",
+      "soldText": "484 sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Invigorating-Body-Wash-500mL-i.39248912.23216727625",
+        "title": "Sensatia Invigorating Body Wash - 500mL | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Invigorating-Shampoo-500mL-i.39248912.17991972897",
+      "productName": "Sensatia Invigorating Shampoo - 500mL",
+      "ratingText": "470\nRatings",
+      "soldText": "331 sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Invigorating-Shampoo-500mL-i.39248912.17991972897",
+        "title": "Sensatia Invigorating Shampoo - 500mL | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Nurturing-Body-Wash-500mL-i.39248912.1322121154",
+      "productName": "Sensatia Nurturing Body Wash - 500mL",
+      "ratingText": "613\nRatings",
+      "soldText": "484 sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Nurturing-Body-Wash-500mL-i.39248912.1322121154",
+        "title": "Sensatia Nurturing Body Wash - 500mL | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Unscented-Soapless-Facial-Cleanser-220mL-i.39248912.600601589",
+      "productName": "Sensatia Unscented Soapless Facial Cleanser - 220mL",
+      "ratingText": "5.0 out of 5",
+      "soldText": "354 sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Unscented-Soapless-Facial-Cleanser-220mL-i.39248912.600601589",
+        "title": "Sensatia Unscented Soapless Facial Cleanser - 220mL | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Unscented-Natural-Deodorant-50mL-i.39248912.4732501813",
+      "productName": "Sensatia Unscented Natural Deodorant - 50mL",
+      "ratingText": "4.9 out of 5",
+      "soldText": "392 sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Unscented-Natural-Deodorant-50mL-i.39248912.4732501813",
+        "title": "Sensatia Unscented Natural Deodorant - 50mL | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Pouty-Lips-Sugar-Lip-Scrub-20mL-i.39248912.1413406446",
+      "productName": "Sensatia Pouty Lips Sugar Lip Scrub - 20mL",
+      "ratingText": "4.9 out of 5",
+      "soldText": "773 sold",
+      "noRatings": false,
+      "reviewsVisible": 6,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Pouty-Lips-Sugar-Lip-Scrub-20mL-i.39248912.1413406446",
+        "title": "Sensatia Pouty Lips Sugar Lip Scrub - 20mL | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Balancing-Shampoo-Refill-500mL-i.39248912.20525671191",
+      "productName": "Sensatia Balancing Shampoo Refill - 500mL",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Balancing-Shampoo-Refill-500mL-i.39248912.20525671191",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Relaxation-Sea-Salt-Scrub-i.39248912.2913200272",
+      "productName": "Sensatia Relaxation Sea Salt Scrub",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Relaxation-Sea-Salt-Scrub-i.39248912.2913200272",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Hibiscus-Papaya-Exfoliating-Shampoo-300mL-10.1-fl.oz.-i.39248912.29555024864",
+      "productName": "Sensatia Hibiscus & Papaya Exfoliating Shampoo - 300mL / 10.1 fl.oz.",
+      "ratingText": "143\nRatings",
+      "soldText": "509 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Hibiscus-Papaya-Exfoliating-Shampoo-300mL-10.1-fl.oz.-i.39248912.29555024864",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Horsetail-Rice-Protein-Soothing-Hair-Mask-300mL-10.1-fl.oz.-i.39248912.29455028328",
+      "productName": "Sensatia Horsetail & Rice Protein Soothing Hair Mask - 300mL / 10.1 fl.oz.",
+      "ratingText": "61\nRatings",
+      "soldText": "258 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Horsetail-Rice-Protein-Soothing-Hair-Mask-300mL-10.1-fl.oz.-i.39248912.29455028328",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Horsetail-Rice-Protein-Soothing-Conditioner-300mL-10.1-fl.oz.-i.39248912.29355031154",
+      "productName": "Sensatia Horsetail & Rice Protein Soothing Conditioner - 300mL / 10.1 fl.oz.",
+      "ratingText": "44\nRatings",
+      "soldText": "129 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Horsetail-Rice-Protein-Soothing-Conditioner-300mL-10.1-fl.oz.-i.39248912.29355031154",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Hibiscus-Papaya-Exfoliating-Hair-Mask-300mL-10.1-fl.oz.-i.39248912.28305031074",
+      "productName": "Sensatia Hibiscus & Papaya Exfoliating Hair Mask - 300mL / 10.1 fl.oz.",
+      "ratingText": "16\nRatings",
+      "soldText": "72 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Hibiscus-Papaya-Exfoliating-Hair-Mask-300mL-10.1-fl.oz.-i.39248912.28305031074",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Hibiscus-Papaya-Exfoliating-Conditioner-300mL-10.1-fl.oz.-i.39248912.28005027632",
+      "productName": "Sensatia Hibiscus & Papaya Exfoliating Conditioner - 300mL / 10.1 fl.oz.",
+      "ratingText": "34\nRatings",
+      "soldText": "128 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Hibiscus-Papaya-Exfoliating-Conditioner-300mL-10.1-fl.oz.-i.39248912.28005027632",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Horsetail-Rice-Protein-Soothing-Shampoo-300mL-10.1-fl.oz.-i.39248912.26955027786",
+      "productName": "Sensatia Horsetail & Rice Protein Soothing Shampoo - 300mL / 10.1 fl.oz.",
+      "ratingText": "45\nRatings",
+      "soldText": "175 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Horsetail-Rice-Protein-Soothing-Shampoo-300mL-10.1-fl.oz.-i.39248912.26955027786",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    },
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productUrl": "https://shopee.co.id/Sensatia-Relaxation-Massage-Oil-150mL-i.39248912.628624162",
+      "productName": "Sensatia Relaxation Massage Oil - 150mL",
+      "ratingText": "",
+      "soldText": "",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sensatia-Relaxation-Massage-Oil-150mL-i.39248912.628624162",
+        "title": "Shopee Indonesia | Hot Deals, Best Prices"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 47,
+  "appended_by_brand": {
+    "Sensatia Botanicals": 47
+  }
+}

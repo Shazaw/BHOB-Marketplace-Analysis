@@ -1,0 +1,37 @@
+{
+  "collected_at": "2026-05-15T17:51:01.087Z",
+  "source": "normal browser-rendered TikTok UI via manually opened Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private content, hidden endpoints or anti-bot bypass used.",
+  "profileSummaries": [
+    {
+      "account": "bumiherbsoditibali",
+      "requested": 40,
+      "collected": 0,
+      "blockedText": "TikTok\nB.H.O.B\nbumiherbsoditibali\n119\nFollowing\n386\nFollowers\n1565\nLikes\nFollow\nMessage\nFor your natural health and beauty\n🌱Best quality herbs\n📍BALI\nlinktr.ee/bumiherbsoditibali/\n\nSuggested accounts\n\nView all\n\nVideos\n\nReposts\n\nLiked\n\nLatest\nPopular\nOldest\n\nSomething went wrong\n\nSorry about that! Please try again later.\n\nRefresh\nLog in"
+    },
+    {
+      "account": "sensatiabotanicals",
+      "requested": 60,
+      "collected": 0,
+      "blockedText": "TikTok\nSensatia\nsensatiabotanicals\n0\nFollowing\n4604\nFollowers\n5977\nLikes\nFollow\nMessage\nClean Botanical Skincare, inspired by wellness and Bali’s finest resources\nsensatia.com\n\nSuggested accounts\n\nView all\n\nVideos\n\nLiked\n\nLatest\nPopular\nOldest\n\nSomething went wrong\n\nSorry about that! Please try again later.\n\nRefresh\nLog in"
+    },
+    {
+      "account": "utamaspice",
+      "requested": 60,
+      "collected": 0,
+      "blockedText": "TikTok\nUtama Spice\nutamaspice\n38\nFollowing\n16.9K\nFollowers\n148.6K\nLikes\nFollow\nMessage\nJoin #refillnation\nMade in Bali 🏝️🇮🇩\nFor People. For Earth. For US.\nlinktr.ee/UtamaSpice\n\nSuggested accounts\n\nView all\n\nVideos\n\nLiked\n\nLatest\nPopular\nOldest\n\nSomething went wrong\n\nSorry about that! Please try again later.\n\nRefresh\nLog in"
+    },
+    {
+      "account": "thebodyshopindo",
+      "requested": 60,
+      "collected": 0,
+      "blockedText": "TikTok\nThe Body Shop Indonesia Store\nthebodyshopindo\n25\nFollowing\n115.6K\nFollowers\n477.4K\nLikes\nFollow\nMessage\nWe fight for a fairer and more beautiful world!\nlinktr.ee/thebodyshop.indo\n\nSuggested accounts\n\nView all\n\nVideos\n\nLiked\n\nLatest\nPopular\nOldest\n\nPlaylists\n\nSustainable Sunday! ✨\n\n20 posts\n\nSkin Diary\n\n4 posts\n\nVideos\n\nSomething went wrong\n\nSorry about that! Please try again later.\n\nRefresh\nLog in"
+    }
+  ],
+  "unique_profile_links": 0,
+  "detail_pages_opened": 0,
+  "appended_social_post_rows": 0,
+  "appended_social_comment_rows": 0,
+  "links": [],
+  "details": {}
+}

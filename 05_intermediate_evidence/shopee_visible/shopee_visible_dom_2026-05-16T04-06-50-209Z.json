@@ -1,0 +1,353 @@
+{
+  "collected_at": "2026-05-16T04:06:50.210Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": false,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productLinks": 22,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/bumiherbs.oditibali#product_list",
+        "title": "B.H.O.B, Online Shop | Shopee Indonesia"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Sabun-Herbal-3in1-untuk-Kulit-Sensitif-100ml-%E2%80%93-Face-Body-Hair-Wash-Marsh-Mugs-Oditi-Bali-i.858638954.42764939807",
+      "productName": "Sabun Herbal 3in1 untuk Kulit Sensitif 100ml – Face Body Hair Wash | Marsh & Mugs Oditi Bali",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Sabun-Herbal-3in1-untuk-Kulit-Sensitif-100ml-%E2%80%93-Face-Body-Hair-Wash-Marsh-Mugs-Oditi-Bali-i.858638954.42764939807",
+        "title": "Sabun Herbal 3in1 untuk Kulit Sensitif 100ml – Face Body Hair Wash | Marsh & Mugs Oditi Bali | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Marsh-Fleabane-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.28908046339",
+      "productName": "Marsh Fleabane - Seaweed Scrub Bar Soap (Sabun Natural) 120gr",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Marsh-Fleabane-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.28908046339",
+        "title": "Marsh Fleabane - Seaweed Scrub Bar Soap (Sabun Natural) 120gr | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Coffee-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.28258041857",
+      "productName": "Coffee - Seaweed Scrub Bar Soap (Sabun Natural) 120gr",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Coffee-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.28258041857",
+        "title": "Coffee - Seaweed Scrub Bar Soap (Sabun Natural) 120gr | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Oat-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.26458038632",
+      "productName": "Oat - Seaweed Scrub Bar Soap (Sabun Natural) 120gr",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Oat-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.26458038632",
+        "title": "Oat - Seaweed Scrub Bar Soap (Sabun Natural) 120gr | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Bamboo-Charcoal-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.25084822534",
+      "productName": "Bamboo Charcoal - Seaweed Scrub Bar Soap (Sabun Natural) 120gr",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Bamboo-Charcoal-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.25084822534",
+        "title": "Bamboo Charcoal - Seaweed Scrub Bar Soap (Sabun Natural) 120gr | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Rossela-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.24184833971",
+      "productName": "Rossela - Seaweed Scrub Bar Soap (Sabun Natural) 120gr",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Rossela-Seaweed-Scrub-Bar-Soap-(Sabun-Natural)-120gr-i.858638954.24184833971",
+        "title": "Rossela - Seaweed Scrub Bar Soap (Sabun Natural) 120gr | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/POWER-CHAI-Teh-herbal-herbal-infusion-(KANTONG-TEABAG)-i.858638954.21343232324",
+      "productName": "POWER CHAI - Teh herbal/herbal infusion (KANTONG/TEABAG)",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/POWER-CHAI-Teh-herbal-herbal-infusion-(KANTONG-TEABAG)-i.858638954.21343232324",
+        "title": "POWER CHAI - Teh herbal/herbal infusion (KANTONG/TEABAG) | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/AMETHYST-TEA-Herbal-Tea-Infusion-(KANTONG-TEABAG)-i.858638954.20643236362",
+      "productName": "AMETHYST TEA - Herbal Tea/Infusion (KANTONG/TEABAG)",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/AMETHYST-TEA-Herbal-Tea-Infusion-(KANTONG-TEABAG)-i.858638954.20643236362",
+        "title": "AMETHYST TEA - Herbal Tea/Infusion (KANTONG/TEABAG) | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/SERENITY-CHAI-Teh-herbal-herbal-infusion-(TEABAG-KANTONG)-i.858638954.19343227945",
+      "productName": "SERENITY CHAI - Teh herbal/herbal infusion (TEABAG/KANTONG)",
+      "ratingText": "No Ratings Yet",
+      "soldText": "2 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/SERENITY-CHAI-Teh-herbal-herbal-infusion-(TEABAG-KANTONG)-i.858638954.19343227945",
+        "title": "SERENITY CHAI - Teh herbal/herbal infusion (TEABAG/KANTONG) | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Turquoise-Tea-Teh-Herbal-Herbal-Tea-(KANTONG-TEABAG)-i.858638954.15992408830",
+      "productName": "Turquoise Tea - Teh Herbal/Herbal Tea (KANTONG/TEABAG)",
+      "ratingText": "1\nRating",
+      "soldText": "1 Sold",
+      "noRatings": false,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Turquoise-Tea-Teh-Herbal-Herbal-Tea-(KANTONG-TEABAG)-i.858638954.15992408830",
+        "title": "Turquoise Tea - Teh Herbal/Herbal Tea (KANTONG/TEABAG) | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/BHOB-Christmas-Hampers-Noele-Series-Produk-Herbal-i.858638954.52252674217",
+      "productName": "BHOB Christmas Hampers - Noele Series Produk Herbal",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/BHOB-Christmas-Hampers-Noele-Series-Produk-Herbal-i.858638954.52252674217",
+        "title": "BHOB Christmas Hampers - Noele Series Produk Herbal | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/BHOB-Christmas-Hampers-Joy-Series-Marsh-Mugs-i.858638954.49602694088",
+      "productName": "BHOB Christmas Hampers - Joy Series Marsh & Mugs",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/BHOB-Christmas-Hampers-Joy-Series-Marsh-Mugs-i.858638954.49602694088",
+        "title": "BHOB Christmas Hampers - Joy Series Marsh & Mugs | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Eid-Special-Hampers-Marrakech-Series-by-B.H.O.B-Sabun-Natural-i.858638954.54156410797",
+      "productName": "Eid Special Hampers - Marrakech Series by B.H.O.B Sabun Natural",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Eid-Special-Hampers-Marrakech-Series-by-B.H.O.B-Sabun-Natural-i.858638954.54156410797",
+        "title": "Eid Special Hampers - Marrakech Series by B.H.O.B Sabun Natural | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Eid-Special-Hampers-Doha-Series-by-B.H.O.B-Teh-Herbal-dan-Sabun-Natural-i.858638954.46206419582",
+      "productName": "Eid Special Hampers - Doha Series by B.H.O.B Teh Herbal dan Sabun Natural",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Eid-Special-Hampers-Doha-Series-by-B.H.O.B-Teh-Herbal-dan-Sabun-Natural-i.858638954.46206419582",
+        "title": "Eid Special Hampers - Doha Series by B.H.O.B Teh Herbal dan Sabun Natural | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Marsh-Mugs-3-in-1-Herbal-Wash-250ml-i.858638954.41464948228",
+      "productName": "Marsh & Mugs 3-in-1 Herbal Wash 250ml",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Marsh-Mugs-3-in-1-Herbal-Wash-250ml-i.858638954.41464948228",
+        "title": "Marsh & Mugs 3-in-1 Herbal Wash 250ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/BHOB-Christmas-Hampers-Gloria-Series-Produk-Herbal-i.858638954.56202663732",
+      "productName": "BHOB Christmas Hampers - Gloria Series Produk Herbal",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/BHOB-Christmas-Hampers-Gloria-Series-Produk-Herbal-i.858638954.56202663732",
+        "title": "BHOB Christmas Hampers - Gloria Series Produk Herbal | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Botanical-Antiseptic-Linen-Spray-220ml-i.858638954.28790104987",
+      "productName": "Botanical Antiseptic Linen Spray 220ml",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Botanical-Antiseptic-Linen-Spray-220ml-i.858638954.28790104987",
+        "title": "Botanical Antiseptic Linen Spray 220ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/BHOB-Christmas-Hampers-Carol-Series-Produk-Herbal-i.858638954.42127042756",
+      "productName": "BHOB Christmas Hampers - Carol Series Produk Herbal",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/BHOB-Christmas-Hampers-Carol-Series-Produk-Herbal-i.858638954.42127042756",
+        "title": "BHOB Christmas Hampers - Carol Series Produk Herbal | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Eid-Special-Hampers-Cappadocia-Series-by-B.H.O.B-Teh-Herbal-dan-Sabun-Natural-i.858638954.46106424405",
+      "productName": "Eid Special Hampers - Cappadocia Series by B.H.O.B Teh Herbal dan Sabun Natural",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Eid-Special-Hampers-Cappadocia-Series-by-B.H.O.B-Teh-Herbal-dan-Sabun-Natural-i.858638954.46106424405",
+        "title": "Eid Special Hampers - Cappadocia Series by B.H.O.B Teh Herbal dan Sabun Natural | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Eid-Special-Hampers-Morocco-Series-by-B.H.O.B-Teh-Herbal-dan-Sabun-Natural-i.858638954.49256419649",
+      "productName": "Eid Special Hampers - Morocco Series by B.H.O.B Teh Herbal dan Sabun Natural",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Eid-Special-Hampers-Morocco-Series-by-B.H.O.B-Teh-Herbal-dan-Sabun-Natural-i.858638954.49256419649",
+        "title": "Eid Special Hampers - Morocco Series by B.H.O.B Teh Herbal dan Sabun Natural | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/COFFEE-AND-LEMONGRASS-Body-Mask-Scrubs-Masker-Tubuh-100gr-i.858638954.19243510930",
+      "productName": "COFFEE AND LEMONGRASS - Body Mask Scrubs/Masker Tubuh 100gr",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/COFFEE-AND-LEMONGRASS-Body-Mask-Scrubs-Masker-Tubuh-100gr-i.858638954.19243510930",
+        "title": "COFFEE AND LEMONGRASS - Body Mask Scrubs/Masker Tubuh 100gr | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "BHOB",
+      "account": "bumiherbs.oditibali",
+      "productUrl": "https://shopee.co.id/Bath-Tea-Herbal-Relaxation-Soak-230g-with-pouch-i.858638954.27339690986",
+      "productName": "Bath Tea - Herbal Relaxation Soak 230g with pouch",
+      "ratingText": "No Ratings Yet",
+      "soldText": "0 Sold",
+      "noRatings": true,
+      "reviewsVisible": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Bath-Tea-Herbal-Relaxation-Soak-230g-with-pouch-i.858638954.27339690986",
+        "title": "Bath Tea - Herbal Relaxation Soak 230g with pouch | Shopee Indonesia"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 0,
+  "appended_by_brand": {}
+}

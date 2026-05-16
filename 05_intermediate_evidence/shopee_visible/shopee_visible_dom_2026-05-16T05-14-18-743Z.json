@@ -1,0 +1,55 @@
+{
+  "collected_at": "2026-05-16T05:14:18.744Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": false,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productLinks": 50,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/utamaspiceofficial",
+        "title": "loaded from PRODUCTS_FILE"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Peppermint-Lip-Balm-5gr-i.53018304.1241488983",
+      "productName": "Utama Spice Peppermint Lip Balm 5gr",
+      "ratingText": "267\nRatings",
+      "soldText": "790 Sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Peppermint-Lip-Balm-5gr-i.53018304.1241488983",
+        "title": "Utama Spice Peppermint Lip Balm 5gr | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "Utama Spice",
+      "account": "utamaspiceofficial",
+      "productUrl": "https://shopee.co.id/Utama-Spice-Acne-Facial-Face-Wash-100ml-i.53018304.1542028732",
+      "productName": "Utama Spice Acne Facial Face Wash 100ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "209 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/Utama-Spice-Acne-Facial-Face-Wash-100ml-i.53018304.1542028732",
+        "title": "Utama Spice Acne Facial Face Wash 100ml | Shopee Indonesia"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 22,
+  "appended_by_brand": {
+    "Utama Spice": 22
+  }
+}

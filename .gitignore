@@ -1,0 +1,25 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Browser/tool diagnostics retained locally only
+.playwright-mcp/*
+!.playwright-mcp/README.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Local secrets or environment files
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+storage_state*.json
+
+# Oversized duplicate source PDF retained locally; GitHub requires LFS above 100 MB.
+04_BHOB_information/BHOB Brand CAMPAIGN Guidelines (1).pdf

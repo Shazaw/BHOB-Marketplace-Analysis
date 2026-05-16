@@ -1,0 +1,22 @@
+{
+  "collected_at": "2026-05-16T00:48:59.376Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": true,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "Sensatia Botanicals",
+      "account": "sensatiabotanicals",
+      "productLinks": 0,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/sensatiabotanicals#product_list",
+        "title": "Toko Online Sensatia Official Shop | Shopee Indonesia"
+      }
+    }
+  ],
+  "productSummaries": [],
+  "appended_marketplace_review_rows": 0,
+  "appended_by_brand": {}
+}

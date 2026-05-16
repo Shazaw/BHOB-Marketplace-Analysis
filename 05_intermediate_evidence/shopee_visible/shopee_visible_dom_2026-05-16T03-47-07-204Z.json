@@ -1,0 +1,400 @@
+{
+  "collected_at": "2026-05-16T03:47:07.204Z",
+  "source": "normal browser-rendered Shopee UI via manually verified Chrome CDP session",
+  "guardrails": "No password, cookies, storage state, private user pages, orders, cart, chat, account profile, hidden endpoints or CAPTCHA bypass used.",
+  "dry_run": false,
+  "captcha_blocked": false,
+  "profileSummaries": [
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productLinks": 80,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/thebodyshopofficial",
+        "title": "loaded from PRODUCTS_FILE"
+      }
+    }
+  ],
+  "productSummaries": [
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Facial-Wash-250ml-i.28053737.383069612",
+      "productName": "The Body Shop Tea Tree Skin Clearing Facial Wash 250ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "626 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Facial-Wash-250ml-i.28053737.383069612",
+        "title": "The Body Shop Tea Tree Skin Clearing Facial Wash 250ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Body-Wash-Shower-Gel-250ml-i.28053737.383068832",
+      "productName": "The Body Shop Tea Tree Skin Clearing Body Wash Shower Gel 250ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "150 sold",
+      "noRatings": false,
+      "reviewsVisible": 11,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Body-Wash-Shower-Gel-250ml-i.28053737.383068832",
+        "title": "The Body Shop Tea Tree Skin Clearing Body Wash Shower Gel 250ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Strawberry-Body-Mist-100ml-i.28053737.418104794",
+      "productName": "The Body Shop Strawberry Body Mist 100ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "199 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Strawberry-Body-Mist-100ml-i.28053737.418104794",
+        "title": "The Body Shop Strawberry Body Mist 100ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Face-Wash-400ml-i.28053737.622037280",
+      "productName": "The Body Shop Tea Tree Skin Clearing Face Wash 400ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "150 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Face-Wash-400ml-i.28053737.622037280",
+        "title": "The Body Shop Tea Tree Skin Clearing Face Wash 400ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Mattifying-Toner-250ml-i.28053737.383061825",
+      "productName": "The Body Shop Tea Tree Skin Clearing Mattifying Toner 250ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "676 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Skin-Clearing-Mattifying-Toner-250ml-i.28053737.383061825",
+        "title": "The Body Shop Tea Tree Skin Clearing Mattifying Toner 250ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Oil-20ml-i.28053737.24606760472",
+      "productName": "The Body Shop Tea Tree Oil 20ml",
+      "ratingText": "203\nRatings",
+      "soldText": "626 Sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Tea-Tree-Oil-20ml-i.28053737.24606760472",
+        "title": "The Body Shop Tea Tree Oil 20ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Hand-Cream-30ml-i.28053737.29394662581",
+      "productName": "The Body Shop White Tea & Elderflower Hand Cream 30ml",
+      "ratingText": "17\nRatings",
+      "soldText": "41 Sold",
+      "noRatings": false,
+      "reviewsVisible": 11,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Hand-Cream-30ml-i.28053737.29394662581",
+        "title": "The Body Shop White Tea & Elderflower Hand Cream 30ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Fragrance-Mist-100ml-i.28053737.43130278097",
+      "productName": "The Body Shop White Tea & Elderflower Fragrance Mist 100ml",
+      "ratingText": "14\nRatings",
+      "soldText": "45 Sold",
+      "noRatings": false,
+      "reviewsVisible": 9,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Fragrance-Mist-100ml-i.28053737.43130278097",
+        "title": "The Body Shop White Tea & Elderflower Fragrance Mist 100ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Body-Yogurt-200ml-i.28053737.50259284307",
+      "productName": "The Body Shop White Tea & Elderflower Body Yogurt 200ml",
+      "ratingText": "11\nRatings",
+      "soldText": "26 Sold",
+      "noRatings": false,
+      "reviewsVisible": 3,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Body-Yogurt-200ml-i.28053737.50259284307",
+        "title": "The Body Shop White Tea & Elderflower Body Yogurt 200ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Shower-Gel-250ml-i.28053737.56359290600",
+      "productName": "The Body Shop White Tea & Elderflower Shower Gel 250ml",
+      "ratingText": "9\nRatings",
+      "soldText": "34 Sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Shower-Gel-250ml-i.28053737.56359290600",
+        "title": "The Body Shop White Tea & Elderflower Shower Gel 250ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Body-Butter-200ml-i.28053737.41680278248",
+      "productName": "The Body Shop White Tea & Elderflower Body Butter 200ml",
+      "ratingText": "9\nRatings",
+      "soldText": "21 Sold",
+      "noRatings": false,
+      "reviewsVisible": 5,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Body-Butter-200ml-i.28053737.41680278248",
+        "title": "The Body Shop White Tea & Elderflower Body Butter 200ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Refresh-Care-Duo-i.28053737.50658866724",
+      "productName": "The Body Shop White Tea & Elderflower Refresh Care Duo",
+      "ratingText": "9\nRatings",
+      "soldText": "18 Sold",
+      "noRatings": false,
+      "reviewsVisible": 7,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Tea-Elderflower-Refresh-Care-Duo-i.28053737.50658866724",
+        "title": "The Body Shop White Tea & Elderflower Refresh Care Duo | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Life-Is-Deodorant-50Ml-i.28053737.25665383061",
+      "productName": "The Body Shop Life Is Deodorant 50Ml",
+      "ratingText": "183\nRatings",
+      "soldText": "521 Sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Life-Is-Deodorant-50Ml-i.28053737.25665383061",
+        "title": "The Body Shop Life Is Deodorant 50Ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Blue-Musk-Zest-Antiperspirant-Deodorant-50Ml-i.28053737.19670258890",
+      "productName": "The Body Shop Blue Musk Zest Antiperspirant Deodorant 50Ml",
+      "ratingText": "5.0 out of 5",
+      "soldText": "828 sold",
+      "noRatings": false,
+      "reviewsVisible": 11,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Blue-Musk-Zest-Antiperspirant-Deodorant-50Ml-i.28053737.19670258890",
+        "title": "The Body Shop Blue Musk Zest Antiperspirant Deodorant 50Ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-White-Musk%C2%AE-Deodorant-Roll-On-50ml-i.28053737.7193465654",
+      "productName": "The Body Shop White Musk® Deodorant Roll-On 50ml",
+      "ratingText": "5.0 out of 5",
+      "soldText": "676 sold",
+      "noRatings": false,
+      "reviewsVisible": 11,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-White-Musk%C2%AE-Deodorant-Roll-On-50ml-i.28053737.7193465654",
+        "title": "The Body Shop White Musk® Deodorant Roll-On 50ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Maca-Root-Aloe-Fresh-Kick-Deodorant-75gr-i.28053737.2759159319",
+      "productName": "The Body Shop Maca Root & Aloe Fresh Kick Deodorant 75gr",
+      "ratingText": "817\nRatings",
+      "soldText": "720 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Maca-Root-Aloe-Fresh-Kick-Deodorant-75gr-i.28053737.2759159319",
+        "title": "The Body Shop Maca Root & Aloe Fresh Kick Deodorant 75gr | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Guarana-And-Coffee-Energising-Cleanser-Face-Wash-150ml-i.28053737.1272026357",
+      "productName": "The Body Shop Guarana And Coffee Energising Cleanser Face Wash 150ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "626 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Guarana-And-Coffee-Energising-Cleanser-Face-Wash-150ml-i.28053737.1272026357",
+        "title": "The Body Shop Guarana And Coffee Energising Cleanser Face Wash 150ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Tea-Tree-3-Step-For-Acne-Prone-and-Blemished-Skin-i.28053737.29778465206",
+      "productName": "The Body Shop Tea Tree 3-Step - For Acne-Prone and Blemished Skin",
+      "ratingText": "54\nRatings",
+      "soldText": "123 Sold",
+      "noRatings": false,
+      "reviewsVisible": 12,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Tea-Tree-3-Step-For-Acne-Prone-and-Blemished-Skin-i.28053737.29778465206",
+        "title": "The Body Shop Tea Tree 3-Step - For Acne-Prone and Blemished Skin | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Intense-Vitamin-E-Nourishing-Bundle-i.28053737.29719644226",
+      "productName": "The Body Shop Intense Vitamin E Nourishing Bundle",
+      "ratingText": "16\nRatings",
+      "soldText": "31 Sold",
+      "noRatings": false,
+      "reviewsVisible": 8,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Intense-Vitamin-E-Nourishing-Bundle-i.28053737.29719644226",
+        "title": "The Body Shop Intense Vitamin E Nourishing Bundle | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Vitamin-C-Clean-Glow-Bundle-i.28053737.28569671306",
+      "productName": "The Body Shop Vitamin C Clean Glow Bundle",
+      "ratingText": "4\nRatings",
+      "soldText": "7 Sold",
+      "noRatings": false,
+      "reviewsVisible": 3,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Vitamin-C-Clean-Glow-Bundle-i.28053737.28569671306",
+        "title": "The Body Shop Vitamin C Clean Glow Bundle | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Vitamin-C-Radiant-Glow-Bundle-i.28053737.28569671244",
+      "productName": "The Body Shop Vitamin C Radiant Glow Bundle",
+      "ratingText": "26\nRatings",
+      "soldText": "46 Sold",
+      "noRatings": false,
+      "reviewsVisible": 11,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Vitamin-C-Radiant-Glow-Bundle-i.28053737.28569671244",
+        "title": "The Body Shop Vitamin C Radiant Glow Bundle | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Revitalising-Vitamin-C-Bundle-i.28053737.28569653623",
+      "productName": "The Body Shop Revitalising Vitamin C Bundle",
+      "ratingText": "7\nRatings",
+      "soldText": "18 Sold",
+      "noRatings": false,
+      "reviewsVisible": 6,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Revitalising-Vitamin-C-Bundle-i.28053737.28569653623",
+        "title": "The Body Shop Revitalising Vitamin C Bundle | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Purifying-Moisture-with-Tea-Tree-Bundle-i.28053737.28369652619",
+      "productName": "The Body Shop Purifying Moisture with Tea Tree Bundle",
+      "ratingText": "1\nRating",
+      "soldText": "2 Sold",
+      "noRatings": false,
+      "reviewsVisible": 1,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Purifying-Moisture-with-Tea-Tree-Bundle-i.28053737.28369652619",
+        "title": "The Body Shop Purifying Moisture with Tea Tree Bundle | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-Vanilla-Body-Mist-100ml-i.28053737.390669011",
+      "productName": "The Body Shop Vanilla Body Mist 100ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "357 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-Vanilla-Body-Mist-100ml-i.28053737.390669011",
+        "title": "The Body Shop Vanilla Body Mist 100ml | Shopee Indonesia"
+      }
+    },
+    {
+      "brand": "The Body Shop Indonesia",
+      "account": "thebodyshopofficial",
+      "productUrl": "https://shopee.co.id/The-Body-Shop-British-Rose-Hand-Cream-30ml-i.28053737.651767321",
+      "productName": "The Body Shop British Rose Hand Cream 30ml",
+      "ratingText": "4.9 out of 5",
+      "soldText": "145 sold",
+      "noRatings": false,
+      "reviewsVisible": 15,
+      "status": {
+        "captcha": false,
+        "url": "https://shopee.co.id/The-Body-Shop-British-Rose-Hand-Cream-30ml-i.28053737.651767321",
+        "title": "The Body Shop British Rose Hand Cream 30ml | Shopee Indonesia"
+      }
+    }
+  ],
+  "appended_marketplace_review_rows": 264,
+  "appended_by_brand": {
+    "The Body Shop Indonesia": 264
+  }
+}
