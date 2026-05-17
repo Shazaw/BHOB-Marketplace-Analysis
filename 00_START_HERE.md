@@ -9,7 +9,6 @@ Use `README.md` for root navigation and this file for the detailed project index
 | `01_outputs/` | Current deliverables, final datasets, workbooks and final reports |
 | `02_code/` | Notebook and Python workflow/generator code |
 | `03_references/` | External consulting/reference proposal PDFs |
-| `04_BHOB_information/` | BHOB source documents, brief, work plan, brand guidelines and interview answers |
 | `05_intermediate_evidence/` | Intermediate marketplace expansion files kept for auditability |
 | `99_archive/` | Non-essential generated cache files and archived working notes retained instead of deleted |
 
@@ -52,18 +51,6 @@ Use `README.md` for root navigation and this file for the detailed project index
 | Shopee cleanup script | `02_code/clean_shopee_rows.mjs` | Removes product-specification, seller-response-only, footer/recommendation and media/user fragments from Shopee rows |
 | Workbook sync script | `02_code/sync_final_datasets_to_workbooks.py` | Syncs canonical CSVs into both workbook copies |
 | Python generator | `02_code/create_bhob_workflow_deliverables.py` | Original workflow generator/source code; current canonical outputs are in `01_outputs/` |
-
-## BHOB Information
-
-BHOB source materials are in `04_BHOB_information/`:
-
-| File | Purpose |
-|---|---|
-| `[01] BHOB Problem Defition.pdf` | Problem definition/source brief |
-| `[02] Initial Work Plan BHOB.pdf` | Initial work plan |
-| `BHOB Brand CAMPAIGN Guidelines.pdf` | Brand/campaign guidelines |
-| `BHOB Brand CAMPAIGN Guidelines (1).pdf` | Oversized duplicate or alternate copy retained locally; excluded from git unless Git LFS is available |
-| `BHOB_180DC_Interview_Answer.pdf` | Interview answers/client context |
 
 ## References
 

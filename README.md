@@ -34,7 +34,6 @@ BHOB marketplace review density remains sparse: 4 Tokopedia review rows and 0 va
 | `01_outputs/` | Canonical deliverables: final datasets, workbooks and final reports |
 | `02_code/` | Notebook, collectors, cleanup scripts and workbook sync code |
 | `03_references/` | External consulting/reference proposal PDFs |
-| `04_BHOB_information/` | BHOB source PDFs, brief, work plan, guidelines and interview answers |
 | `05_intermediate_evidence/` | Browser/static collection artifacts and cleanup backups retained for auditability |
 | `99_archive/` | Non-canonical generated cache files and archived working notes retained instead of deleted |
 | `.playwright-mcp/` | Tool-generated Playwright diagnostic logs, not canonical evidence |
