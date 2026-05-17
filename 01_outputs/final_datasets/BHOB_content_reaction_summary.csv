@@ -1,0 +1,56 @@
+platform,brand,content_category,strategic_purpose,post_type,post_rows,view_available_rows,avg_views,median_views,max_views,captured_visible_comment_rows,visible_customer_reaction_pattern,interpretation
+Instagram,BHOB,event_or_partnership,trust-building,image_or_carousel,1,0,,,,0,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,event_or_partnership,trust-building,reel,1,0,,,,1,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,general_wellness,awareness,image_or_carousel,25,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,general_wellness,awareness,reel,4,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,health_need_education,education,image_or_carousel,11,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,health_need_education,education,reel,3,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,ingredient_benefit,education,image_or_carousel,8,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,ingredient_benefit,education,reel,10,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,skin_body_care,education,image_or_carousel,16,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,skin_body_care,education,reel,5,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,sustainability_story,trust-building,image_or_carousel,1,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,BHOB,sustainability_story,trust-building,reel,2,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Sensatia Botanicals,general_wellness,awareness,image_or_carousel,19,0,,,,23,General Reaction; Purchase / Information Request,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Sensatia Botanicals,ingredient_benefit,education,image_or_carousel,1,0,,,,0,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Sensatia Botanicals,ingredient_benefit,education,reel,1,0,,,,1,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Sensatia Botanicals,promotion_or_conversion,conversion,image_or_carousel,1,0,,,,1,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Sensatia Botanicals,promotion_or_conversion,conversion,reel,1,0,,,,0,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Sensatia Botanicals,skin_body_care,education,image_or_carousel,5,0,,,,1,General Reaction; Purchase / Information Request,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Sensatia Botanicals,skin_body_care,education,reel,58,0,,,,49,General Reaction; Purchase / Information Request,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Sensatia Botanicals,sustainability_story,trust-building,image_or_carousel,1,0,,,,0,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Sensatia Botanicals,sustainability_story,trust-building,reel,3,0,,,,5,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,The Body Shop Indonesia,general_wellness,awareness,reel,23,0,,,,27,General Reaction; Purchase / Information Request,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,The Body Shop Indonesia,ingredient_benefit,education,reel,1,0,,,,8,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,The Body Shop Indonesia,promotion_or_conversion,conversion,image_or_carousel,48,0,,,,73,General Reaction; Purchase / Information Request,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,The Body Shop Indonesia,promotion_or_conversion,conversion,reel,7,0,,,,14,General Reaction; Purchase / Information Request,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,The Body Shop Indonesia,skin_body_care,education,image_or_carousel,2,0,,,,10,General Reaction; Purchase / Information Request,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,The Body Shop Indonesia,skin_body_care,education,reel,4,0,,,,0,General Reaction; Purchase / Information Request,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,The Body Shop Indonesia,sustainability_story,trust-building,image_or_carousel,1,0,,,,1,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Utama Spice,event_or_partnership,trust-building,reel,2,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Utama Spice,general_wellness,awareness,image_or_carousel,17,0,,,,1,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Utama Spice,general_wellness,awareness,reel,26,0,,,,12,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Utama Spice,ingredient_benefit,education,reel,3,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Utama Spice,promotion_or_conversion,conversion,reel,3,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Utama Spice,skin_body_care,education,reel,5,0,,,,0,No captured comments tied to this content group,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Utama Spice,sustainability_story,trust-building,image_or_carousel,1,0,,,,0,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+Instagram,Utama Spice,sustainability_story,trust-building,reel,7,0,,,,23,General Reaction,Analyze as content supply/comment evidence; engagement metrics unavailable
+TikTok,BHOB,event_or_partnership,awareness,short_video,3,3,128.0,133.0,177.0,0,No captured comments tied to this content group,TikTok visibility can be compared cautiously using views
+TikTok,BHOB,general_wellness,awareness,short_video,10,10,9019.3,329.5,86900.0,4,General Reaction,TikTok visibility can be compared cautiously using views
+TikTok,BHOB,ingredient_benefit,education,short_video,20,20,120.3,106.5,274.0,0,No captured comments tied to this content group,TikTok visibility can be compared cautiously using views
+TikTok,BHOB,skin_body_care,education,short_video,6,6,231.16666666666666,185.0,595.0,1,General Reaction,TikTok visibility can be compared cautiously using views
+TikTok,BHOB,sustainability_story,trust-building,short_video,1,1,130.0,130.0,130.0,0,No captured comments tied to this content group,TikTok visibility can be compared cautiously using views
+TikTok,Sensatia Botanicals,event_or_partnership,awareness,short_video,10,8,1322.5,918.0,3482.0,2,General Reaction,TikTok visibility can be compared cautiously using views
+TikTok,Sensatia Botanicals,general_wellness,awareness,short_video,14,10,1092.4,1067.0,2344.0,2,General Reaction,TikTok visibility can be compared cautiously using views
+TikTok,Sensatia Botanicals,ingredient_benefit,education,short_video,6,5,1607.6,1567.0,2778.0,5,General Reaction; Purchase / Information Request,TikTok visibility can be compared cautiously using views
+TikTok,Sensatia Botanicals,promotion_or_conversion,conversion,short_video,1,1,331.0,331.0,331.0,0,No captured comments tied to this content group,TikTok visibility can be compared cautiously using views
+TikTok,Sensatia Botanicals,skin_body_care,education,short_video,25,18,1285.388888888889,1138.5,4571.0,6,General Reaction; Trust / Safety / Suitability Question,TikTok visibility can be compared cautiously using views
+TikTok,Sensatia Botanicals,sustainability_story,trust-building,short_video,4,2,734.5,734.5,963.0,2,Purchase / Information Request; General Reaction,TikTok visibility can be compared cautiously using views
+TikTok,The Body Shop Indonesia,ingredient_benefit,education,short_video,2,2,7396.5,7396.5,9131.0,0,No captured comments tied to this content group,TikTok visibility can be compared cautiously using views
+TikTok,The Body Shop Indonesia,promotion_or_conversion,conversion,short_video,53,53,64297.622641509435,18600.0,991200.0,41,General Reaction; Purchase / Information Request; Trust / Safety / Suitability Question,TikTok visibility can be compared cautiously using views
+TikTok,The Body Shop Indonesia,skin_body_care,education,short_video,5,5,17666.4,12500.0,35200.0,0,No captured comments tied to this content group,TikTok visibility can be compared cautiously using views
+TikTok,Utama Spice,general_wellness,awareness,short_video,7,7,557.7142857142857,590.0,827.0,0,No captured comments tied to this content group,TikTok visibility can be compared cautiously using views
+TikTok,Utama Spice,ingredient_benefit,education,short_video,21,21,26704.428571428572,251.0,553300.0,2,General Reaction,TikTok visibility can be compared cautiously using views
+TikTok,Utama Spice,promotion_or_conversion,conversion,short_video,12,12,3386.4166666666665,741.0,18500.0,16,General Reaction,TikTok visibility can be compared cautiously using views
+TikTok,Utama Spice,skin_body_care,education,short_video,8,8,10612.625,736.5,80900.0,1,General Reaction,TikTok visibility can be compared cautiously using views
+TikTok,Utama Spice,sustainability_story,trust-building,short_video,12,12,15744.333333333334,728.5,126000.0,2,General Reaction,TikTok visibility can be compared cautiously using views

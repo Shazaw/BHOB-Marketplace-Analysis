@@ -7,20 +7,19 @@ This folder contains the current canonical deliverables for the BHOB digital mar
 | Folder | Purpose |
 |---|---|
 | `final_datasets/` | Canonical CSV datasets used for analysis and workbook sync |
-| `reports/` | Evidence summaries, access notes and collection status reports |
+| `reports/` | Final reports and figure assets |
 | `workbooks/` | Excel workbooks synced from the canonical CSVs |
 
 ## Canonical Files
 
 | Purpose | File |
 |---|---|
+| Customer profiling final report | `reports/Final Reports/BHOB_Indonesian_Customer_Profiling.pdf` |
+| Marketplace needs/wants final report | `reports/Final Reports/BHOB_Marketplace_Customer_Needs_Wants_Mapping.pdf` |
 | Review/comment dataset | `final_datasets/BHOB_raw_comments_reviews_template.csv` |
 | Social-post dataset | `final_datasets/BHOB_raw_social_posts_template.csv` |
 | Main workbook | `workbooks/BHOB_Digital_Market_Observation_Spreadsheet.xlsx` |
 | Synced workbook copy | `workbooks/BHOB_Digital_Market_Observation_Spreadsheet_updated.xlsx` |
-| Current phase summary | `reports/BHOB_phase2_collection_summary.md` |
-| Shopee summary | `reports/BHOB_shopee_collection_summary.md` |
-| TikTok summary | `reports/BHOB_tiktok_collection_summary.md` |
 
 ## Maintenance
 

@@ -1,0 +1,1078 @@
+
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[a4paper,margin=0.75in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{pdflscape}
+\graphicspath{{../figures/marketplace_needs_wants/}}
+\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue}
+\setlength{\parskip}{0.55em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\hyphenpenalty=5000
+\exhyphenpenalty=5000
+\sloppy
+\captionsetup{font=small, labelfont=bf}
+\newcommand{\confidence}[1]{\textbf{#1 confidence}}
+
+\title{\textbf{Marketplace and Customers' Needs/Wants Mapping}\\\large Phase 2 Evidence Report for BHOB}
+\author{BHOB Marketplace Analysis Project}
+\date{2026-05-17}
+
+\begin{document}
+\maketitle
+\begin{center}
+\fbox{\parbox{0.9\linewidth}{\textbf{Evidence boundary:} This report is aggregate, anonymized, and pattern-based. It does not profile individuals, inspect user accounts, infer sensitive personal attributes, or connect identities across platforms. Collection-target rows are excluded from evidence. Marketplace metadata is used only as proof-density context, not as individual customer language.}}
+\end{center}
+\newpage
+\tableofcontents
+\newpage
+
+\section{Executive Summary}
+This report answers a different question from Report 1. Report 1 identified Indonesian category customer archetypes. Report 2 maps what the marketplace appears to require: the needs customers express, the wants they respond to, the fears and purchase barriers they signal, the proof they compare, and the platform dynamics BHOB should understand before STP and strategy work.
+
+This report should be read as a market requirements map, not a campaign plan. It identifies what future STP, positioning, marketplace improvement, and content decisions must account for; it does not prescribe the final strategy.
+
+Within the sampled evidence, the strongest market-level pattern is that customers do not only evaluate product benefits. They evaluate proof systems: review density, safe packaging, original-product assurance, suitability cues, sensory evidence, usage clarity, seller responsiveness, price/value logic, and visible purchase paths. This is especially visible in marketplace reviews, which provide richer post-purchase evidence than social comments.
+
+\textbf{Top needs/wants.} The strongest recurring needs/wants are reliable shipping and packaging, safety/sensitive-skin fit, product effectiveness, original/authentic product assurance, pleasant scent and texture, ingredient transparency, repeat-purchase reliability, price/value justification, where-to-buy clarity, and usage guidance. \confidence{High to Medium}
+
+\textbf{Marketplace dynamics.} Shopee and Tokopedia serve as validation environments. Shopee contributes large-volume competitor review proof with heavy packaging, sensory, safety/suitability, repeat, and price/value language. Tokopedia contributes review evidence plus metadata context around ratings, review count, sold volume, authenticity, expiry, and seller responsiveness. \confidence{High}
+
+\textbf{Platform roles.} Instagram is best read as brand image, content supply, and soft-trust evidence because post-level engagement metrics were not visible. TikTok is the strongest post-reaction dataset where views are available, but views indicate visibility/attention, not conversion. Tokopedia and Shopee are stronger for trust validation and post-purchase anxieties. \confidence{Medium to High}
+
+\textbf{Content reaction.} TikTok view analysis is possible where view metrics are available. High-view posts should be interpreted as high visibility, not proof of purchase intent. Instagram post-level engagement ranking is unavailable, so Instagram is analyzed by content mix, format, category, trust cues, and captured comment themes. \confidence{Medium}
+
+\textbf{BHOB's main market gap.} BHOB's issue should not be framed as product failure. The evidence points to a public digital proof-density gap: low visible marketplace review volume, low public customer-language density, and an underdeveloped bridge between offline credibility and online trust. \confidence{High}
+
+\textbf{What this means for STP preparation.} Before final segmentation, targeting, positioning, and strategy, BHOB should understand which proof needs matter most by platform: suitability proof, operational trust, original-product reassurance, ingredient/certification credibility, sensory translation, review generation, and clear social-to-marketplace purchase paths.
+
+\section{Evidence Base and Methodology}
+The analysis uses only canonical repository files. The primary datasets are the social-post CSV and the comments/reviews CSV. The workbook and context reports were used only to validate interpretation and known collection limitations.
+
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.185\linewidth}>{\raggedright\arraybackslash}p{0.185\linewidth}>{\raggedright\arraybackslash}p{0.185\linewidth}>{\raggedright\arraybackslash}p{0.185\linewidth}}
+\toprule
+Dataset & Total rows & Real evidence rows & Non-evidence/\allowbreak context rows & Best suited for \\
+\midrule
+\endfirsthead
+\toprule
+Dataset & Total rows & Real evidence rows & Non-evidence/\allowbreak context rows & Best suited for \\
+\midrule
+\endhead
+Social posts CSV & 553 & 547 & 6 & Brand communication, content supply, TikTok views where available \\
+Comments/\allowbreak reviews CSV & 1411 & 1395 & 16 & Customer-language evidence, marketplace reviews, social questions/\allowbreak reactions \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection{Evidence Streams and Best Uses}
+\begin{itemize}[leftmargin=*]
+\item \textbf{Marketplace reviews} are best for post-purchase proof, customer needs/wants, anxieties, operational trust, product suitability, sensory experience, price/value, and repeat-purchase language.
+\item \textbf{Social comments} are best for discovery, questions, lightweight reactions, information needs, and purchase-path ambiguity.
+\item \textbf{Social posts} are best for brand communication supply, content format, trust cues, content pillars, and where TikTok views are available, visibility patterns.
+\item \textbf{Marketplace metadata} is best for proof-density context such as rating, sold-volume, and review-count comparison. It is not individual customer-language evidence.
+\end{itemize}
+
+\subsection{Coverage and Metric Availability}
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.340\linewidth}>{\raggedright\arraybackslash}p{0.620\linewidth}}
+\toprule
+Record type & Rows \\
+\midrule
+\endfirsthead
+\toprule
+Record type & Rows \\
+\midrule
+\endhead
+Marketplace Review & 1061 \\
+Social Post & 547 \\
+Social Comment & 334 \\
+Collection Target & 14 \\
+Marketplace Metadata & 8 \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.340\linewidth}>{\raggedright\arraybackslash}p{0.207\linewidth}>{\raggedright\arraybackslash}p{0.207\linewidth}>{\raggedright\arraybackslash}p{0.207\linewidth}}
+\toprule
+Metric & Valid rows & Unavailable rows & Availability \% \\
+\midrule
+\endfirsthead
+\toprule
+Metric & Valid rows & Unavailable rows & Availability \% \\
+\midrule
+\endhead
+Views & 204 & 343 & 37.3 \\
+Likes & 0 & 547 & 0.0 \\
+Comments & 0 & 547 & 0.0 \\
+Shares & 0 & 547 & 0.0 \\
+Saves & 0 & 547 & 0.0 \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+Instagram post-level engagement metrics were not visible in the canonical evidence, so Instagram content is analyzed by content supply, format, category, and comment evidence rather than engagement ranking. TikTok views are available for a subset of TikTok post rows and are interpreted as visibility/\allowbreak attention, not conversion or preference.
+
+Needs/wants were mapped by combining coded themes, trust signals, purchase signals, complaint types, social comment themes, social post categories, trust-signal-used fields, and recurring customer-language terms. Each matrix entry includes a confidence rating. High confidence means broad support across many rows and/or multiple platforms. Medium confidence means repeated support but narrower coverage. Low confidence means sparse, uneven, or exploratory evidence.
+
+\section{Marketplace Landscape}
+Marketplace reviews are the strongest evidence stream for customer needs/wants because they sit closest to actual purchase and product use. They reveal what customers validate after buying: shipping, packaging, product fit, scent/texture, effectiveness, seller response, authenticity, expiry, price/value, and repeat purchase.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{evidence_composition_platform_record_type.png}
+\caption{Business question: What evidence types and platforms make up the dataset? Marketplace reviews dominate customer-language evidence, while social posts and comments support content and discovery analysis.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{platform_brand_evidence_heatmap.png}
+\caption{Business question: Which brands and platforms have enough evidence for comparison? Competitor evidence is much denser than BHOB customer-language evidence.}
+\end{figure}
+
+The platform/brand evidence map shows why this report uses competitor evidence as category learning. BHOB is present in brand-owned social posts, but has sparse public customer-language evidence. That makes marketplace proof-density itself a market finding.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\linewidth]{marketplace_review_volume_brand_platform.png}
+\caption{Business question: Where is visible marketplace review proof strongest? Shopee contributes strong competitor review volume, while BHOB remains underrepresented.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{marketplace_sentiment_brand_platform.png}
+\caption{Business question: How does sentiment vary by marketplace and brand? Sentiment is useful, but the richer diagnostic value comes from mixed reviews and complaint themes.}
+\end{figure}
+
+Shopee appears especially useful for competitor review depth and operational trust signals. Tokopedia adds both review language and metadata proof-density context. BHOB's low review visibility should be treated as a trust and availability/proof-density gap, not evidence of product failure.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{top_marketplace_review_themes.png}
+\caption{Business question: Which needs/wants are strongest in marketplace reviews? Packaging, safety/suitability, sensory language, effectiveness, repeat purchase, and price/value dominate the evidence.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{marketplace_theme_by_platform_heatmap.png}
+\caption{Business question: Do Tokopedia and Shopee reveal different needs? The platform heatmap shows where review themes concentrate by marketplace.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\linewidth]{marketplace_theme_by_brand_heatmap.png}
+\caption{Business question: Which brands carry which marketplace themes? Competitor themes should be read as category evidence, not BHOB-specific proof.}
+\end{figure}
+
+Marketplace themes show that customers validate both product and transaction. Product-effectiveness and sensory needs sit alongside packaging, authenticity, seller responsiveness, and delivery. This means BHOB's future marketplace work should treat PDP proof, review density, and fulfillment reassurance as part of the customer value proposition.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{marketplace_complaint_type_frequency.png}
+\caption{Business question: What blocks or weakens purchase confidence? Complaint patterns highlight delivery, damage/leakage, price, mismatch, suitability, and service risks.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{marketplace_trust_signal_frequency.png}
+\caption{Business question: What proof reduces marketplace anxiety? Safety/suitability, authenticity, ingredient trust, expiry visibility, and delivery reassurance recur.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{marketplace_purchase_signal_frequency.png}
+\caption{Business question: What buying signals appear in reviews? Repeat purchase, recommendation behavior, trial/purchase intent, and price/value evaluation are visible signals.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{tokopedia_metadata_review_volume.png}
+\caption{Business question: How large is the visible Tokopedia proof-density gap? Metadata rows are context only, but they show large competitor review-count advantages.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{tokopedia_metadata_sold_volume.png}
+\caption{Business question: How large is the visible sold-volume context gap? Sold-volume metadata is not customer language, but it contextualizes marketplace proof density.}
+\end{figure}
+
+\section{Customer Needs/Wants Map}
+The needs/wants matrix translates themes, comments, reviews, trust signals, complaints, and content categories into market-level customer requirements. These are not personas. They are the marketplace proof needs and information needs that customers appear to bring to the category.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{customer_need_want_frequency.png}
+\caption{Business question: Which customer needs/wants appear most often across real evidence? The chart combines review, comment, and post signals.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{need_want_by_platform_heatmap.png}
+\caption{Business question: Where do needs/wants appear by platform? Marketplace platforms concentrate validation needs, while social platforms reveal discovery and information needs.}
+\end{figure}
+
+The needs/wants map shows that product and proof are inseparable. Customers want products that are effective, suitable, sensory, natural/herbal, and worth the price; they also need proof that buying online is safe, authentic, fresh, and easy.
+
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.160\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}>{\raggedright\arraybackslash}p{0.150\linewidth}>{\raggedright\arraybackslash}p{0.120\linewidth}>{\raggedright\arraybackslash}p{0.160\linewidth}>{\raggedright\arraybackslash}p{0.150\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Need /\allowbreak  want & Evidence rows & Evidence source & Strongest platform & Related trust signal & Related barrier & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Need /\allowbreak  want & Evidence rows & Evidence source & Strongest platform & Related trust signal & Related barrier & Confidence \\
+\midrule
+\endhead
+Where-to-buy and availability clarity & 1358 & Marketplace Review (1061); Social Post (210); Social Comment (87) & Shopee & Clear purchase path & Where-to-buy uncertainty & High \\
+Review and social proof before purchase & 1077 & Marketplace Review (1061); Social Comment (10); Social Post (6) & Shopee & Review density /\allowbreak  recommendation behavior & Low visible proof & High \\
+Original /\allowbreak  authentic product assurance & 764 & Social Post (547); Marketplace Review (187); Social Comment (30) & Instagram & Original-product proof & Fake product concern & High \\
+Pleasant scent and texture & 707 & Marketplace Review (628); Social Post (42); Social Comment (37) & Shopee & Sensory review language & Scent/\allowbreak texture mismatch & High \\
+Safe /\allowbreak  gentle /\allowbreak  sensitive-skin fit & 695 & Marketplace Review (674); Social Comment (12); Social Post (9) & Shopee & Safety /\allowbreak  suitability proof & Product suitability uncertainty & High \\
+Reliable shipping and packaging & 673 & Marketplace Review (669); Social Post (4) & Shopee & Safe packaging /\allowbreak  delivery & Shipping and packaging risk & High \\
+Ingredient transparency and natural/\allowbreak herbal credibility & 492 & Social Post (297); Marketplace Review (161); Social Comment (34) & Instagram & Ingredient and sourcing proof & Skepticism toward vague natural claims & High \\
+Product effectiveness & 469 & Marketplace Review (459); Social Post (8); Social Comment (2) & Shopee & Review proof and usage evidence & Unclear product benefit & High \\
+Price /\allowbreak  value justification & 442 & Marketplace Review (265); Social Post (154); Social Comment (23) & Shopee & Clear value framing & Price hesitation & High \\
+Product usage guidance & 339 & Marketplace Review (152); Social Post (152); Social Comment (35) & Instagram & Usage instruction proof & Unclear usage instructions & High \\
+Repeat-purchase reliability & 301 & Marketplace Review (298); Social Post (2); Social Comment (1) & Shopee & Repeat purchase /\allowbreak  loyalty language & Uncertain long-term fit & High \\
+Seller responsiveness & 301 & Marketplace Review (192); Social Comment (106); Social Post (3) & Shopee & Responsive seller /\allowbreak  service & Seller service uncertainty & High \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\section{Trust Signal Framework}
+Trust signals are the marketplace's risk-reduction mechanisms. They answer anxieties that customers express directly or indirectly: Will it suit me? Is it original? Will it arrive safely? Is it worth the price? Is the natural/herbal claim credible?
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{trust_signal_framework_chart.png}
+\caption{Business question: Which trust signals appear most often? Trust is built through operational proof, product proof, social proof, and clarity.}
+\end{figure}
+
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.200\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.080\linewidth}>{\raggedright\arraybackslash}p{0.310\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Trust signal & Anxiety addressed & Evidence rows & Where it appears & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Trust signal & Anxiety addressed & Evidence rows & Where it appears & Confidence \\
+\midrule
+\endhead
+Review/\allowbreak social proof & Low visible proof before purchase & 1077 & Marketplace Review (1061); Social Comment (10); Social Post (6) & High \\
+Original/\allowbreak authentic product assurance & Fake or unofficial product concern & 764 & Social Post (547); Marketplace Review (187); Social Comment (30) & High \\
+Sensitive-skin/\allowbreak gentle proof & Irritation or product-fit concern & 681 & Marketplace Review (663); Social Comment (9); Social Post (9) & High \\
+Safe packaging /\allowbreak  delivery & Damage, leakage, and late-delivery risk & 671 & Marketplace Review (668); Social Post (3) & High \\
+Product effectiveness & Unclear product benefit & 449 & Marketplace Review (439); Social Post (8); Social Comment (2) & High \\
+Price/\allowbreak value clarity & Price hesitation & 391 & Marketplace Review (254); Social Post (131); Social Comment (6) & High \\
+Ingredient transparency & Vague natural/\allowbreak herbal claim skepticism & 307 & Marketplace Review (140); Social Post (136); Social Comment (31) & High \\
+Repeat purchase & Uncertain long-term usefulness & 297 & Marketplace Review (295); Social Post (2) & High \\
+Seller responsiveness & Seller service uncertainty & 195 & Marketplace Review (192); Social Post (3) & High \\
+Usage demonstration & Unclear usage instructions & 91 & Social Post (75); Social Comment (13); Marketplace Review (3) & High \\
+Expiry-date visibility & Freshness and short-expiry concern & 88 & Marketplace Review (88) & Medium \\
+Certification-style proof & Safety and legitimacy concern & 61 & Social Post (53); Social Comment (5); Marketplace Review (3) & Medium \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+For BHOB, the implication is not to use every trust signal everywhere. It is to choose proof cues that are authentic to BHOB: certification, Bali sourcing/farmer proof, ingredient transparency, gentle/suitability guidance, product demos, marketplace review proof, and clear purchase paths.
+
+\section{Purchase Barriers and Anxieties}
+Purchase barriers come from complaint types, mixed/negative sentiment rows, question themes, price/value language, and purchase-info requests. These barriers matter because they show where interest can fail to become trial or repeat purchase.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{purchase_barrier_frequency.png}
+\caption{Business question: Which anxieties and barriers appear most often? Shipping, suitability, price/value, authenticity, where-to-buy, and usage clarity recur as risk areas.}
+\end{figure}
+
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.180\linewidth}>{\raggedright\arraybackslash}p{0.300\linewidth}>{\raggedright\arraybackslash}p{0.080\linewidth}>{\raggedright\arraybackslash}p{0.270\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Barrier & Definition & Evidence rows & Affected platforms & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Barrier & Definition & Evidence rows & Affected platforms & Confidence \\
+\midrule
+\endhead
+Low visible review proof & Not enough public proof before purchase & 1071 & Shopee (750); Tokopedia (311); Instagram (9) & High \\
+Scent/\allowbreak texture mismatch & Product experience may not match expectation & 624 & Shopee (505); Tokopedia (82); Instagram (32) & High \\
+Product suitability uncertainty & Fear the product will not fit skin/\allowbreak body context & 612 & Shopee (508); Tokopedia (101); Instagram (2) & High \\
+Shipping and packaging risk & Delivery, leakage, damage, or packaging uncertainty & 379 & Shopee (295); Tokopedia (77); Instagram (7) & High \\
+Where-to-buy uncertainty & Unclear purchase path, availability, or channel & 232 & Shopee (161); Tokopedia (37); Instagram (21) & High \\
+Price hesitation & Unclear value relative to price & 229 & Shopee (173); Tokopedia (41); TikTok (13) & High \\
+Skepticism toward natural/\allowbreak herbal claims & Need proof that natural/\allowbreak herbal claims are meaningful & 208 & Shopee (141); Tokopedia (36); Instagram (25) & High \\
+Authenticity concern & Concern about original/\allowbreak official product status & 207 & Shopee (121); Tokopedia (62); Instagram (16) & High \\
+Unclear usage instructions & Unclear how to use or place product in routine & 184 & Shopee (107); Tokopedia (42); Instagram (32) & High \\
+Short expiry /\allowbreak  freshness concern & Product freshness or expiry-date uncertainty & 88 & Shopee (55); Tokopedia (33) & High \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+The strongest caution is that complaints are not simply negative sentiment. They reveal proof requirements. A customer who mentions damaged packaging or a late delivery is also saying what must be reassured before the next purchase.
+
+\section{Social Content and Post Reaction Analysis}
+Social posts show what brands are supplying to the market: content categories, strategic purpose, trust cues, visual style, and calls to action. Social comments show visible reaction and questions. Engagement metrics are uneven, so the report separates available TikTok view analysis from Instagram content-supply analysis.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{social_post_count_platform_brand.png}
+\caption{Business question: Which brands are most visible in social-post supply? The evidence captures Instagram and TikTok posting across BHOB and competitors.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{social_content_category_distribution.png}
+\caption{Business question: What content categories are supplied to the market? General wellness, skin/body care, promotion/conversion, ingredient benefits, and sustainability appear as major content areas.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\linewidth]{social_content_category_by_brand_heatmap.png}
+\caption{Business question: How do competitors differ in content category mix? This shows communication supply, not direct customer demand.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\linewidth]{social_strategic_purpose_by_brand.png}
+\caption{Business question: Are brands using social for education, awareness, conversion, or trust-building? Strategic purpose differs by brand.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\linewidth]{social_trust_signal_used_by_brand.png}
+\caption{Business question: Which trust cues are used in brand communication? Product knowledge, demonstrations, ingredient/safety cues, sustainability, and commercial offers appear across brands.}
+\end{figure}
+
+\subsection{Interpreting Social Reaction Metrics}
+Instagram post-level engagement metrics were not visible in the canonical evidence, so Instagram content is analyzed by content supply, format, category, trust cues, and comment evidence rather than engagement ranking. TikTok views are available for a subset of rows, and are used as visibility/attention indicators only.
+
+High TikTok views should not be interpreted as purchase intent, conversion, product preference, or brand superiority. In particular, The Body Shop Indonesia's high TikTok visibility and promotion-heavy content may reflect brand scale, account maturity, paid or algorithmic distribution, campaign timing, retail footprint, and broader awareness. The transferable lesson for BHOB is not noisy discount urgency. It is clearer hook structure, product proof, use-case translation, and credible trust cues in short-form formats.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{tiktok_views_distribution.png}
+\caption{Business question: What is the distribution of available TikTok views? Views are attention signals, not conversion or purchase proof.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{top_tiktok_posts_by_views.png}
+\caption{Business question: Which TikTok posts received the most visible views? This identifies high-visibility content, not confirmed preference or conversion.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{tiktok_views_by_content_category.png}
+\caption{Business question: Which TikTok content categories are associated with higher median views where views are available?}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{tiktok_views_by_brand.png}
+\caption{Business question: Which brands show higher median TikTok views in the sampled evidence? This is visibility, not conversion.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{tiktok_views_by_strategic_purpose.png}
+\caption{Business question: Which strategic purposes appear more visible on TikTok? Interpret as attention patterns only.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{tiktok_views_by_post_type.png}
+\caption{Business question: Which post types appear more visible on TikTok where view data exists?}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{social_comment_theme_distribution.png}
+\caption{Business question: What do visible social comments indicate? Social comments are mostly reaction and information-seeking evidence.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\linewidth]{social_comment_theme_by_platform.png}
+\caption{Business question: How do comment themes differ between Instagram and TikTok? Both are more discovery/reaction-oriented than marketplace reviews.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\linewidth]{captured_comments_by_content_category.png}
+\caption{Business question: Which content categories generated captured visible social comments? This chart uses captured comments only, not unavailable Instagram engagement metrics.}
+\end{figure}
+
+\subsection{Content Reaction Summary}
+The table below keeps the content reaction matrix readable by separating post supply, available TikTok view rows, median TikTok visibility, and captured visible comments.
+
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.200\linewidth}>{\raggedright\arraybackslash}p{0.070\linewidth}>{\raggedright\arraybackslash}p{0.130\linewidth}>{\raggedright\arraybackslash}p{0.130\linewidth}>{\raggedright\arraybackslash}p{0.120\linewidth}>{\raggedright\arraybackslash}p{0.290\linewidth}}
+\toprule
+Content category & Posts & Rows with TikTok views & Median TikTok views & Captured comments & Evidence use \\
+\midrule
+\endfirsthead
+\toprule
+Content category & Posts & Rows with TikTok views & Median TikTok views & Captured comments & Evidence use \\
+\midrule
+\endhead
+Promotion /\allowbreak  Conversion & 126 & 66 & 15,400 & 145 & TikTok visibility and captured comments \\
+Ingredient Benefit & 73 & 48 & 210 & 16 & TikTok visibility and captured comments \\
+Skin /\allowbreak  Body Care & 139 & 37 & 823 & 68 & TikTok visibility and captured comments \\
+General Wellness & 145 & 27 & 597 & 69 & TikTok visibility and captured comments \\
+Sustainability Story & 33 & 15 & 713 & 33 & TikTok visibility and captured comments \\
+Event /\allowbreak  Partnership & 17 & 11 & 394 & 3 & TikTok visibility and captured comments \\
+Health-Need Education & 14 & 0 & Not available & 0 & Content supply and captured comments only \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection{Top TikTok Posts by Available Views}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.150\linewidth}>{\raggedright\arraybackslash}p{0.080\linewidth}>{\raggedright\arraybackslash}p{0.140\linewidth}>{\raggedright\arraybackslash}p{0.140\linewidth}>{\raggedright\arraybackslash}p{0.110\linewidth}>{\raggedright\arraybackslash}p{0.320\linewidth}}
+\toprule
+Brand & Views & Content category & Strategic purpose & Post type & Key message \\
+\midrule
+\endfirsthead
+\toprule
+Brand & Views & Content category & Strategic purpose & Post type & Key message \\
+\midrule
+\endhead
+The Body Shop Indonesia & 991,200 & Promotion /\allowbreak  Conversion & Conversion & Short Video & Jangan ketinggalan join TikTok Live special 10.10! \\
+The Body Shop Indonesia & 559,400 & Promotion /\allowbreak  Conversion & Conversion & Short Video & The year end sale isnt over yet Enjoy up to 50\% off and grab your favorite products ... \\
+Utama Spice & 553,300 & Ingredient Benefit & Education & Short Video & It sounds simple, but it changes everything. \\
+The Body Shop Indonesia & 394,000 & Promotion /\allowbreak  Conversion & Conversion & Short Video & This holiday season, wrap your love in the sweetest way possible with [creator mention]... \\
+The Body Shop Indonesia & 146,800 & Promotion /\allowbreak  Conversion & Conversion & Short Video &  BUY 1 GET 1 ON ALL BODY MIST  Kapan lagi ada promo se-wow ini?!? \\
+Utama Spice & 126,000 & Sustainability Story & Trust-Building & Short Video & This is not a podcast, it is a conversation we need to have. \\
+The Body Shop Indonesia & 107,100 & Promotion /\allowbreak  Conversion & Conversion & Short Video & SAVE UP TO 70\% OFF ONLY ON 12.12 Stay tune! created by The Body Shop Indonesia Stor... \\
+The Body Shop Indonesia & 105,100 & Promotion /\allowbreak  Conversion & Conversion & Short Video & Replying to [creator mention] yaa? \\
+The Body Shop Indonesia & 90,100 & Promotion /\allowbreak  Conversion & Conversion & Short Video & Jangan sampe ketinggalan 10.10 exclusive live streaming! Selain ada discount up to 70\%... \\
+The Body Shop Indonesia & 90,100 & Promotion /\allowbreak  Conversion & Conversion & Short Video & Special 3.3: Starts from 33k! created by The Body Shop Indonesia Store with The Body S... \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+Transferable competitor content behaviors for BHOB include calm product demos, ingredient/use-case education, sensitive-skin reassurance, review proof surfacing, and sourcing/certification storytelling. Less transferable behaviors include noisy discount urgency, generic retail-campaign mimicry, unsupported health claims, and trend-chasing that weakens BHOB's Bali-rooted herbal specificity.
+
+\section{Platform Role Analysis}
+Each platform performs a different job in the customer journey. Collapsing them into one channel view would overstate social engagement and understate marketplace proof.
+
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.110\linewidth}>{\raggedright\arraybackslash}p{0.270\linewidth}>{\raggedright\arraybackslash}p{0.180\linewidth}>{\raggedright\arraybackslash}p{0.290\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Platform & Customer role & Strongest evidence type & BHOB implication & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Platform & Customer role & Strongest evidence type & BHOB implication & Confidence \\
+\midrule
+\endhead
+Instagram & Brand image, visual positioning, discovery, soft trust, and comment-based questions & Social posts and visible social comments & Use Instagram for calm brand clarity, education, and soft trust; do not rank Instagram posts by unavailable engagement metrics & Medium \\
+TikTok & Discovery, short-form hooks, quick education, demos, and lightweight engagement & Social posts with available view metrics plus visible comments & Use TikTok for discovery and proof-framing through demos and ingredient/\allowbreak use-case videos & Medium \\
+Tokopedia & Validation, review checking, product trust, authenticity, price/\allowbreak value comparison, and seller proof & Marketplace reviews plus metadata context & Treat Tokopedia as a proof-density and validation channel & High \\
+Shopee & Marketplace proof, delivery/\allowbreak packaging validation, price/\allowbreak value sensitivity, repeat purchase proof & Marketplace reviews & Build Shopee proof density and operational reassurance before treating it as a strong trust channel & High \\
+Website & Official credibility anchor, product catalog, deeper education, ingredient/\allowbreak certification proof, and purchase-path clarity & Project context; not directly observed as row-level behavioral evidence & Use website as a proof hub that connects offline credibility to marketplace/\allowbreak social paths & Low \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+For BHOB, the platform implication is structural. Instagram can clarify brand image and soft trust. TikTok can create discovery and quick proof-framing. Tokopedia and Shopee must carry validation, proof-density, and operational reassurance. The website should operate as a credibility anchor, but direct website behavior was not measured in the canonical CSVs.
+
+\section{Competitor Benchmark Learning}
+Competitor evidence is not used to copy competitors wholesale. It is used to understand which proof systems the market already rewards or expects.
+
+\subsection{Borrow / Avoid for BHOB}
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.150\linewidth}>{\raggedright\arraybackslash}p{0.330\linewidth}>{\raggedright\arraybackslash}p{0.330\linewidth}>{\raggedright\arraybackslash}p{0.110\linewidth}}
+\toprule
+Source & Borrow for BHOB & Avoid for BHOB & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Source & Borrow for BHOB & Avoid for BHOB & Confidence \\
+\midrule
+\endhead
+Sensatia Botanicals & Need-based product education, sensitive-skin reassurance, review proof surfacing, and product/\allowbreak category clarity. & Copying premium skincare language without BHOB's own herbal/\allowbreak Bali specificity. & High \\
+Utama Spice & Ingredient storytelling, calm product demos, practical herbal use cases, and sourcing/\allowbreak community proof. & Vague nature imagery or unsupported wellness claims. & High \\
+The Body Shop Indonesia & Category clarity, retail proof discipline, review visibility, and operational reassurance. & Overly aggressive promotional cadence or copying mass-retail campaign style too directly. & High \\
+BHOB & Turn offline credibility into visible digital proof through education, certification, sourcing, marketplace proof, and calm demos. & Assuming offline credibility automatically transfers into online trust without review and proof infrastructure. & Medium \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+The strongest competitor learning is that digital trust is built by visible systems: review volume, product/category clarity, ingredient and safety proof, operational reassurance, and content that makes use cases obvious. BHOB should adapt these systems through its own authentic assets rather than copying retail-campaign noise.
+
+\section{BHOB Market Gap Assessment}
+The market gap assessment focuses on public digital evidence gaps, not product quality judgments. Low review visibility is a proof-density gap: customers have less public evidence to validate BHOB online.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{bhob_gap_severity_chart.png}
+\caption{Business question: Which BHOB market gaps are most severe before STP and strategy? Review density, marketplace proof, customer comment density, and offline-to-online credibility transfer are central gaps.}
+\end{figure}
+
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.200\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}>{\raggedright\arraybackslash}p{0.100\linewidth}>{\raggedright\arraybackslash}p{0.520\linewidth}}
+\toprule
+Gap & Severity & Confidence & Why it matters \\
+\midrule
+\endfirsthead
+\toprule
+Gap & Severity & Confidence & Why it matters \\
+\midrule
+\endhead
+Marketplace proof density & 5 & High & Customers use visible proof density to reduce perceived risk. \\
+Marketplace review density & 5 & High & Low visible reviews reduce pre-purchase proof for skeptical marketplace buyers. \\
+Offline-to-online credibility transfer & 5 & Medium & Credibility must be translated into digital proof before STP can rely on it. \\
+Customer comment density & 4 & High & Fewer visible questions/\allowbreak reactions reduce learnings and social proof. \\
+Platform role clarity & 4 & Medium & Customers may not know which channel provides education, proof, or purchase path. \\
+Product education clarity & 4 & Medium & Natural/\allowbreak herbal value needs translation into use cases and routines. \\
+Safety/\allowbreak certification proof visibility & 4 & Medium & Certification can reduce safety and authenticity anxiety if presented clearly. \\
+Price/\allowbreak value framing & 3 & Medium & BHOB should justify value without becoming discount-led. \\
+TikTok discoverability and proof-framing & 3 & Medium & TikTok can expose BHOB to discovery audiences but should not be treated as conversion proof alone. \\
+Where-to-buy clarity & 3 & Medium & Interest can leak if purchase path is unclear. \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+The evidence points toward a market readiness issue: BHOB has credible offline and authenticity assets, but the sampled public digital environment does not yet make those assets sufficiently visible as marketplace proof. This should be validated and addressed before final positioning or campaign strategy is built.
+
+\section{Marketing Information Needs}
+This section converts the report into a monitoring framework. It is practical, but it is not an implementation roadmap. The goal is to identify what BHOB should track so future STP, positioning, content, marketplace, and strategy decisions are evidence-led.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{marketing_information_needs_priority_ranked.png}
+\caption{Business question: Which information needs are highest priority, and how much collection effort do they require? Bars show priority, color shows confidence, and labels show priority/effort/confidence.}
+\end{figure}
+
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.210\linewidth}>{\raggedright\arraybackslash}p{0.130\linewidth}>{\raggedright\arraybackslash}p{0.130\linewidth}>{\raggedright\arraybackslash}p{0.070\linewidth}>{\raggedright\arraybackslash}p{0.070\linewidth}>{\raggedright\arraybackslash}p{0.310\linewidth}}
+\toprule
+Information need /\allowbreak  metric & Source & Frequency & Priority & Effort & Decision supported \\
+\midrule
+\endfirsthead
+\toprule
+Information need /\allowbreak  metric & Source & Frequency & Priority & Effort & Decision supported \\
+\midrule
+\endhead
+Where-to-buy questions & Social comments & Weekly & 5 & 2 & Social-to-marketplace bridge \\
+Packaging/\allowbreak shipping complaints & Marketplace reviews & Weekly/\allowbreak monthly & 5 & 3 & Marketplace operations and PDP reassurance \\
+Review volume by platform & Marketplace pages & Weekly/\allowbreak monthly & 5 & 3 & Marketplace improvement and review-generation planning \\
+Sensitive-skin questions & Social comments/\allowbreak reviews & Weekly/\allowbreak monthly & 5 & 3 & FAQ and product education \\
+Social comment themes & Instagram/\allowbreak TikTok comments & Weekly/\allowbreak monthly & 5 & 3 & FAQ, content response, product education \\
+Product-page proof completeness & Marketplace/\allowbreak website audit & Monthly & 5 & 4 & PDP optimization and proof architecture \\
+Review theme trend & Review text coding & Monthly & 5 & 4 & Content proof and product-page updates \\
+Review rating trend & Tokopedia/\allowbreak Shopee & Monthly & 4 & 3 & Marketplace trust management \\
+Ingredient questions & Social comments/\allowbreak reviews & Monthly & 4 & 3 & Ingredient education and certification proof \\
+Online availability questions & Social comments/\allowbreak marketplace & Weekly/\allowbreak monthly & 4 & 3 & Availability and purchase-path clarity \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+The highest-priority information needs are those tied to proof-density and friction: review volume, review themes, packaging/shipping complaints, sensitive-skin questions, where-to-buy questions, and product-page proof completeness. These metrics support future STP, marketplace improvement, content pillar development, and social-to-marketplace conversion design.
+
+\section{Implications for STP and Next Phases}
+This report prepares the ground for STP and later strategy in five ways.
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Segmentation preparation.} Needs/wants can inform segment hypotheses around proof-seeking buyers, suitability-focused buyers, sensory/ritual buyers, value evaluators, and discovery-stage browsers without turning them into final segments yet.
+\item \textbf{Targeting preparation.} Platform roles indicate where future targets may need to be reached differently: social for discovery and education, marketplace for validation and proof.
+\item \textbf{Positioning preparation.} BHOB's potential positioning should be tested against proof requirements: authenticity, safety, ingredient credibility, sensory experience, repeat usefulness, and operational reliability.
+\item \textbf{Content pillar preparation.} Content should be built around market information needs: usage guidance, ingredient/certification proof, sensory translation, sourcing proof, review proof, and purchase-path clarity.
+\item \textbf{Marketplace improvement preparation.} Review generation, PDP proof completeness, original-product assurance, shipping/packaging reassurance, and seller responsiveness should be treated as future strategic inputs.
+\end{enumerate}
+
+The report does not create the final digital marketing strategy. It defines the market requirements that strategy should respect.
+
+\section{Confidence and Limitations}
+This report is based on qualitative public digital observation plus structured coding. It is not a statistically representative survey and should not be read as the full Indonesian market.
+
+Key limitations:
+\begin{itemize}[leftmargin=*]
+\item Competitor marketplace evidence is much stronger than BHOB-specific customer evidence.
+\item BHOB-specific customer-language evidence is sparse and must remain low-sample.
+\item Marketplace metadata is context only and not individual customer-language evidence.
+\item Instagram post-level likes, views, comments, shares, and saves were not visible in the canonical evidence.
+\item TikTok views are available for visibility analysis, but likes/shares/saves are not available for post-level ranking.
+\item Views should not be interpreted as conversion, purchase intent, or preference by themselves.
+\item Some Tokopedia review snippets are truncated.
+\item The needs/wants map is an analytical synthesis, not a statistically validated market model.
+\end{itemize}
+
+The main interpretive safeguard is confidence tagging. High-confidence findings are repeated across many rows and/or strong evidence streams. Medium-confidence findings are directional. Low-confidence findings are used only as hypotheses to validate.
+
+\section{Appendix}
+\subsection{Detailed Needs/Wants Matrix}
+\textbf{Table 14.1A -- Need and Evidence}
+
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.150\linewidth}>{\raggedright\arraybackslash}p{0.250\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}>{\raggedright\arraybackslash}p{0.130\linewidth}>{\raggedright\arraybackslash}p{0.110\linewidth}>{\raggedright\arraybackslash}p{0.110\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Need /\allowbreak  Want & Description & Evidence Rows & Evidence Source & Strongest Platform & Strongest Brand /\allowbreak  Source & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Need /\allowbreak  Want & Description & Evidence Rows & Evidence Source & Strongest Platform & Strongest Brand /\allowbreak  Source & Confidence \\
+\midrule
+\endhead
+Where-to-buy and availability clarity & Customers need a clear purchase path, stock clarity, and location/\allowbreak channel information. & 1358 & Marketplace Review (1061); Social Post (210); Social Comment (87) & Shopee & The Body Shop Indonesia & High \\
+Review and social proof before purchase & Customers use visible reviews, ratings, recommendations, and marketplace proof to reduce risk. & 1077 & Marketplace Review (1061); Social Comment (10); Social Post (6) & Shopee & Sensatia Botanicals & High \\
+Original /\allowbreak  authentic product assurance & Customers need reassurance that marketplace products are original and official. & 764 & Social Post (547); Marketplace Review (187); Social Comment (30) & Instagram & The Body Shop Indonesia & High \\
+Pleasant scent and texture & Customers want sensory reassurance about scent, texture, softness, and product feel. & 707 & Marketplace Review (628); Social Post (42); Social Comment (37) & Shopee & The Body Shop Indonesia & High \\
+Safe /\allowbreak  gentle /\allowbreak  sensitive-skin fit & Customers need confidence that products suit their skin/\allowbreak body context and will not irritate. & 695 & Marketplace Review (674); Social Comment (12); Social Post (9) & Shopee & Sensatia Botanicals & High \\
+Reliable shipping and packaging & Customers need confidence that products arrive safely, intact, and without leakage. & 673 & Marketplace Review (669); Social Post (4) & Shopee & The Body Shop Indonesia & High \\
+Ingredient transparency and natural/\allowbreak herbal credibility & Customers need natural/\allowbreak herbal claims to be specific and credible. & 492 & Social Post (297); Marketplace Review (161); Social Comment (34) & Instagram & Sensatia Botanicals & High \\
+Product effectiveness & Customers want evidence that the product works for the stated use case. & 469 & Marketplace Review (459); Social Post (8); Social Comment (2) & Shopee & Sensatia Botanicals & High \\
+Price /\allowbreak  value justification & Customers want the price, size, bundle, or promo to make sense relative to the perceived benefit. & 442 & Marketplace Review (265); Social Post (154); Social Comment (23) & Shopee & The Body Shop Indonesia & High \\
+Product usage guidance & Customers need to understand how to use products and how they fit into a routine. & 339 & Marketplace Review (152); Social Post (152); Social Comment (35) & Instagram & Sensatia Botanicals & High \\
+Repeat-purchase reliability & Customers want products that remain useful enough to reorder. & 301 & Marketplace Review (298); Social Post (2); Social Comment (1) & Shopee & Sensatia Botanicals & High \\
+Seller responsiveness & Customers value seller/\allowbreak service responsiveness as part of transaction confidence. & 301 & Marketplace Review (192); Social Comment (106); Social Post (3) & Shopee & Utama Spice & High \\
+Expiry-date reassurance & Customers need assurance that product freshness and expiry dates are acceptable. & 88 & Marketplace Review (88) & Shopee & The Body Shop Indonesia & Medium \\
+Certification and safety proof & Customers and brand content both point toward certification-style reassurance as a trust cue. & 61 & Social Post (53); Social Comment (5); Marketplace Review (3) & TikTok & Utama Spice & Medium \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\textbf{Table 14.1B -- Trust, Barrier, and Content Mapping}
+
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.180\linewidth}>{\raggedright\arraybackslash}p{0.200\linewidth}>{\raggedright\arraybackslash}p{0.190\linewidth}>{\raggedright\arraybackslash}p{0.180\linewidth}>{\raggedright\arraybackslash}p{0.210\linewidth}}
+\toprule
+Need /\allowbreak  Want & Customer-Language Pattern & Related Trust Signal & Related Barrier & Related Content Format \\
+\midrule
+\endfirsthead
+\toprule
+Need /\allowbreak  Want & Customer-Language Pattern & Related Trust Signal & Related Barrier & Related Content Format \\
+\midrule
+\endhead
+Where-to-buy and availability clarity & Purchase /\allowbreak  Information Request; Where; Link; Stock; Restock & Clear purchase path & Where-to-buy uncertainty & Pinned FAQ; shop link; comment response; product availability post \\
+Review and social proof before purchase & Social proof; Review; Rating; Recommendation; Recommended & Review density /\allowbreak  recommendation behavior & Low visible proof & Review highlights; rating proof; social proof block \\
+Original /\allowbreak  authentic product assurance & Original Product Trust; Authenticity; Ori; Original; Official & Original-product proof & Fake product concern & Official-store cue; authenticity note; PDP proof block \\
+Pleasant scent and texture & Sensory Language; Scent; Wangi; Aroma; Tekstur & Sensory review language & Scent/\allowbreak texture mismatch & Texture/\allowbreak scent explainer; ritual demo; sensory review highlight \\
+Safe /\allowbreak  gentle /\allowbreak  sensitive-skin fit & Safety /\allowbreak  Skin Sensitivity; Skin safety; Suitability; Cocok; Aman & Safety /\allowbreak  suitability proof & Product suitability uncertainty & Suitability matrix; FAQ; ingredient-role explainer \\
+Reliable shipping and packaging & Shipping \& Packaging; Safe packaging; Packing; Damage; Bocor & Safe packaging /\allowbreak  delivery & Shipping and packaging risk & Marketplace proof block; review highlights; shipping reassurance \\
+Ingredient transparency and natural/\allowbreak herbal credibility & Ingredient Trust; Ingredient; Natural; Herbal; Botanical & Ingredient and sourcing proof & Skepticism toward vague natural claims & Ingredient education; sourcing/\allowbreak farmer proof; formulation explanation \\
+Product effectiveness & Effectiveness; Hasil; Efektif; Works; Manjur & Review proof and usage evidence & Unclear product benefit & Routine demo; before/\allowbreak after stated cautiously; review theme summary \\
+Price /\allowbreak  value justification & Price /\allowbreak  Value; Promo; Diskon; Murah; Mahal & Clear value framing & Price hesitation & Bundle logic; trial format; usage-duration explanation \\
+Product usage guidance & Usage Education; Use Demonstration; How-to; Tutorial; Routine & Usage instruction proof & Unclear usage instructions & Routine demo; how-to video; product-role label \\
+Repeat-purchase reliability & Repeat Purchase; Repeat; Repurchase; Loyalty; Reorder & Repeat purchase /\allowbreak  loyalty language & Uncertain long-term fit & Replenishment cues; repeat-review highlights; routine continuity content \\
+Seller responsiveness & Seller Responsiveness; Responsive seller; Seller; Service; Response & Responsive seller /\allowbreak  service & Seller service uncertainty & Seller response visibility; service reassurance; marketplace FAQ \\
+Expiry-date reassurance & Expiry; Expired; Kadaluarsa; Short expiry; Expiry-Date Trust & Expiry-date visibility & Short-expiry concern & Expiry/\allowbreak stock handling statement; product freshness note \\
+Certification and safety proof & Bpom; Halal; Certification; Institutional; Cpotb & BPOM /\allowbreak  halal /\allowbreak  institutional proof & Safety proof uncertainty & Certification proof block; careful claims; official FAQ \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\textbf{Table 14.1C -- BHOB Implication}
+
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.16}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.170\linewidth}>{\raggedright\arraybackslash}p{0.380\linewidth}>{\raggedright\arraybackslash}p{0.320\linewidth}>{\raggedright\arraybackslash}p{0.080\linewidth}}
+\toprule
+Need / Want & BHOB Implication & What to Validate Next & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Need / Want & BHOB Implication & What to Validate Next & Confidence \\
+\midrule
+\endhead
+Where-to-buy and availability clarity & Clarify official purchase paths across Instagram bios, website, Tokopedia, Shopee, and retail/store references so interest does not leak after discovery. & Track where-to-buy questions, link-click behavior if available, and marketplace availability issues. & High \\
+Review and social proof before purchase & Build visible review proof by surfacing customer review highlights, marketplace ratings, testimonial snippets, and post-purchase feedback themes without overstating claims. & Track review-generation progress by product and platform, and whether review proof reduces repeated purchase-risk questions. & High \\
+Original / Authentic product assurance & Make official-store and authenticity cues more visible on marketplace pages, social profiles, packaging references, and website purchase paths. & Monitor authenticity/original-product questions and compare official-store proof blocks against competitors. & High \\
+Pleasant scent and texture & Translate sensory experience into product pages and content through scent notes, texture descriptions, ritual-use demos, and review-language highlights. & Track sensory-language mentions, scent/texture mismatch complaints, and which sensory descriptions appear most persuasive. & High \\
+Safe / Gentle / sensitive-skin fit & Create clearer suitability guidance, ingredient-role explanations, and FAQ content for sensitive-skin or gentle-use concerns. & Track sensitive-skin questions, irritation/suitability concerns, and FAQ engagement. & High \\
+Reliable shipping and packaging & Treat packaging and delivery reassurance as part of marketplace trust, not just operations; show safe-packaging cues and respond visibly to delivery concerns. & Track packaging/shipping complaints, damaged/leaking product mentions, and delivery reassurance effectiveness. & High \\
+Ingredient transparency and natural / herbal credibility & Turn Bali-rooted herbal sourcing, farmer relationships, ingredient roles, and formulation logic into simple educational proof blocks. & Track ingredient questions, skepticism toward natural/herbal claims, and engagement with ingredient education content. & High \\
+Product effectiveness & Show product benefits through cautious use-case education, routine demos, review themes, and realistic before/after or outcome framing where appropriate. & Track effectiveness mentions, unclear-benefit questions, and product-use feedback by category. & High \\
+Price / Value justification & Explain value through usage duration, product quality, sourcing, bundle logic, and trial formats without becoming overly discount-led. & Track price/value complaints, promo sensitivity, bundle interest, and trial-size response. & High \\
+Product usage guidance & Create simple how-to content, routine placement guidance, product-role labels, and pinned FAQ answers for key products. & Track usage questions, routine-related comments, and whether how-to content reduces repeated confusion. & High \\
+Repeat-purchase reliability & Use repeat-purchase language and replenishment cues to show that products are routine-worthy, not just one-time discovery items. & Track repeat-order mentions, reorder frequency if available, and loyalty/replenishment signals. & High \\
+Seller responsiveness & Make responsive service visible through marketplace response discipline, FAQ coverage, comment replies, and clear customer-support routes. & Track seller/service complaints, unanswered questions, response time if available, and recurring service issues. & High \\
+Expiry-date reassurance & Add freshness and expiry reassurance where relevant, especially on marketplace pages and products where shelf-life concern appears. & Track expiry/short-expiry complaints and product freshness questions. & Medium \\
+Certification and safety proof & Present BPOM, halal, CPOTB/CPKB, and institutional credibility cues in simple customer-facing language without overclaiming medical benefits. & Test customer comprehension of certification proof and track safety/certification questions. & Medium \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\subsection{Trust Signal Framework Table}
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.180\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}>{\raggedright\arraybackslash}p{0.210\linewidth}>{\raggedright\arraybackslash}p{0.160\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Trust signal & Anxiety addressed & Evidence rows & Where it appears & Platform skew & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Trust signal & Anxiety addressed & Evidence rows & Where it appears & Platform skew & Confidence \\
+\midrule
+\endhead
+Review/\allowbreak social proof & Low visible proof before purchase & 1077 & Marketplace Review (1061); Social Comment (10); Social Post (6) & Shopee (750); Tokopedia (311); Instagram (13) & High \\
+Original/\allowbreak authentic product assurance & Fake or unofficial product concern & 764 & Social Post (547); Marketplace Review (187); Social Comment (30) & Instagram (345); TikTok (232); Shopee (123) & High \\
+Sensitive-skin/\allowbreak gentle proof & Irritation or product-fit concern & 681 & Marketplace Review (663); Social Comment (9); Social Post (9) & Shopee (508); Tokopedia (155); TikTok (10) & High \\
+Safe packaging /\allowbreak  delivery & Damage, leakage, and late-delivery risk & 671 & Marketplace Review (668); Social Post (3) & Shopee (502); Tokopedia (166); Instagram (2) & High \\
+Product effectiveness & Unclear product benefit & 449 & Marketplace Review (439); Social Post (8); Social Comment (2) & Shopee (353); Tokopedia (86); Instagram (6) & High \\
+Price/\allowbreak value clarity & Price hesitation & 391 & Marketplace Review (254); Social Post (131); Social Comment (6) & Shopee (215); TikTok (75); Instagram (62) & High \\
+Ingredient transparency & Vague natural/\allowbreak herbal claim skepticism & 307 & Marketplace Review (140); Social Post (136); Social Comment (31) & Shopee (109); Instagram (97); TikTok (70) & High \\
+Repeat purchase & Uncertain long-term usefulness & 297 & Marketplace Review (295); Social Post (2) & Shopee (218); Tokopedia (77); Instagram (1) & High \\
+Seller responsiveness & Seller service uncertainty & 195 & Marketplace Review (192); Social Post (3) & Shopee (138); Tokopedia (54); TikTok (2) & High \\
+Usage demonstration & Unclear usage instructions & 91 & Social Post (75); Social Comment (13); Marketplace Review (3) & TikTok (54); Instagram (34); Tokopedia (3) & High \\
+Expiry-date visibility & Freshness and short-expiry concern & 88 & Marketplace Review (88) & Shopee (55); Tokopedia (33) & Medium \\
+Certification-style proof & Safety and legitimacy concern & 61 & Social Post (53); Social Comment (5); Marketplace Review (3) & TikTok (54); Instagram (4); Shopee (3) & Medium \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\subsection{Purchase Barrier Table}
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.160\linewidth}>{\raggedright\arraybackslash}p{0.240\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}>{\raggedright\arraybackslash}p{0.150\linewidth}>{\raggedright\arraybackslash}p{0.220\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Barrier & Definition & Evidence rows & Affected platforms & BHOB relevance & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Barrier & Definition & Evidence rows & Affected platforms & BHOB relevance & Confidence \\
+\midrule
+\endhead
+Low visible review proof & Not enough public proof before purchase & 1071 & Shopee (750); Tokopedia (311); Instagram (9) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+Scent/\allowbreak texture mismatch & Product experience may not match expectation & 624 & Shopee (505); Tokopedia (82); Instagram (32) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+Product suitability uncertainty & Fear the product will not fit skin/\allowbreak body context & 612 & Shopee (508); Tokopedia (101); Instagram (2) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+Shipping and packaging risk & Delivery, leakage, damage, or packaging uncertainty & 379 & Shopee (295); Tokopedia (77); Instagram (7) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+Where-to-buy uncertainty & Unclear purchase path, availability, or channel & 232 & Shopee (161); Tokopedia (37); Instagram (21) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+Price hesitation & Unclear value relative to price & 229 & Shopee (173); Tokopedia (41); TikTok (13) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+Skepticism toward natural/\allowbreak herbal claims & Need proof that natural/\allowbreak herbal claims are meaningful & 208 & Shopee (141); Tokopedia (36); Instagram (25) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+Authenticity concern & Concern about original/\allowbreak official product status & 207 & Shopee (121); Tokopedia (62); Instagram (16) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+Unclear usage instructions & Unclear how to use or place product in routine & 184 & Shopee (107); Tokopedia (42); Instagram (32) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+Short expiry /\allowbreak  freshness concern & Product freshness or expiry-date uncertainty & 88 & Shopee (55); Tokopedia (33) & Relevant to BHOB if unresolved in marketplace pages, social answers, or product proof. & High \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\subsection{Platform Role Matrix}
+\textbf{Role and evidence}
+
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.120\linewidth}>{\raggedright\arraybackslash}p{0.290\linewidth}>{\raggedright\arraybackslash}p{0.230\linewidth}>{\raggedright\arraybackslash}p{0.210\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Platform & Customer role & Strongest evidence type & Strongest needs/\allowbreak wants visible & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Platform & Customer role & Strongest evidence type & Strongest needs/\allowbreak wants visible & Confidence \\
+\midrule
+\endhead
+Instagram & Brand image, visual positioning, discovery, soft trust, and comment-based questions & Social posts and visible social comments & Original /\allowbreak  authentic product assurance; Ingredient transparency and natural/\allowbreak herbal credibility; Where-to-buy and availability clarity; Product usage guidance & Medium \\
+TikTok & Discovery, short-form hooks, quick education, demos, and lightweight engagement & Social posts with available view metrics plus visible comments & Original /\allowbreak  authentic product assurance; Ingredient transparency and natural/\allowbreak herbal credibility; Where-to-buy and availability clarity; Price /\allowbreak  value justification & Medium \\
+Tokopedia & Validation, review checking, product trust, authenticity, price/\allowbreak value comparison, and seller proof & Marketplace reviews plus metadata context & Where-to-buy and availability clarity; Review and social proof before purchase; Reliable shipping and packaging; Safe /\allowbreak  gentle /\allowbreak  sensitive-skin fit & High \\
+Shopee & Marketplace proof, delivery/\allowbreak packaging validation, price/\allowbreak value sensitivity, repeat purchase proof & Marketplace reviews & Where-to-buy and availability clarity; Review and social proof before purchase; Pleasant scent and texture; Safe /\allowbreak  gentle /\allowbreak  sensitive-skin fit & High \\
+Website & Official credibility anchor, product catalog, deeper education, ingredient/\allowbreak certification proof, and purchase-path clarity & Project context; not directly observed as row-level behavioral evidence & Ingredient transparency; certification proof; usage guidance; where-to-buy clarity & Low \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\textbf{Limitations and implications}
+
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.140\linewidth}>{\raggedright\arraybackslash}p{0.350\linewidth}>{\raggedright\arraybackslash}p{0.360\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Platform & Limitations & BHOB implication & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Platform & Limitations & BHOB implication & Confidence \\
+\midrule
+\endhead
+Instagram & Instagram post-level likes/\allowbreak views/\allowbreak saves/\allowbreak shares were not visible in canonical evidence & Use Instagram for calm brand clarity, education, and soft trust; do not rank Instagram posts by unavailable engagement metrics & Medium \\
+TikTok & Likes/\allowbreak shares/\allowbreak saves unavailable; views indicate attention, not conversion & Use TikTok for discovery and proof-framing through demos and ingredient/\allowbreak use-case videos & Medium \\
+Tokopedia & Some Tokopedia snippets are truncated; metadata is not customer-language evidence & Treat Tokopedia as a proof-density and validation channel & High \\
+Shopee & Shopee competitor evidence is strong; BHOB has 0 valid visible Shopee review rows & Build Shopee proof density and operational reassurance before treating it as a strong trust channel & High \\
+Website & No direct website behavioral dataset in canonical CSVs & Use website as a proof hub that connects offline credibility to marketplace/\allowbreak social paths & Low \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\subsection{Competitor Benchmark Learning Matrix}
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.180\linewidth}>{\raggedright\arraybackslash}p{0.340\linewidth}>{\raggedright\arraybackslash}p{0.340\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Brand & Market learning & Visible strength & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Brand & Market learning & Visible strength & Confidence \\
+\midrule
+\endhead
+Sensatia Botanicals & Premium natural skincare trust is supported by strong review proof, routine/\allowbreak product clarity, suitability cues, and sensory language. & High marketplace review density and strong skin/\allowbreak body-care category navigation cues. & High \\
+Utama Spice & Herbal/\allowbreak natural credibility becomes more persuasive when tied to practical use cases, aromatherapy, scent, oils, and everyday utility. & Strong sensory and herbal-use review language plus sustainability/\allowbreak community content patterns. & High \\
+The Body Shop Indonesia & High-frequency retail visibility creates recognition and proof, but marketplace operations still affect premium trust. & Large public proof base, campaign visibility, retail familiarity, and promotional cadence. & High \\
+BHOB & BHOB has strong authentic offline assets but low public digital customer-language and marketplace proof density in the sampled evidence. & Bali-rooted herbal credibility, certification context, farmer/\allowbreak ingredient authenticity, and social-post presence. & Medium \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\subsection{BHOB Gap Matrix}
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.150\linewidth}>{\raggedright\arraybackslash}p{0.210\linewidth}>{\raggedright\arraybackslash}p{0.130\linewidth}>{\raggedright\arraybackslash}p{0.200\linewidth}>{\raggedright\arraybackslash}p{0.070\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}>{\raggedright\arraybackslash}p{0.100\linewidth}}
+\toprule
+Gap & Description & Evidence source & Why it matters & Severity & Confidence & What to validate next \\
+\midrule
+\endfirsthead
+\toprule
+Gap & Description & Evidence source & Why it matters & Severity & Confidence & What to validate next \\
+\midrule
+\endhead
+Marketplace proof density & Competitors have substantially more visible review/\allowbreak rating/\allowbreak sold-volume proof, especially in Tokopedia metadata. & Marketplace metadata and review counts & Customers use visible proof density to reduce perceived risk. & 5 & High & Benchmark PDP proof elements and review visibility against competitors. \\
+Marketplace review density & BHOB has only 4 real marketplace review rows and 0 valid Shopee review rows in the sampled evidence. & Marketplace reviews and Shopee collection summary & Low visible reviews reduce pre-purchase proof for skeptical marketplace buyers. & 5 & High & Track review-generation progress by platform and product. \\
+Offline-to-online credibility transfer & BHOB has strong offline/\allowbreak certification assets but limited visible customer-language proof online. & Project context plus low BHOB review/\allowbreak comment rows & Credibility must be translated into digital proof before STP can rely on it. & 5 & Medium & Test proof blocks around BPOM/\allowbreak halal/\allowbreak farmer/\allowbreak ingredient assets. \\
+Customer comment density & BHOB has sparse social comment evidence versus competitors. & Social comments & Fewer visible questions/\allowbreak reactions reduce learnings and social proof. & 4 & High & Monitor comment themes and response opportunities by account. \\
+Platform role clarity & BHOB's public social presence is split across accounts and has less obvious role differentiation. & Social post account/\allowbreak platform coverage & Customers may not know which channel provides education, proof, or purchase path. & 4 & Medium & Audit account roles and customer navigation paths. \\
+Product education clarity & Category evidence shows strong need for usage, suitability, and ingredient explanation. & Needs/\allowbreak wants and trust-signal mapping & Natural/\allowbreak herbal value needs translation into use cases and routines. & 4 & Medium & Measure FAQ/\allowbreak comment reduction after product education improvements. \\
+Safety/\allowbreak certification proof visibility & Certification-style proof appears important but must be made visible and understandable. & Trust signal framework and project context & Certification can reduce safety and authenticity anxiety if presented clearly. & 4 & Medium & Test customer comprehension of BPOM/\allowbreak halal/\allowbreak CPOTB/\allowbreak CPKB proof cues. \\
+Price/\allowbreak value framing & Price/\allowbreak value appears as a recurring but not dominant need; premium/\allowbreak herbal value needs explanation. & Price/\allowbreak value theme, complaints, purchase signals & BHOB should justify value without becoming discount-led. & 3 & Medium & Test bundles, trial sizes, and usage-duration framing. \\
+TikTok discoverability and proof-framing & TikTok has available view metrics and visible discovery role, but BHOB comment density remains sparse. & TikTok posts, views, comments & TikTok can expose BHOB to discovery audiences but should not be treated as conversion proof alone. & 3 & Medium & Track views by hook/\allowbreak content type and related comment questions. \\
+Where-to-buy clarity & Social comments and purchase-info signals show channel/\allowbreak availability questions in the category. & Social comments and need/\allowbreak want mapping & Interest can leak if purchase path is unclear. & 3 & Medium & Track where-to-buy questions and link-click paths. \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\subsection{Marketing Information Needs Table}
+\begin{landscape}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.190\linewidth}>{\raggedright\arraybackslash}p{0.130\linewidth}>{\raggedright\arraybackslash}p{0.130\linewidth}>{\raggedright\arraybackslash}p{0.270\linewidth}>{\raggedright\arraybackslash}p{0.070\linewidth}>{\raggedright\arraybackslash}p{0.070\linewidth}>{\raggedright\arraybackslash}p{0.090\linewidth}}
+\toprule
+Information need /\allowbreak  metric & Source & Frequency & Decision supported & Priority & Effort & Confidence \\
+\midrule
+\endfirsthead
+\toprule
+Information need /\allowbreak  metric & Source & Frequency & Decision supported & Priority & Effort & Confidence \\
+\midrule
+\endhead
+Review volume by platform & Marketplace pages & Weekly/\allowbreak monthly & Marketplace improvement and review-generation planning & 5 & 3 & High \\
+Review rating trend & Tokopedia/\allowbreak Shopee & Monthly & Marketplace trust management & 4 & 3 & High \\
+Review theme trend & Review text coding & Monthly & Content proof and product-page updates & 5 & 4 & High \\
+Repeat purchase mentions & Review text & Monthly & Replenishment and loyalty hypotheses & 4 & 4 & Medium \\
+Sensitive-skin questions & Social comments/\allowbreak reviews & Weekly/\allowbreak monthly & FAQ and product education & 5 & 3 & High \\
+Where-to-buy questions & Social comments & Weekly & Social-to-marketplace bridge & 5 & 2 & High \\
+Price/\allowbreak value complaints & Reviews/\allowbreak comments & Monthly & Bundle/\allowbreak trial/\allowbreak value communication & 4 & 3 & Medium \\
+Ingredient questions & Social comments/\allowbreak reviews & Monthly & Ingredient education and certification proof & 4 & 3 & Medium \\
+Packaging/\allowbreak shipping complaints & Marketplace reviews & Weekly/\allowbreak monthly & Marketplace operations and PDP reassurance & 5 & 3 & High \\
+Original/\allowbreak authentic concerns & Marketplace reviews/\allowbreak comments & Monthly & Official-store proof and authenticity cues & 4 & 3 & Medium \\
+Content performance by pillar & Social post metrics & Monthly & Content pillar development & 4 & 4 & Medium \\
+Social comment themes & Instagram/\allowbreak TikTok comments & Weekly/\allowbreak monthly & FAQ, content response, product education & 5 & 3 & High \\
+TikTok view patterns by content type & TikTok views & Weekly/\allowbreak monthly & Discovery content testing & 4 & 3 & Medium \\
+TikTok hook performance & TikTok views/\allowbreak comments & Monthly & Short-form content iteration & 4 & 4 & Medium \\
+Product-page proof completeness & Marketplace/\allowbreak website audit & Monthly & PDP optimization and proof architecture & 5 & 4 & High \\
+Online availability questions & Social comments/\allowbreak marketplace & Weekly/\allowbreak monthly & Availability and purchase-path clarity & 4 & 3 & Medium \\
+\bottomrule
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\subsection{Data Dictionary Summary}
+\begin{longtable}{p{0.28\linewidth}p{0.64\linewidth}}
+\toprule
+Field family & Use in this report \\
+\midrule
+\endfirsthead
+\toprule
+Field family & Use in this report \\
+\midrule
+\endhead
+Record type & Separates social posts, social comments, marketplace reviews, marketplace metadata, and collection targets. \\
+Platform and brand & Used for marketplace dynamics, platform roles, competitor learning, and gap analysis. \\
+Text and captions & Review/comment text supports customer-language analysis; captions and key messages support brand communication supply analysis. \\
+Themes and signals & Themes, trust signals, purchase signals, emotional signals, and complaint types are used to build needs/wants, barriers, and trust frameworks. \\
+Engagement metrics & TikTok views are used where available; Instagram engagement metrics are unavailable in canonical evidence. \\
+Marketplace metadata & Used only as proof-density context for rating, sold volume, and review-count comparison. \\
+\bottomrule
+\end{longtable}
+
+\subsection{Chart List}
+\begingroup
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{2pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.080\linewidth}>{\raggedright\arraybackslash}p{0.340\linewidth}>{\raggedright\arraybackslash}p{0.320\linewidth}>{\raggedright\arraybackslash}p{0.200\linewidth}}
+\toprule
+Chart number & Chart title & File name & Section used \\
+\midrule
+\endfirsthead
+\toprule
+Chart number & Chart title & File name & Section used \\
+\midrule
+\endhead
+1 & Evidence composition by platform and record type & evidence\_\allowbreak composition\_\allowbreak platform\_\allowbreak record\_\allowbreak type.png & Marketplace landscape \\
+2 & Real evidence rows by platform and brand & platform\_\allowbreak brand\_\allowbreak evidence\_\allowbreak heatmap.png & Marketplace landscape \\
+3 & Marketplace review volume by brand and platform & marketplace\_\allowbreak review\_\allowbreak volume\_\allowbreak brand\_\allowbreak platform.png & Marketplace landscape \\
+4 & Marketplace sentiment by brand and platform & marketplace\_\allowbreak sentiment\_\allowbreak brand\_\allowbreak platform.png & Marketplace landscape \\
+5 & Top marketplace review themes & top\_\allowbreak marketplace\_\allowbreak review\_\allowbreak themes.png & Marketplace landscape \\
+6 & Marketplace themes by platform & marketplace\_\allowbreak theme\_\allowbreak by\_\allowbreak platform\_\allowbreak heatmap.png & Marketplace landscape \\
+7 & Marketplace themes by brand & marketplace\_\allowbreak theme\_\allowbreak by\_\allowbreak brand\_\allowbreak heatmap.png & Marketplace landscape \\
+8 & Marketplace complaint type frequency & marketplace\_\allowbreak complaint\_\allowbreak type\_\allowbreak frequency.png & Marketplace landscape \\
+9 & Marketplace trust signal frequency & marketplace\_\allowbreak trust\_\allowbreak signal\_\allowbreak frequency.png & Marketplace landscape \\
+10 & Marketplace purchase signal frequency & marketplace\_\allowbreak purchase\_\allowbreak signal\_\allowbreak frequency.png & Marketplace landscape \\
+11 & Tokopedia metadata review volume context & tokopedia\_\allowbreak metadata\_\allowbreak review\_\allowbreak volume.png & Marketplace landscape \\
+12 & Tokopedia metadata sold volume context & tokopedia\_\allowbreak metadata\_\allowbreak sold\_\allowbreak volume.png & Marketplace landscape \\
+13 & Social post count by platform and brand & social\_\allowbreak post\_\allowbreak count\_\allowbreak platform\_\allowbreak brand.png & Social content analysis \\
+14 & Social content category distribution & social\_\allowbreak content\_\allowbreak category\_\allowbreak distribution.png & Social content analysis \\
+15 & Social content category by brand & social\_\allowbreak content\_\allowbreak category\_\allowbreak by\_\allowbreak brand\_\allowbreak heatmap.png & Social content analysis \\
+16 & Social strategic purpose by brand & social\_\allowbreak strategic\_\allowbreak purpose\_\allowbreak by\_\allowbreak brand.png & Social content analysis \\
+17 & Social trust signals used by brand & social\_\allowbreak trust\_\allowbreak signal\_\allowbreak used\_\allowbreak by\_\allowbreak brand.png & Social content analysis \\
+18 & TikTok views distribution & tiktok\_\allowbreak views\_\allowbreak distribution.png & Social content analysis \\
+19 & Top TikTok posts by visible views & top\_\allowbreak tiktok\_\allowbreak posts\_\allowbreak by\_\allowbreak views.png & Social content analysis \\
+20 & Median TikTok views by content category & tiktok\_\allowbreak views\_\allowbreak by\_\allowbreak content\_\allowbreak category.png & Social content analysis \\
+21 & Median TikTok views by brand & tiktok\_\allowbreak views\_\allowbreak by\_\allowbreak brand.png & Social content analysis \\
+22 & Median TikTok views by strategic purpose & tiktok\_\allowbreak views\_\allowbreak by\_\allowbreak strategic\_\allowbreak purpose.png & Social content analysis \\
+23 & Median TikTok views by post type & tiktok\_\allowbreak views\_\allowbreak by\_\allowbreak post\_\allowbreak type.png & Social content analysis \\
+24 & Social comment theme distribution & social\_\allowbreak comment\_\allowbreak theme\_\allowbreak distribution.png & Social content analysis \\
+25 & Social comment themes by platform & social\_\allowbreak comment\_\allowbreak theme\_\allowbreak by\_\allowbreak platform.png & Social content analysis \\
+26 & Captured social comments by content category & captured\_\allowbreak comments\_\allowbreak by\_\allowbreak content\_\allowbreak category.png & Social content analysis \\
+27 & Customer need/\allowbreak want frequency & customer\_\allowbreak need\_\allowbreak want\_\allowbreak frequency.png & Customer needs/\allowbreak wants map \\
+28 & Need/\allowbreak want signals by platform & need\_\allowbreak want\_\allowbreak by\_\allowbreak platform\_\allowbreak heatmap.png & Customer needs/\allowbreak wants map \\
+29 & Trust signal framework evidence rows & trust\_\allowbreak signal\_\allowbreak framework\_\allowbreak chart.png & Trust signal framework \\
+30 & Purchase barrier frequency & purchase\_\allowbreak barrier\_\allowbreak frequency.png & Purchase barriers \\
+31 & BHOB market gap severity & bhob\_\allowbreak gap\_\allowbreak severity\_\allowbreak chart.png & BHOB market gap assessment \\
+32 & Ranked marketing information needs & marketing\_\allowbreak information\_\allowbreak needs\_\allowbreak priority\_\allowbreak ranked.png & Marketing information needs \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\end{document}

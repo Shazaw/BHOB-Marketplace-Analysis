@@ -1,15 +1,11 @@
 # Reports
 
-This folder contains evidence summaries and collection notes.
+This folder is intentionally compact. Final deliverables are in `Final Reports/`; supporting figures are in `figures/`.
 
 | File | Purpose |
 |---|---|
-| `BHOB_final_evidence_audit.md` | Final QC audit of canonical CSVs and workbooks before synthesis |
-| `BHOB_phase2_collection_summary.md` | Main evidence checkpoint and synthesis gate status |
-| `BHOB_shopee_collection_summary.md` | Shopee counts, access notes, cleanup notes and marketplace read |
-| `BHOB_tiktok_collection_summary.md` | TikTok account coverage, content formats and comment themes |
-| `BHOB_social_collection_notes.md` | Instagram and TikTok collection workflow notes |
-| `BHOB_marketplace_review_expansion_notes.md` | Tokopedia expansion audit and BHOB proof-density diagnosis |
-| `competitor_ecosystem_notes.md` | Competitor ecosystem mapping and source access status |
+| `Final Reports/BHOB_Indonesian_Customer_Profiling.pdf` | Final Report 1 deliverable |
+| `Final Reports/BHOB_Marketplace_Customer_Needs_Wants_Mapping.pdf` | Final Report 2 deliverable |
+| `Final Reports/*.tex` | LaTeX source for the final report PDFs |
 
-These reports are evidence checkpoints, not final strategic recommendations.
+Older collection summaries, completion notes, methodology notes and QC checkpoints were moved to `../../99_archive/report_notes/` so this directory stays focused on final deliverables.

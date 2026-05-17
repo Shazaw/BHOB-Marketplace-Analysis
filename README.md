@@ -6,7 +6,7 @@ Use `00_START_HERE.md` for the detailed project index. This `README.md` is the r
 
 ## Current Status
 
-The evidence collection gates are populated and the workbooks are synced with the canonical CSV datasets.
+The evidence collection gates are populated, the workbooks are synced with the canonical CSV datasets, and the final deliverable reports are in [`01_outputs/reports/Final Reports/`](01_outputs/reports/Final%20Reports/).
 
 | Dataset | Rows | Location |
 |---|---:|---|
@@ -31,12 +31,12 @@ BHOB marketplace review density remains sparse: 4 Tokopedia review rows and 0 va
 
 | Folder | Purpose |
 |---|---|
-| `01_outputs/` | Canonical deliverables: final datasets, workbooks and reports |
+| `01_outputs/` | Canonical deliverables: final datasets, workbooks and final reports |
 | `02_code/` | Notebook, collectors, cleanup scripts and workbook sync code |
 | `03_references/` | External consulting/reference proposal PDFs |
 | `04_BHOB_information/` | BHOB source PDFs, brief, work plan, guidelines and interview answers |
 | `05_intermediate_evidence/` | Browser/static collection artifacts and cleanup backups retained for auditability |
-| `99_archive/` | Non-canonical generated cache files retained instead of deleted |
+| `99_archive/` | Non-canonical generated cache files and archived working notes retained instead of deleted |
 | `.playwright-mcp/` | Tool-generated Playwright diagnostic logs, not canonical evidence |
 
 ## Root Files
@@ -51,14 +51,13 @@ BHOB marketplace review density remains sparse: 4 Tokopedia review rows and 0 va
 
 | Purpose | File |
 |---|---|
+| Customer profiling final report | [`01_outputs/reports/Final Reports/BHOB_Indonesian_Customer_Profiling.pdf`](01_outputs/reports/Final%20Reports/BHOB_Indonesian_Customer_Profiling.pdf) |
+| Marketplace needs/wants final report | [`01_outputs/reports/Final Reports/BHOB_Marketplace_Customer_Needs_Wants_Mapping.pdf`](01_outputs/reports/Final%20Reports/BHOB_Marketplace_Customer_Needs_Wants_Mapping.pdf) |
+| Final report LaTeX sources | [`01_outputs/reports/Final Reports/`](01_outputs/reports/Final%20Reports/) |
 | Review/comment dataset | `01_outputs/final_datasets/BHOB_raw_comments_reviews_template.csv` |
 | Social post dataset | `01_outputs/final_datasets/BHOB_raw_social_posts_template.csv` |
 | Main workbook | `01_outputs/workbooks/BHOB_Digital_Market_Observation_Spreadsheet.xlsx` |
 | Synced workbook copy | `01_outputs/workbooks/BHOB_Digital_Market_Observation_Spreadsheet_updated.xlsx` |
-| Phase 2 status | `01_outputs/reports/BHOB_phase2_collection_summary.md` |
-| Final evidence audit | `01_outputs/reports/BHOB_final_evidence_audit.md` |
-| Shopee summary | `01_outputs/reports/BHOB_shopee_collection_summary.md` |
-| TikTok summary | `01_outputs/reports/BHOB_tiktok_collection_summary.md` |
 
 ## Sync Command
 
@@ -80,6 +79,7 @@ The sync script updates both workbook copies from the CSVs in `01_outputs/final_
 ## Where To Start
 
 1. Read `00_START_HERE.md` for the detailed project index and evidence gate status.
-2. Use `01_outputs/reports/BHOB_phase2_collection_summary.md` for current counts and access limitations.
+2. Use [`01_outputs/reports/Final Reports/`](01_outputs/reports/Final%20Reports/) for final deliverables.
 3. Use the canonical CSVs in `01_outputs/final_datasets/` for analysis.
 4. Use the workbook files in `01_outputs/workbooks/` when Excel format is required.
+5. Use `99_archive/report_notes/` only when older collection notes or QC checkpoints are needed.

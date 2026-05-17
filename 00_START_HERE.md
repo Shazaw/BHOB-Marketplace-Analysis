@@ -6,28 +6,25 @@ Use `README.md` for root navigation and this file for the detailed project index
 
 | Folder | Purpose |
 |---|---|
-| `01_outputs/` | Current deliverables, final datasets, workbooks and evidence reports |
+| `01_outputs/` | Current deliverables, final datasets, workbooks and final reports |
 | `02_code/` | Notebook and Python workflow/generator code |
 | `03_references/` | External consulting/reference proposal PDFs |
 | `04_BHOB_information/` | BHOB source documents, brief, work plan, brand guidelines and interview answers |
 | `05_intermediate_evidence/` | Intermediate marketplace expansion files kept for auditability |
-| `99_archive/` | Non-essential generated cache files retained instead of deleted |
+| `99_archive/` | Non-essential generated cache files and archived working notes retained instead of deleted |
 
 ## Current Output Files
 
 | File | Location | Notes |
 |---|---|---|
+| Report 1 final deliverable | `01_outputs/reports/Final Reports/BHOB_Indonesian_Customer_Profiling.pdf` | Customer profiling report |
+| Report 2 final deliverable | `01_outputs/reports/Final Reports/BHOB_Marketplace_Customer_Needs_Wants_Mapping.pdf` | Marketplace and customer needs/wants mapping report |
+| Final report source files | `01_outputs/reports/Final Reports/` | LaTeX sources and final PDFs |
 | Final review/comment dataset | `01_outputs/final_datasets/BHOB_raw_comments_reviews_template.csv` | Contains 1,061 real `marketplace_review` rows, 250 real Instagram `social_comment` rows and 84 real TikTok `social_comment` rows plus metadata/target rows |
 | Social post dataset | `01_outputs/final_datasets/BHOB_raw_social_posts_template.csv` | Contains 327 real Instagram `social_post` rows, 220 real TikTok `social_post` rows and 6 target rows |
 | Main workbook | `01_outputs/workbooks/BHOB_Digital_Market_Observation_Spreadsheet.xlsx` | Synced with latest CSVs |
 | Workbook copy | `01_outputs/workbooks/BHOB_Digital_Market_Observation_Spreadsheet_updated.xlsx` | Synced backup/copy |
-| Phase 2 summary | `01_outputs/reports/BHOB_phase2_collection_summary.md` | Current evidence counts and synthesis gate status |
-| Final evidence audit | `01_outputs/reports/BHOB_final_evidence_audit.md` | Canonical CSV and workbook QC audit before synthesis |
-| Marketplace expansion notes | `01_outputs/reports/BHOB_marketplace_review_expansion_notes.md` | Product-page counts, inaccessible pages and BHOB proof-density diagnosis |
-| Social collection notes | `01_outputs/reports/BHOB_social_collection_notes.md` | Instagram access result and manual collection workflow |
-| TikTok collection summary | `01_outputs/reports/BHOB_tiktok_collection_summary.md` | TikTok evidence counts, access notes and platform-specific patterns |
-| Shopee collection summary | `01_outputs/reports/BHOB_shopee_collection_summary.md` | Shopee visible-review counts, access notes, cleanup notes and marketplace comparison |
-| Competitor ecosystem notes | `01_outputs/reports/competitor_ecosystem_notes.md` | Ecosystem/source notes for active competitor scope |
+| Archived report notes | `99_archive/report_notes/` | Collection summaries, methodology notes, revision notes and QC checkpoints retained outside final deliverables |
 
 ## Evidence Status
 
@@ -84,7 +81,7 @@ The brand-specific Tokopedia marketplace expansion files are kept in `05_interme
 
 ## Next Work Gate
 
-Marketplace and social evidence gates are now populated; final strategy recommendations may proceed if no further evidence expansion is requested:
+Marketplace and social evidence gates are populated and the two final report deliverables are complete. Final strategy recommendations may proceed if no further evidence expansion is requested:
 
 | Gate | Required |
 |---|---:|
